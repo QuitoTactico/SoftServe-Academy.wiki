@@ -1,7 +1,16 @@
 # Sección 1. Generalidades del proyecto 
 
 ## 1.1 Descripción del problema y su solución software
-Una breve ￼descripción del problema que intentan resolver como equipo, acorde a los retos planteados durante la clase, y un resumen del software que consideran da solución a la necesidad detectada
+La Empresa SoftServe nos solicitó un Diseñador de rutas de aprendizaje Tech.
+
+El aprendizaje permanente y autónomo es una de las principales características en la
+industria de la tecnología. Es posible encontrar en internet casi todos los recursos necesarios para
+aprender un lenguaje de programación, framework, tecnología o rol; pero no es tan simple encontrar
+contenido curado, organizarlo más allá de una lista de enlaces, evaluarlo o compartirlo. Este proyecto
+busca el desarrollo de una plataforma colaborativa para la construcción, evaluación, curación, organización
+y difusión de rutas de aprendizaje orientadas a la industria de la tecnología.
+
+Planeamos darle solución desarrollando una aplicación web, usando un framework de Javascript como React en el frontend y un framework basado en Python como son FastAPI o Django en el backend.
 
 ## 1.2 Personas y roles del proyecto
 Una tabla que lista los integrantes del equipo, una forma de contacto y el rol que desempeña (desarrollador, arquitecto, analista, tester o SCRUM Máster)
@@ -10,6 +19,9 @@ Una tabla que lista los integrantes del equipo, una forma de contacto y el rol q
 |-|-|-|
 |Esteban Vergara Giraldo|evergarag@eafit.edu.co|Desarrollador|
 |Miguel Ángel Cock Cano|macockc@eafit.edu.co|Tester|
+|Jonathan Betancur Espinosa|jbetancur3@eafit.edu.co|Desarrollador|
+|Moises David Arrieta Hernandez|mdarrietah@eafit.edu.co||
+|Pablo Baez Santamaria|pbaezs@eafit.edu.co||
 
 ## 1.3 Público objetivo y contexto
 Listar el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos, así como los sistemas de software y hardware que van a interactuar con dicho sistema. Por ejemplo, si fuera un sistema académico el área de admisiones se encargaría de configurar las entrevistas de admisión o fechas máxima de ingreso de calificaciones
