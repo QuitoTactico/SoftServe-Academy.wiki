@@ -69,11 +69,10 @@ Interacción con componentes de hardware y software como
 ## 1.4 Descripción del proceso de interacción
 
 ### 1. Usuario de Rutas de Aprendizaje
-Esto engloba a [Desarrolladores de Software y Programadores] y [Estudiantes de Tecnología]
+Esto engloba a **Desarrolladores de Software y Programadores** y **Estudiantes de Tecnología**
 
-Registro e Inicio de Sesión:
+- Registro e Inicio de Sesión: El desarrollador se registra en la plataforma o inicia sesión utilizando un sistema de autenticación.
 
-El desarrollador se registra en la plataforma o inicia sesión utilizando un sistema de autenticación.
 Búsqueda y Selección de Ruta de Aprendizaje:
 
 Navega por las categorías o utiliza la barra de búsqueda para encontrar una ruta de aprendizaje específica.
