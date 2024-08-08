@@ -64,9 +64,32 @@ Interacción con componentes de hardware y software como
 
 ### Diagrama de contexto
 
-a
+[En proceso]
 
 ## 1.4 Descripción del proceso de interacción
+
+### 1. Usuario de Rutas de Aprendizaje
+Esto engloba a [Desarrolladores de Software y Programadores] y [Estudiantes de Tecnología]
+
+Registro e Inicio de Sesión:
+
+El desarrollador se registra en la plataforma o inicia sesión utilizando un sistema de autenticación.
+Búsqueda y Selección de Ruta de Aprendizaje:
+
+Navega por las categorías o utiliza la barra de búsqueda para encontrar una ruta de aprendizaje específica.
+Selecciona una ruta de aprendizaje de su interés y revisa el contenido y los objetivos de la misma.
+Consumo del Contenido:
+
+Accede a los recursos (videos, lecturas, ejercicios) de la ruta de aprendizaje de manera secuencial.
+Marca las secciones completadas y toma notas en la plataforma si es necesario.
+Evaluación y Retroalimentación:
+
+Completa evaluaciones interactivas (quizzes, ejercicios de código) para medir su comprensión.
+Proporciona retroalimentación sobre la calidad y utilidad del contenido.
+Contribución y Compartición:
+
+Opcionalmente, el desarrollador puede crear y compartir su propia ruta de aprendizaje o curar contenido existente.
+
 Una descripción textual o a través de un diagrama de flujo que
 demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.
 Por ejemplo: el estudiante/empleado no tiene el mismo flujo de
