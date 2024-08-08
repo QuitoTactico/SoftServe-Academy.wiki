@@ -63,4 +63,5 @@ puede costar en el marco de este proyecto?
 
 ## Tipos de pruebas y técnicas
 teniendo en cuenta los acuerdos de clase, se indicará qué tipos de
-pruebas llevar a cabo y bajo qué técnicas (
+pruebas llevar a cabo y bajo qué técnicas (caja negra, caja blanca,
+caja gris, etc)
