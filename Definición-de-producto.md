@@ -85,10 +85,28 @@ Esto engloba a **Desarrolladores de Software y Programadores** y **Estudiantes d
   - Completa evaluaciones interactivas (quizzes, ejercicios de código) para medir su comprensión.
   - Proporciona retroalimentación sobre la calidad y utilidad del contenido.
 
-Una descripción textual o a través de un diagrama de flujo que
-demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.
-Por ejemplo: el estudiante/empleado no tiene el mismo flujo de
-actividades que tendrá el administrador.
+[DIAGRAMA DE FLUJO EN PROGRESO]
+
+### Gestores de Contenido
+Esto engloba a **Profesores, Mentores y Curadores de Contenido**
+
+1. Registro e Inicio de Sesión:
+  -  El profesor, mentor o curador se registra o inicia sesión.
+
+2. Creación y Curación de Rutas:
+  - Utiliza herramientas en la plataforma para crear una nueva ruta de aprendizaje o curar una existente.
+
+3. Asignación de Rutas a Estudiantes:
+  - Asigna rutas de aprendizaje a sus estudiantes y define los objetivos de evaluación.
+
+4. Monitoreo y Evaluación del Progreso:
+  - Monitorea el progreso de los estudiantes a través de un panel de control.
+  - Proporciona retroalimentación personalizada y guía a los estudiantes según sea necesario.
+
+5. Actualización de Contenido:
+  - Actualiza o ajusta las rutas de aprendizaje basándose en la retroalimentación de los estudiantes.
+
+[DIAGRAMA DE FLUJO EN PROGRESO]
 
 ## 1.5 Glosario de términos 
 Identifique e incluya una definición de los conceptos, términos o
