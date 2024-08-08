@@ -71,19 +71,19 @@ Interacción con componentes de hardware y software como
 Esto engloba a **Desarrolladores de Software y Programadores** y **Estudiantes de Tecnología**
 
 1. Registro e Inicio de Sesión: 
-  - El desarrollador se registra en la plataforma o inicia sesión utilizando un sistema de autenticación.
+   - El desarrollador se registra en la plataforma o inicia sesión utilizando un sistema de autenticación.
 
 2. Búsqueda y Selección de Ruta de Aprendizaje:
-  - Navega por las categorías o utiliza la barra de búsqueda para encontrar una ruta de aprendizaje específica.
-  - Selecciona una ruta de aprendizaje de su interés y revisa el contenido y los objetivos de la misma.
+   - Navega por las categorías o utiliza la barra de búsqueda para encontrar una ruta de aprendizaje específica.
+   - Selecciona una ruta de aprendizaje de su interés y revisa el contenido y los objetivos de la misma.
 
 3. Consumo del Contenido:
-  - Accede a los recursos (videos, lecturas, ejercicios) de la ruta de aprendizaje de manera secuencial.
-  - Marca las secciones completadas.
+   - Accede a los recursos (videos, lecturas, ejercicios) de la ruta de aprendizaje de manera secuencial.
+   - Marca las secciones completadas.
 
 4. Evaluación y Retroalimentación:
-  - Completa evaluaciones interactivas (quizzes, ejercicios de código) para medir su comprensión.
-  - Proporciona retroalimentación sobre la calidad y utilidad del contenido.
+   - Completa evaluaciones interactivas (quizzes, ejercicios de código) para medir su comprensión.
+   - Proporciona retroalimentación sobre la calidad y utilidad del contenido.
 
 [DIAGRAMA DE FLUJO EN PROCESO]
 
@@ -91,20 +91,20 @@ Esto engloba a **Desarrolladores de Software y Programadores** y **Estudiantes d
 Esto engloba a **Profesores, Mentores y Curadores de Contenido**
 
 1. Registro e Inicio de Sesión:
-  -  El profesor, mentor o curador se registra o inicia sesión.
+   -  El profesor, mentor o curador se registra o inicia sesión.
 
 2. Creación y Curación de Rutas:
-  - Utiliza herramientas en la plataforma para crear una nueva ruta de aprendizaje o curar una existente.
+   - Utiliza herramientas en la plataforma para crear una nueva ruta de aprendizaje o curar una existente.
 
 3. Asignación de Rutas a Estudiantes:
-  - Asigna rutas de aprendizaje a sus estudiantes y define los objetivos de evaluación.
+   - Asigna rutas de aprendizaje a sus estudiantes y define los objetivos de evaluación.
 
 4. Monitoreo y Evaluación del Progreso:
-  - Monitorea el progreso de los estudiantes a través de un panel de control.
-  - Proporciona retroalimentación personalizada y guía a los estudiantes según sea necesario.
+   - Monitorea el progreso de los estudiantes a través de un panel de control.
+   - Proporciona retroalimentación personalizada y guía a los estudiantes según sea necesario.
 
 5. Actualización de Contenido:
-  - Actualiza o ajusta las rutas de aprendizaje basándose en la retroalimentación de los estudiantes.
+   - Actualiza o ajusta las rutas de aprendizaje basándose en la retroalimentación de los estudiantes.
 
 [DIAGRAMA DE FLUJO EN PROCESO]
 
