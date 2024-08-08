@@ -24,8 +24,47 @@ Una tabla que lista los integrantes del equipo, una forma de contacto y el rol q
 |Pablo Baez Santamaria|pbaezs@eafit.edu.co||
 
 ## 1.3 Público objetivo y contexto
-Listar el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos, así como los sistemas de software y hardware que van a interactuar con dicho sistema. Por ejemplo, si fuera un sistema académico el área de admisiones se encargaría de configurar las entrevistas de admisión o fechas máxima de ingreso de calificaciones
-RECOMENDACIÓN: Elaborar un diagrama de contexto.
+### Público Objetivo:
+
+- Desarrolladores de Software y Programadores:
+  - Descripción: Profesionales en la industria del software que buscan mejorar o actualizar sus habilidades técnicas en lenguajes de programación, frameworks y tecnologías emergentes. Estos usuarios tienen experiencia previa en desarrollo de software y están familiarizados con conceptos técnicos avanzados.
+  - Interacción con el sistema: Utilizan la plataforma para acceder a rutas de aprendizaje personalizadas y curadas que les permiten aprender de manera más eficiente y organizada. También pueden contribuir con la creación y curación de rutas, compartir recursos, y evaluar el contenido.
+
+- Estudiantes de Tecnología:
+  - Descripción: Estudiantes de carreras relacionadas con la informática, ingeniería de software, ciencias de la computación o áreas afines que buscan complementar su educación formal con conocimientos prácticos en tecnologías específicas.
+  - Interacción con el sistema: Acceden a rutas de aprendizaje para guiar su autoaprendizaje, participar en evaluaciones y actividades interactivas, y colaborar con otros estudiantes en el intercambio de recursos y conocimientos.
+
+
+- Profesores y Mentores:
+  - Descripción: Profesionales dedicados a la enseñanza de tecnologías que buscan recursos estructurados para apoyar la formación de sus alumnos. Estos usuarios tienen experiencia en la enseñanza y buscan herramientas para facilitar el proceso de aprendizaje.
+  - Interacción con el sistema: Utilizan la plataforma para crear y compartir rutas de aprendizaje con sus alumnos, evaluar el progreso de sus estudiantes, y proporcionar retroalimentación y orientación personalizada.
+
+- Reclutadores y Empresas de Tecnología:
+  - Descripción: Profesionales en recursos humanos y empresas de tecnología que buscan evaluar y mejorar las competencias técnicas de sus empleados o candidatos potenciales.
+  - Interacción con el sistema: Utilizan la plataforma para diseñar rutas de aprendizaje específicas para sus empleados, evaluar habilidades técnicas y certificar el cumplimiento de las rutas de aprendizaje como parte del proceso de desarrollo profesional continuo.
+
+- Curadores de Contenido:
+  - Descripción: Expertos en diversas tecnologías que colaboran en la selección y evaluación del contenido disponible en la plataforma para asegurar su calidad y relevancia.
+  - Interacción con el sistema: Participan en la creación, organización y curación de rutas de aprendizaje, evaluando y seleccionando recursos que cumplan con altos estándares de calidad.
+
+### Contexto del Sistema:
+Interacción con componentes de hardware y software como
+
+- Frontend (Cliente):
+  - Hardware: Dispositivos de los usuarios finales, que pueden incluir PCs, laptops, tablets y smartphones.
+  - Software: Navegadores web modernos compatibles con React (Google Chrome, Mozilla Firefox, Safari, etc.).
+
+- Backend (Servidor):
+  - Hardware: Servidores en la nube que soportan la ejecución de aplicaciones web. Estos servidores deben ser escalables para manejar múltiples solicitudes simultáneas.
+  - Software: Frameworks como FastAPI o Django, bases de datos relacionales o NoSQL (dependiendo de la elección del proyecto), y servicios de autenticación y seguridad.
+
+- Sistemas Externos:
+  - APIs de Terceros: APIs de contenido educativo.
+  - Plataformas de Evaluación y Certificación: Herramientas externas que podrían integrarse para evaluar el progreso de los usuarios y emitir certificaciones. (Opcional, probablemente no se integre)
+
+### Diagrama de contexto
+
+a
 
 ## 1.4 Descripción del proceso de interacción
 Una descripción textual o a través de un diagrama de flujo que
