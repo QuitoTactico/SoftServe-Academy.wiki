@@ -34,7 +34,6 @@ Una tabla que lista los integrantes del equipo, una forma de contacto y el rol q
   - Descripción: Estudiantes de carreras relacionadas con la informática, ingeniería de software, ciencias de la computación o áreas afines que buscan complementar su educación formal con conocimientos prácticos en tecnologías específicas.
   - Interacción con el sistema: Acceden a rutas de aprendizaje para guiar su autoaprendizaje, participar en evaluaciones y actividades interactivas, y colaborar con otros estudiantes en el intercambio de recursos y conocimientos.
 
-
 - Profesores y Mentores:
   - Descripción: Profesionales dedicados a la enseñanza de tecnologías que buscan recursos estructurados para apoyar la formación de sus alumnos. Estos usuarios tienen experiencia en la enseñanza y buscan herramientas para facilitar el proceso de aprendizaje.
   - Interacción con el sistema: Utilizan la plataforma para crear y compartir rutas de aprendizaje con sus alumnos, evaluar el progreso de sus estudiantes, y proporcionar retroalimentación y orientación personalizada.
@@ -71,23 +70,20 @@ Interacción con componentes de hardware y software como
 ### 1. Usuario de Rutas de Aprendizaje
 Esto engloba a **Desarrolladores de Software y Programadores** y **Estudiantes de Tecnología**
 
-- Registro e Inicio de Sesión: El desarrollador se registra en la plataforma o inicia sesión utilizando un sistema de autenticación.
+1. Registro e Inicio de Sesión: 
+  - El desarrollador se registra en la plataforma o inicia sesión utilizando un sistema de autenticación.
 
-Búsqueda y Selección de Ruta de Aprendizaje:
+2. Búsqueda y Selección de Ruta de Aprendizaje:
+  - Navega por las categorías o utiliza la barra de búsqueda para encontrar una ruta de aprendizaje específica.
+  - Selecciona una ruta de aprendizaje de su interés y revisa el contenido y los objetivos de la misma.
 
-Navega por las categorías o utiliza la barra de búsqueda para encontrar una ruta de aprendizaje específica.
-Selecciona una ruta de aprendizaje de su interés y revisa el contenido y los objetivos de la misma.
-Consumo del Contenido:
+3. Consumo del Contenido:
+  - Accede a los recursos (videos, lecturas, ejercicios) de la ruta de aprendizaje de manera secuencial.
+  - Marca las secciones completadas.
 
-Accede a los recursos (videos, lecturas, ejercicios) de la ruta de aprendizaje de manera secuencial.
-Marca las secciones completadas y toma notas en la plataforma si es necesario.
-Evaluación y Retroalimentación:
-
-Completa evaluaciones interactivas (quizzes, ejercicios de código) para medir su comprensión.
-Proporciona retroalimentación sobre la calidad y utilidad del contenido.
-Contribución y Compartición:
-
-Opcionalmente, el desarrollador puede crear y compartir su propia ruta de aprendizaje o curar contenido existente.
+4. Evaluación y Retroalimentación:
+  - Completa evaluaciones interactivas (quizzes, ejercicios de código) para medir su comprensión.
+  - Proporciona retroalimentación sobre la calidad y utilidad del contenido.
 
 Una descripción textual o a través de un diagrama de flujo que
 demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.
