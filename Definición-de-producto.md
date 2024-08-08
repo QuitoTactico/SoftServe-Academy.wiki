@@ -63,7 +63,7 @@ Interacción con componentes de hardware y software como
 
 ### Diagrama de contexto
 
-[En proceso]
+[EN PROCESO]
 
 ## 1.4 Descripción del proceso de interacción
 
@@ -85,7 +85,7 @@ Esto engloba a **Desarrolladores de Software y Programadores** y **Estudiantes d
   - Completa evaluaciones interactivas (quizzes, ejercicios de código) para medir su comprensión.
   - Proporciona retroalimentación sobre la calidad y utilidad del contenido.
 
-[DIAGRAMA DE FLUJO EN PROGRESO]
+[DIAGRAMA DE FLUJO EN PROCESO]
 
 ### Gestores de Contenido
 Esto engloba a **Profesores, Mentores y Curadores de Contenido**
@@ -106,7 +106,7 @@ Esto engloba a **Profesores, Mentores y Curadores de Contenido**
 5. Actualización de Contenido:
   - Actualiza o ajusta las rutas de aprendizaje basándose en la retroalimentación de los estudiantes.
 
-[DIAGRAMA DE FLUJO EN PROGRESO]
+[DIAGRAMA DE FLUJO EN PROCESO]
 
 ## 1.5 Glosario de términos 
 Identifique e incluya una definición de los conceptos, términos o
