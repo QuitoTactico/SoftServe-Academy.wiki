@@ -6,6 +6,11 @@ Una breve ￼descripción del problema que intentan resolver como equipo, acorde
 ## 1.2 Personas y roles del proyecto
 Una tabla que lista los integrantes del equipo, una forma de contacto y el rol que desempeña (desarrollador, arquitecto, analista, tester o SCRUM Máster)
 
+|Nombre|Correo|Rol|
+|-|-|-|
+|Esteban Vergara Giraldo|evergarag@eafit.edu.co|Desarrollador|
+|Miguel Ángel Cock Cano|macockc@eafit.edu.co|Tester|
+
 ## 1.3 Público objetivo y contexto
 Listar el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos, así como los sistemas de software y hardware que van a interactuar con dicho sistema. Por ejemplo, si fuera un sistema académico el área de admisiones se encargaría de configurar las entrevistas de admisión o fechas máxima de ingreso de calificaciones
 RECOMENDACIÓN: Elaborar un diagrama de contexto.
