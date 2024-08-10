@@ -8,8 +8,8 @@ Tema tratado en la sesión.
 Participantes de la sesión.
 
 | Número de sesión  | Fecha | Técnica seleccionada  | Evidencias | Conflictos en la reunión | Temas tratados | Temas tratados |
-| ------------- | ------------- || ------------- | ------------- || ------------- | ------------- || ------------- |
-| First Header  | Second Header || First Header  | Second Header | Second Header | Second Header | Second Header |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| First Header  | Second Header | First Header  | Second Header | Second Header | Second Header | Second Header |
 
 Hicimos una llamada con el señor León Daniel a la que todos pudimos asistir. Sin embargo, lamentablemente, al momento no estábamos enterados de la necesidad de registrar las evidencias de contacto.
 ![image](https://github.com/user-attachments/assets/07c4c013-3c58-424e-9f38-58b6884426f8)
