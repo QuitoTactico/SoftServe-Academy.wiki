@@ -137,6 +137,7 @@ diferencia a esta aplicación versus la que se está construyendo.
 | Coursera  | Udemy | edX |
 | ------------- | ------------- | ------------- |
 | [Coursera](https://www.coursera.org/)  | [Udemy](https://www.udemy.com/)  | [edX](https://www.edx.org/) |
+| ![image](https://github.com/user-attachments/assets/b9f9cbbb-f773-4eba-9834-0c0b271a0d2c)  | ![image](https://github.com/user-attachments/assets/12b21e46-1c2c-4a2e-9d8f-87953ae5bb61)  | ![image](https://github.com/user-attachments/assets/bf942b1b-edb4-4d72-af0e-424d2d15c6d9) |
 | Content Cell  | Content Cell  | ------------- |
 
 
