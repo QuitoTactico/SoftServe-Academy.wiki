@@ -125,9 +125,7 @@ Se utilizará un esquema de reuniones periódicas con el objetivo de informar lo
 
 
 
-## 2.2 Exploración de
-antecedentes y
-aplicaciones similares
+## 2.2 Exploración de antecedentes y aplicaciones similares
 Identifique por lo menos 3 aplicaciones que tengan funcionalidades
 similares a las que se tiene planeado implementar en el proyecto. Por
 cada aplicación identificada, indique URL de acceso, agregue pantallas
