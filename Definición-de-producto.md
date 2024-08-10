@@ -20,7 +20,7 @@ Una tabla que lista los integrantes del equipo, una forma de contacto y el rol q
 |Esteban Vergara Giraldo|evergarag@eafit.edu.co|Desarrollador|
 |Miguel Ángel Cock Cano|macockc@eafit.edu.co|Tester|
 |Jonathan Betancur Espinosa|jbetancur3@eafit.edu.co|Desarrollador|
-|Moises David Arrieta Hernandez|mdarrietah@eafit.edu.co||Analista|
+|Moises David Arrieta Hernandez|mdarrietah@eafit.edu.co|Analista|
 |Pablo Baez Santamaria|pbaezs@eafit.edu.co||
 
 ## 1.3 Público objetivo y contexto
