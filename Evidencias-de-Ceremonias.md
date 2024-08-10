@@ -7,9 +7,11 @@ Conflictos presentados en la reunión.
 Tema tratado en la sesión.
 Participantes de la sesión.
 
-| Número de sesión  | Fecha | Técnica seleccionada  | Evidencias | Conflictos en la reunión | Temas tratados | Temas tratados |
+| Número de sesión  | Fecha | Técnica seleccionada  | Evidencias | Conflictos en la reunión | Temas tratados | Participantes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| First Header  | Second Header | First Header  | Second Header | Second Header | Second Header | Second Header |
+| 0  | 6/08/2024 | Entrevista  | Sección 1.1 | La escogencia de tecnologías y lenguajes con los que se iba a trabajar resultó un poco dificultoso | Contextualización del sistema, stack de tecnologías, metodología de trabajo y fechas de entrega y reuniones | Pablo, Miguel, Esteban, León, Jonathan, Moisés |
+
+## Sección 1.1
 
 Hicimos una llamada con el señor León Daniel a la que todos pudimos asistir. Sin embargo, lamentablemente, al momento no estábamos enterados de la necesidad de registrar las evidencias de contacto.
 ![image](https://github.com/user-attachments/assets/07c4c013-3c58-424e-9f38-58b6884426f8)
