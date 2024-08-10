@@ -124,6 +124,14 @@ cada sesión la siguiente información:
 - Conflictos presentados en la reunión.
 - Tema tratado en la sesión.
 - Participantes de la sesión.
+## Técnicas elaboración de requisitos
+### Entrevistas:
+Las entrevistas son reuniones bien puede ser virtual o presenciales, en las que se plantean una serie de preguntas para obtener las correspondientes respuestas en el contexto de un determinado dominio de problemas para así licitar los requisitos del sistema tanto funcionales como no funcionales por medio de unas historias de usuario.
+### Reuniones:
+Se utilizará un esquema de reuniones periódicas con el objetivo de informar los avances del desarrollo, así como corregir problemas o discrepancias entre el requisito del usuario y el sistema desarrollado en caso de que haga falta, con el objetivo de encaminar toda la solución hacia la satisfacción y cumplimiento de requisitos correctamente.
+
+
+
 
 ## 2.2 Exploración de
 antecedentes y
