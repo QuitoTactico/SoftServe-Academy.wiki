@@ -138,7 +138,7 @@ diferencia a esta aplicación versus la que se está construyendo.
 | ------------- | ------------- | ------------- |
 | [Coursera](https://www.coursera.org/)  | [Udemy](https://www.udemy.com/)  | [edX](https://www.edx.org/) |
 | ![image](https://github.com/user-attachments/assets/b9f9cbbb-f773-4eba-9834-0c0b271a0d2c)  | ![image](https://github.com/user-attachments/assets/12b21e46-1c2c-4a2e-9d8f-87953ae5bb61)  | ![image](https://github.com/user-attachments/assets/bf942b1b-edb4-4d72-af0e-424d2d15c6d9) |
-| Content Cell  | Content Cell  | ------------- |
+| Coursera ofrece una amplia variedad de cursos y especializaciones pero su enfoque es más generalizado. Nuestra plataforma se destaca por la personalización profunda basada en el análisis de las interacciones y las inteligencias individuales de cada usuario, lo que permite crear rutas de aprendizaje únicas y adaptadas a cada necesidad.  | Udemy es una plataforma masiva de cursos online, pero su enfoque es más centrado en la oferta y demanda de cursos, nuestro enfoque se diferencia en que el aprendizaje es más personalizado ya que cada persona tiene su propio ritmo y las rutas se moldean a las inteligencias individuales, no a la producción en masa  | edX ofrece cursos de alta calidad, sin embargo, su estructura tiende a ser rígida y por ende, poco flexible, por lo que nuestro enfoque se basa en aumentar la flexibilidad para mejorar la experiencia de usuario ofreciendo una experiencia más inmersiva y atractiva |
 
 
 # Sección 3. User story mapping y backlog del producto
