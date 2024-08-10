@@ -115,15 +115,6 @@ expresiones particulares al problema que se está trabajando.
 # Sección 2. Determinación de necesidades
 
 ## 2.1 Determinación de necesidades
-Seleccione mínimo dos técnicas para la Elicitación de Requisitos,
-planee las sesiones con sus compañeros de trabajo y completen por
-cada sesión la siguiente información:
-- Número de la sesión y fecha en que se realizó.
-- Técnica seleccionada para la sesión y su descripción.
-- Evidencias de la reunión (p.ej, capturas de pantalla)
-- Conflictos presentados en la reunión.
-- Tema tratado en la sesión.
-- Participantes de la sesión.
 ## Técnicas elaboración de requisitos
 ### Entrevistas:
 Las entrevistas son reuniones bien puede ser virtual o presenciales, en las que se plantean una serie de preguntas para obtener las correspondientes respuestas en el contexto de un determinado dominio de problemas para así licitar los requisitos del sistema tanto funcionales como no funcionales por medio de unas historias de usuario.
