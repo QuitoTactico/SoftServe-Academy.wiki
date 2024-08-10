@@ -21,7 +21,7 @@ Una tabla que lista los integrantes del equipo, una forma de contacto y el rol q
 |Miguel Ángel Cock Cano|macockc@eafit.edu.co|Tester|
 |Jonathan Betancur Espinosa|jbetancur3@eafit.edu.co|Desarrollador|
 |Moises David Arrieta Hernandez|mdarrietah@eafit.edu.co|Analista|
-|Pablo Baez Santamaria|pbaezs@eafit.edu.co||
+|Pablo Baez Santamaria|pbaezs@eafit.edu.co|UX/UI|
 
 ## 1.3 Público objetivo y contexto
 ### Público Objetivo:
@@ -133,6 +133,12 @@ similares a las que se tiene planeado implementar en el proyecto. Por
 cada aplicación identificada, indique URL de acceso, agregue pantallas
 de la aplicación y también una breve descripción del factor que
 diferencia a esta aplicación versus la que se está construyendo.
+
+| Coursera  | Udemy | edX |
+| ------------- | ------------- | ------------- |
+| [Coursera](https://www.coursera.org/)  | [Udemy](https://www.udemy.com/)  | [edX](https://www.edx.org/) |
+| Content Cell  | Content Cell  | ------------- |
+
 
 # Sección 3. User story mapping y backlog del producto
 
