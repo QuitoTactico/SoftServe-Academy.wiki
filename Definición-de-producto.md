@@ -191,6 +191,8 @@ Realice el Story Mapping del sistema que se va a desarrollar; éste
 puede realizarse en páginas como Canva o Miro. Anexar el link al story
 mapping.
 
+https://www.canva.com/design/DAGNmQo9cV4/70Tj-X6EjL4qQvjo5Bt2OQ/edit?utm_content=DAGNmQo9cV4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
 ## 3.2 Backlog del producto
 Diligenciar el Backlog del producto en la plataforma de gestión de
 proyectos. En esta sección de la Wiki, anexar una captura de pantalla
