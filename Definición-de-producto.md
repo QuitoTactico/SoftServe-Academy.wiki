@@ -163,22 +163,19 @@ Esto engloba a **Profesores, Mentores, y Curadores de Contenido.**
 # Sección 2. Determinación de necesidades
 
 ## 2.1 Determinación de necesidades
-## Técnicas elaboración de requisitos
+
+Técnicas escogidas para la elaboración y licitación de requisitos:
+
 ### Entrevistas:
 Las entrevistas son reuniones bien puede ser virtual o presenciales, en las que se plantean una serie de preguntas para obtener las correspondientes respuestas en el contexto de un determinado dominio de problemas para así licitar los requisitos del sistema tanto funcionales como no funcionales por medio de unas historias de usuario.
+
 ### Reuniones:
 Se utilizará un esquema de reuniones periódicas con el objetivo de informar los avances del desarrollo, así como corregir problemas o discrepancias entre el requisito del usuario y el sistema desarrollado en caso de que haga falta, con el objetivo de encaminar toda la solución hacia la satisfacción y cumplimiento de requisitos correctamente.
-## Sesiones: Visitar la página: "Evidencias de ceremonias"
 
-
+Para ver las Sesiones: Visitar la página: [Evidencias de ceremonias](https://github.com/QuitoTactico/SoftServe-Project/wiki/Evidencias-de-Ceremonias)
 
 
 ## 2.2 Exploración de antecedentes y aplicaciones similares
-Identifique por lo menos 3 aplicaciones que tengan funcionalidades
-similares a las que se tiene planeado implementar en el proyecto. Por
-cada aplicación identificada, indique URL de acceso, agregue pantallas
-de la aplicación y también una breve descripción del factor que
-diferencia a esta aplicación versus la que se está construyendo.
 
 | Coursera  | Udemy | edX |
 | ------------- | ------------- | ------------- |
