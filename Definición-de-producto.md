@@ -109,10 +109,6 @@ Esto engloba a **Profesores, Mentores, y Curadores de Contenido.**
 
 ## 1.5 Glosario de términos 
 
-Aquí tienes las definiciones con un poco más de detalle, incluyendo la explicación de qué es un framework:
-
-### **Glosario de Términos**
-
 1. **Aplicación Web**: 
    Un programa que los usuarios pueden acceder y usar a través de un navegador web en dispositivos como computadoras, tabletas o teléfonos móviles. Las aplicaciones web son interactivas y se ejecutan en un servidor.
 
