@@ -71,7 +71,7 @@ Interacción con componentes de hardware y software como
 Esto engloba a **Desarrolladores de Software y Programadores** y **Estudiantes de Tecnología**
 
 1. Registro e Inicio de Sesión: 
-   - El desarrollador se registra en la plataforma o inicia sesión utilizando un sistema de autenticación.
+   - El usuario se registra en la plataforma o inicia sesión utilizando un sistema de autenticación.
 
 2. Búsqueda y Selección de Ruta de Aprendizaje:
    - Navega por las categorías o utiliza la barra de búsqueda para encontrar una ruta de aprendizaje específica.
@@ -91,7 +91,7 @@ Esto engloba a **Desarrolladores de Software y Programadores** y **Estudiantes d
 Esto engloba a **Profesores, Mentores y Curadores de Contenido**
 
 1. Registro e Inicio de Sesión:
-   -  El profesor, mentor o curador se registra o inicia sesión.
+   -  El gestor de contenido se registra o inicia sesión.
 
 2. Creación y Curación de Rutas:
    - Utiliza herramientas en la plataforma para crear una nueva ruta de aprendizaje o curar una existente.
