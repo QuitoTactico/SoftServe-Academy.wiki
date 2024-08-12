@@ -1,1 +1,5 @@
-Welcome to the SoftServe-Project wiki!
+### **Welcome to SoftServe Academy**
+
+**SoftServe Academy** is a collaborative platform designed to create, evaluate, curate, organize, and share personalized learning paths tailored for the technology industry. In an era where continuous and autonomous learning is crucial, this platform bridges the gap by offering structured, curated, and user-specific educational resources that go beyond simple lists of links. By leveraging advanced algorithms, the platform generates customized learning paths based on individual users' knowledge, learning goals, time availability, and content preferences. 
+
+Key users include Software Developers, Programmers, Technology Students, Professors, Mentors, and Content Curators. Users can explore personalized learning paths, consume high-quality content, and track their progress, while content curators ensure the relevance and quality of the educational materials. The platform is built using modern technologies, including a React-based frontend and a Python-based backend with frameworks such as FastAPI or Django.
