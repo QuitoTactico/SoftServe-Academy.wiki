@@ -108,8 +108,61 @@ Esto engloba a **Profesores, Mentores, y Curadores de Contenido.**
 ![softserve_flujo_usuario](https://github.com/user-attachments/assets/997bb606-0c6b-465e-b4cc-6ad0122e82d1)
 
 ## 1.5 Glosario de términos 
-Identifique e incluya una definición de los conceptos, términos o
-expresiones particulares al problema que se está trabajando.
+
+Aquí tienes las definiciones con un poco más de detalle, incluyendo la explicación de qué es un framework:
+
+### **Glosario de Términos**
+
+1. **Aplicación Web**: 
+   Un programa que los usuarios pueden acceder y usar a través de un navegador web en dispositivos como computadoras, tabletas o teléfonos móviles. Las aplicaciones web son interactivas y se ejecutan en un servidor.
+
+2. **Backend**:
+   La parte "trasera" de una aplicación que maneja la lógica de negocio, procesos, y la gestión de datos. Es responsable de la conexión entre el frontend y la base de datos, asegurando que todo funcione correctamente, aunque no sea visible para el usuario final.
+
+3. **Frontend**:
+   La parte "delantera" o visible de una aplicación web con la que los usuarios interactúan directamente. Incluye todo lo que el usuario ve y utiliza, como botones, formularios, y gráficos. Se desarrolla utilizando tecnologías como HTML, CSS, y JavaScript.
+
+4. **FastAPI**:
+   Un framework de Python que permite crear APIs (Interfaz de Programación de Aplicaciones) de manera rápida y eficiente. Es conocido por su alto rendimiento y facilidad de uso, ideal para desarrollar servicios web que respondan a las solicitudes de los usuarios.
+
+5. **Django**:
+   Un framework web en Python diseñado para facilitar el desarrollo rápido de aplicaciones seguras y escalables. Proporciona muchas herramientas preconstruidas, como autenticación y administración de bases de datos, para que los desarrolladores puedan enfocarse en aspectos específicos de su proyecto.
+
+6. **React**:
+   Una biblioteca de JavaScript para construir interfaces de usuario dinámicas y interactivas. React permite crear componentes reutilizables que gestionan la vista de la aplicación de manera eficiente, mejorando la experiencia del usuario.
+
+7. **Framework**:
+   Un conjunto de herramientas y bibliotecas que proporcionan una estructura básica para desarrollar software, facilitando y agilizando el trabajo del desarrollador. Los frameworks incluyen reglas y patrones de diseño predefinidos que ayudan a construir aplicaciones de manera más rápida y con menos errores.
+
+8. **API**:
+   Un conjunto de reglas y protocolos que permite que diferentes aplicaciones se comuniquen entre sí. Las APIs permiten integrar funcionalidades externas en una aplicación, como servicios de pago o redes sociales.
+
+9. **Autenticación**:
+   El proceso de verificar la identidad de un usuario que intenta acceder a un sistema. Comúnmente se realiza mediante un nombre de usuario y una contraseña, aunque también puede incluir métodos más avanzados como la autenticación de dos factores.
+
+10. **Curación de Contenidos**:
+    El proceso de seleccionar, organizar y presentar contenido educativo de manera que sea relevante y útil para los usuarios. Los curadores de contenido aseguran que el material disponible en una plataforma sea de alta calidad y esté bien estructurado.
+
+11. **Ruta de Aprendizaje**:
+    Un itinerario de estudio que guía al usuario a través de una serie de recursos y actividades para adquirir una habilidad o conocimiento específico. Las rutas pueden ser personalizadas según las necesidades y preferencias del usuario.
+
+12. **Evaluación Interactiva**:
+    Herramientas y actividades dentro de una plataforma de aprendizaje que permiten medir el conocimiento y las habilidades adquiridas por el usuario, como quizzes y ejercicios prácticos.
+
+13. **Scrum Master**:
+    Un rol en la metodología ágil Scrum, encargado de guiar al equipo de desarrollo, asegurar que se sigan los procesos adecuados, y eliminar cualquier obstáculo que pueda impedir el progreso del proyecto.
+
+14. **UX/UI**:
+    UX (Experiencia de Usuario) se refiere a cómo un usuario se siente al interactuar con un producto o servicio. UI (Interfaz de Usuario) es el diseño gráfico de la interfaz a través de la cual el usuario interactúa con ese producto. Ambos aspectos buscan mejorar la usabilidad y satisfacción del usuario.
+
+15. **Bases de Datos Relacionales**:
+    Sistemas de almacenamiento de datos que organizan la información en tablas con filas y columnas. Utilizan el lenguaje SQL para gestionar y manipular los datos, permitiendo consultas complejas y relaciones entre diferentes tablas.
+
+16. **NoSQL**:
+    Un tipo de base de datos que no sigue el modelo relacional tradicional. Es más flexible y escalable, diseñado para manejar grandes volúmenes de datos distribuidos y no estructurados, comúnmente usado en aplicaciones que requieren alta disponibilidad y rendimiento.
+
+17. **APIs de Terceros**:
+    APIs proporcionadas por servicios externos que pueden ser integradas en una aplicación para extender su funcionalidad, como integrar un sistema de pago o conectarse a redes sociales.
 
 # Sección 2. Determinación de necesidades
 
