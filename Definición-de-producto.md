@@ -68,43 +68,49 @@ Interacción con componentes de hardware y software como
 ## 1.4 Descripción del proceso de interacción
 
 ### 1. Usuario de Rutas de Aprendizaje
-Esto engloba a **Desarrolladores de Software y Programadores** y **Estudiantes de Tecnología**
+Esto engloba a Desarrolladores de Software, Programadores, y Estudiantes de Tecnología.
 
-1. Registro e Inicio de Sesión: 
+1. **Registro e Inicio de Sesión:**
    - El usuario se registra en la plataforma o inicia sesión utilizando un sistema de autenticación.
 
-2. Búsqueda y Selección de Ruta de Aprendizaje:
-   - Navega por las categorías o utiliza la barra de búsqueda para encontrar una ruta de aprendizaje específica.
-   - Selecciona una ruta de aprendizaje de su interés y revisa el contenido y los objetivos de la misma.
+2. **Configuración del Perfil:**
+   - El usuario completa su perfil indicando su nivel de conocimiento actual en diversas tecnologías, lo que desea aprender, el tiempo disponible, y sus preferencias de contenido (videos, lecturas, ejercicios, etc.).
 
-3. Consumo del Contenido:
-   - Accede a los recursos (videos, lecturas, ejercicios) de la ruta de aprendizaje de manera secuencial.
+3. **Generación de Ruta de Aprendizaje:**
+   - Con base en los parámetros ingresados, la plataforma genera automáticamente una ruta de aprendizaje personalizada que incluye contenido relevante y secuencial.
+
+4. **Consumo del Contenido:**
+   - Accede a los recursos (videos, lecturas, ejercicios) proporcionados en la ruta generada.
    - Marca las secciones completadas.
 
-4. Evaluación y Retroalimentación:
+5. **Evaluación y Retroalimentación:**
    - Completa evaluaciones interactivas (quizzes, ejercicios de código) para medir su comprensión.
    - Proporciona retroalimentación sobre la calidad y utilidad del contenido.
 
-[DIAGRAMA DE FLUJO EN PROCESO]
+6. **Monitoreo de Progreso:**
+   - Puede ver su progreso en la ruta, recibir recomendaciones adicionales, o ajustes en la ruta según nuevas preferencias.
 
-### Gestores de Contenido
-Esto engloba a **Profesores, Mentores y Curadores de Contenido**
+**Inicio de Sesión/Registro → Configuración de Perfil → Generación de Ruta → Consumo de Contenido → Evaluación → Retroalimentación → Monitoreo de Progreso.**
 
-1. Registro e Inicio de Sesión:
-   -  El gestor de contenido se registra o inicia sesión.
+### 2. Gestores de Contenido
+Esto engloba a **Profesores, Mentores, y Curadores de Contenido.**
 
-2. Creación y Curación de Rutas:
-   - Utiliza herramientas en la plataforma para crear una nueva ruta de aprendizaje o curar una existente.
+1. **Registro e Inicio de Sesión:**
+   - El gestor de contenido se registra o inicia sesión.
 
-3. Asignación de Rutas a Estudiantes:
-   - Asigna rutas de aprendizaje a sus estudiantes y define los objetivos de evaluación.
+2. **Creación y Curación de Contenido:**
+   - Sube o vincula recursos educativos externos (videos, lecturas, ejercicios) y los clasifica según tecnologías enseñadas, habilidades requeridas, nivel de dificultad, y otros parámetros relevantes.
+   - Actualiza o ajusta el contenido según las necesidades de los usuarios o la retroalimentación recibida.
 
-4. Monitoreo y Evaluación del Progreso:
-   - Monitorea el progreso de los estudiantes a través de un panel de control.
-   - Proporciona retroalimentación personalizada y guía a los estudiantes según sea necesario.
+3. **Asignación de Parámetros:**
+   - Define tecnologías necesarias, habilidades, y niveles de conocimiento previos que el usuario debe tener para acceder al contenido.
 
-5. Actualización de Contenido:
-   - Actualiza o ajusta las rutas de aprendizaje basándose en la retroalimentación de los estudiantes.
+4. **Monitoreo y Evaluación del Uso del Contenido:**
+   - Monitorea el uso del contenido a través de un panel de control.
+   - Proporciona recomendaciones y actualizaciones basadas en las estadísticas de uso y el feedback recibido.
+
+**Inicio de Sesión/Registro → Creación y Curación de Contenido → Asignación de Parámetros → Monitoreo del Uso del Contenido**
+
 
 [DIAGRAMA DE FLUJO EN PROCESO]
 
