@@ -38,10 +38,6 @@ Una tabla que lista los integrantes del equipo, una forma de contacto y el rol q
   - Descripción: Profesionales dedicados a la enseñanza de tecnologías que buscan recursos estructurados para apoyar la formación de sus alumnos. Estos usuarios tienen experiencia en la enseñanza y buscan herramientas para facilitar el proceso de aprendizaje.
   - Interacción con el sistema: Utilizan la plataforma para crear y compartir rutas de aprendizaje con sus alumnos, evaluar el progreso de sus estudiantes, y proporcionar retroalimentación y orientación personalizada.
 
-- Reclutadores y Empresas de Tecnología:
-  - Descripción: Profesionales en recursos humanos y empresas de tecnología que buscan evaluar y mejorar las competencias técnicas de sus empleados o candidatos potenciales.
-  - Interacción con el sistema: Utilizan la plataforma para diseñar rutas de aprendizaje específicas para sus empleados, evaluar habilidades técnicas y certificar el cumplimiento de las rutas de aprendizaje como parte del proceso de desarrollo profesional continuo.
-
 - Curadores de Contenido:
   - Descripción: Expertos en diversas tecnologías que colaboran en la selección y evaluación del contenido disponible en la plataforma para asegurar su calidad y relevancia.
   - Interacción con el sistema: Participan en la creación, organización y curación de rutas de aprendizaje, evaluando y seleccionando recursos que cumplan con altos estándares de calidad.
