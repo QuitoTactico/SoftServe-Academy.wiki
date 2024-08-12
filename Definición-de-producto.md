@@ -59,7 +59,7 @@ Interacción con componentes de hardware y software como
 
 ### Diagrama de contexto
 
-[EN PROCESO]
+![SoftServe_diagrama_de_contexto drawio](https://github.com/user-attachments/assets/df1b4e91-0b27-4a6e-9776-8286f35022df)
 
 ## 1.4 Descripción del proceso de interacción
 
