@@ -86,8 +86,6 @@ Esto engloba a Desarrolladores de Software, Programadores, y Estudiantes de Tecn
 6. **Monitoreo de Progreso:**
    - Puede ver su progreso en la ruta, recibir recomendaciones adicionales, o ajustes en la ruta según nuevas preferencias.
 
-**Inicio de Sesión/Registro → Configuración de Perfil → Generación de Ruta → Consumo de Contenido → Evaluación → Retroalimentación → Monitoreo de Progreso.**
-
 ### 2. Gestores de Contenido
 Esto engloba a **Profesores, Mentores, y Curadores de Contenido.**
 
@@ -105,10 +103,9 @@ Esto engloba a **Profesores, Mentores, y Curadores de Contenido.**
    - Monitorea el uso del contenido a través de un panel de control.
    - Proporciona recomendaciones y actualizaciones basadas en las estadísticas de uso y el feedback recibido.
 
-**Inicio de Sesión/Registro → Creación y Curación de Contenido → Asignación de Parámetros → Monitoreo del Uso del Contenido**
+### Diagramas de Flujo
 
-
-[DIAGRAMA DE FLUJO EN PROCESO]
+![softserve_flujo_usuario](https://github.com/user-attachments/assets/997bb606-0c6b-465e-b4cc-6ad0122e82d1)
 
 ## 1.5 Glosario de términos 
 Identifique e incluya una definición de los conceptos, términos o
