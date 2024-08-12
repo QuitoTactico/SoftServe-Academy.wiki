@@ -32,36 +32,3 @@ Diagrama que describa la solución arquitectónica del sistema, ver
 imagen de ejemplo debajo. Justifique la selección arquitectónica
 hecha acorde al tipo de aplicación y los requisitos no funcionales
 prioritarios
-
-# Plantilla sugerida
-
-## Equipo de trabajo 
-Indicar los diferentes roles presentes en el proyecto y sus nombres
-propios asociados, es decir, el equipo del proyecto, incluir también
-los skills con los que cuenta cada integrante del equipo
-
-## Alcance
-Indicar en términos de las historias de usuario (backlog) cuáles
-serán probadas, cuáles no, en qué entornos, qué tipo de pruebas se
-llevarán a cabo. Muy importante dejar claro qué cosas se prueban, y
-qué cosas no.
-
-## Estrategia
-En este item se incluye: todas las actividades que se desarrollarán
-como parte de las pruebas del software. Se debe hacer mención de
-todas aquellas tareas asociadas al ciclo de vida de pruebas con sus
-respectivos detalles (planeación, diseño, ejecución, reporte de
-resultados). Cada actividad del ciclo tiene unas tareas más
-detalladas.
-
-## Recursos y costos
-Se deben valorar y costear todos los recursos (software, hardware,
-personas, otros) que se requieran para llevar a cabo las actividades
-mencionadas en la estrategia. Incluir costos de los ingenieros, por
-ejemplo: ¿un tester cuánto cobra por hora? ¿un analista cuánto
-puede costar en el marco de este proyecto?
-
-## Tipos de pruebas y técnicas
-teniendo en cuenta los acuerdos de clase, se indicará qué tipos de
-pruebas llevar a cabo y bajo qué técnicas (caja negra, caja blanca,
-caja gris, etc)
