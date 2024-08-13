@@ -1,15 +1,9 @@
 # Sprint 0
 
-Número de la sesión y fecha en que se realizó.
-Técnica seleccionada para la sesión y su descripción.
-Evidencias de la reunión (p.ej, capturas de pantalla)
-Conflictos presentados en la reunión.
-Tema tratado en la sesión.
-Participantes de la sesión.
-
 | Número de sesión  | Fecha | Técnica seleccionada  | Evidencias | Conflictos en la reunión | Temas tratados | Participantes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 0  | 6/08/2024 | Entrevista  | Sección 1.1 | La escogencia de tecnologías y lenguajes con los que se iba a trabajar resultó un poco dificultoso | Contextualización del sistema, stack de tecnologías, metodología de trabajo y fechas de entrega y reuniones | Pablo, Miguel, Esteban, León, Jonathan, Moisés |
+| 0  | 6/08/2024 | Entrevista  | Sección 1.1 | La escogencia de tecnologías y lenguajes con los que se iba a trabajar resultó un poco complicado| Contextualización del sistema, stack de tecnologías, metodología de trabajo y fechas de entrega y reuniones | Pablo, Miguel, Esteban, León, Jonathan, Moisés |
+| 1  | 13/08/2024 | Entrevista  | Sección 1.1 | Decidir el alcance del proyecto ya que no surgió de una demanda real. | Dudas generales sobre alcance, retroalimentación sobre nuestro progreso, y una mejor definición/acuerdo de los requisitos a tratar (dando su visto bueno sobre ellos). | Pablo, Miguel, Esteban, León, Jonathan |
 
 ## Sección 1.1
 
