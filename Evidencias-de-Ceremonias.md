@@ -24,3 +24,6 @@ Posterior a eso, acordamos tener un grupo con él incluído, para tener un conta
 
 Se nos compartió un documento con la información detallada del proyecto
 ![image](https://github.com/user-attachments/assets/61d9b599-fc86-481e-8f01-076346c0632f)
+
+Hicimos una segunda llamada con el señor León para que le diera el visto bueno a nuestro progreso, y responder dudas generales sobre el alcance del proyecto.
+![image](https://github.com/user-attachments/assets/86d3d3ec-fa17-4bf0-99cf-4a38aef9006b)
