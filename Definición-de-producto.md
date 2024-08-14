@@ -186,6 +186,9 @@ https://www.canva.com/design/DAGNmQo9cV4/70Tj-X6EjL4qQvjo5Bt2OQ/edit?utm_content
 
 #### 3.2 Product Backlog
 
+![image](https://github.com/user-attachments/assets/4e1d70a6-083c-455b-b17c-ff2c98516d3f)
+![image](https://github.com/user-attachments/assets/9a258331-830b-4f72-b2b2-cea139fa5713)
+
 https://github.com/users/QuitoTactico/projects/2
 
 ### Section 4. Sprint Backlog
