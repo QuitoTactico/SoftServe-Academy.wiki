@@ -89,7 +89,7 @@ Develop the class diagram for the project – this class diagram will focus on t
 
 ## 6. System Component Diagram
 
-![P2_components2 drawio](https://github.com/user-attachments/assets/1603f67a-a526-4949-ba26-9a9cd3699315)
+![WhatsApp Image 2024-08-14 at 15 52 26_fc6eb075](https://github.com/user-attachments/assets/d3aff866-343b-4c25-83d4-c05fb4cd2b1c)
 
 The architectural solution chosen for the system is based on a modular, component-based approach. This approach is well-suited for the type of application—a collaborative learning platform—because it allows for flexibility, scalability, and maintainability. The priority non-functional requirements such as security, performance, scalability, and usability are addressed through the careful selection and interaction of components.
 
