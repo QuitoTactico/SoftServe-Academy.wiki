@@ -19,7 +19,8 @@ A table listing the team members, a contact method, and the role they play (deve
 | Pablo Baez Santamaria         | pbaezs@eafit.edu.co        | UX/UI, Scrum Master           |
 
 #### 1.3 Target Audience and Context
-##### Target Audience:
+
+**Target Audience:**
 
 - **Software Developers and Programmers:**
   - **Description:** Professionals in the software industry looking to improve or update their technical skills in programming languages, frameworks, and emerging technologies. These users have prior experience in software development and are familiar with advanced technical concepts.
@@ -37,7 +38,7 @@ A table listing the team members, a contact method, and the role they play (deve
   - **Description:** Experts in various technologies who collaborate in selecting and evaluating the content available on the platform to ensure its quality and relevance.
   - **Interaction with the system:** They participate in the creation, organization, and curation of learning paths, evaluating and selecting resources that meet high-quality standards.
 
-##### System Context:
+**System Context:**
 Interaction with hardware and software components such as
 
 - **Frontend (Client):**
@@ -52,7 +53,7 @@ Interaction with hardware and software components such as
   - **Third-Party APIs:** Educational content APIs.
   - **Evaluation and Certification Platforms:** External tools that could be integrated to assess user progress and issue certifications. (Optional, probably will not be integrated)
 
-##### Context Diagram
+**Context Diagram**
 ![SoftServe_context_diagram drawio](https://github.com/user-attachments/assets/df1b4e91-0b27-4a6e-9776-8286f35022df)
 
 #### 1.4 Interaction Process Description
@@ -97,7 +98,7 @@ This includes **Teachers, Mentors, and Content Curators.**
    - Monitor content usage through a control panel.
    - Provide recommendations and updates based on usage statistics and received feedback.
 
-##### Flow Diagrams
+**Flow Diagrams**
 
 ![softserve_user_flow](https://github.com/user-attachments/assets/997bb606-0c6b-465e-b4cc-6ad0122e82d1)
 
