@@ -1,223 +1,202 @@
-# Sección 1. Generalidades del proyecto 
+### Section 1. Project Overview
 
-## 1.1 Descripción del problema y su solución software
-La Empresa SoftServe nos solicitó un Diseñador de rutas de aprendizaje Tech.
+#### 1.1 Problem Description and Software Solution
+The company SoftServe requested a Tech Learning Path Designer.
 
-El aprendizaje permanente y autónomo es una de las principales características en la
-industria de la tecnología. Es posible encontrar en internet casi todos los recursos necesarios para
-aprender un lenguaje de programación, framework, tecnología o rol; pero no es tan simple encontrar
-contenido curado, organizarlo más allá de una lista de enlaces, evaluarlo o compartirlo. Este proyecto
-busca el desarrollo de una plataforma colaborativa para la construcción, evaluación, curación, organización
-y difusión de rutas de aprendizaje orientadas a la industria de la tecnología.
+Lifelong and autonomous learning is one of the main characteristics of the technology industry. It is possible to find almost all the necessary resources on the internet to learn a programming language, framework, technology, or role; however, finding curated content, organizing it beyond a list of links, evaluating it, or sharing it is not as simple. This project seeks to develop a collaborative platform for the construction, evaluation, curation, organization, and dissemination of learning paths oriented toward the technology industry.
 
-Planeamos darle solución desarrollando una aplicación web, usando un framework de Javascript como React en el frontend y un framework basado en Python como son FastAPI o Django en el backend.
+We plan to solve this by developing a web application using a Javascript framework like React for the frontend and a Python-based framework such as FastAPI or Django for the backend.
 
-## 1.2 Personas y roles del proyecto
-Una tabla que lista los integrantes del equipo, una forma de contacto y el rol que desempeña (desarrollador, arquitecto, analista, tester o SCRUM Máster)
+#### 1.2 Project Members and Roles
+A table listing the team members, a contact method, and the role they play (developer, architect, analyst, tester, or SCRUM Master).
 
-|Nombre|Correo|Rol|
-|-|-|-|
-|Esteban Vergara Giraldo|evergarag@eafit.edu.co|Desarrollador, Arquitecto|
-|Miguel Ángel Cock Cano|macockc@eafit.edu.co|Tester|
-|Jonathan Betancur Espinosa|jbetancur3@eafit.edu.co|Desarrollador|
-|Moises David Arrieta Hernandez|mdarrietah@eafit.edu.co|Analista|
-|Pablo Baez Santamaria|pbaezs@eafit.edu.co|UX/UI, Scrum Master|
+| Name                         | Email                      | Role                          |
+|------------------------------|----------------------------|-------------------------------|
+| Esteban Vergara Giraldo       | evergarag@eafit.edu.co     | Developer, Architect          |
+| Miguel Ángel Cock Cano        | macockc@eafit.edu.co       | Tester                        |
+| Jonathan Betancur Espinosa    | jbetancur3@eafit.edu.co    | Developer                     |
+| Moises David Arrieta Hernandez| mdarrietah@eafit.edu.co    | Analyst                       |
+| Pablo Baez Santamaria         | pbaezs@eafit.edu.co        | UX/UI, Scrum Master           |
 
-## 1.3 Público objetivo y contexto
-### Público Objetivo:
+#### 1.3 Target Audience and Context
+##### Target Audience:
 
-- Desarrolladores de Software y Programadores:
-  - Descripción: Profesionales en la industria del software que buscan mejorar o actualizar sus habilidades técnicas en lenguajes de programación, frameworks y tecnologías emergentes. Estos usuarios tienen experiencia previa en desarrollo de software y están familiarizados con conceptos técnicos avanzados.
-  - Interacción con el sistema: Utilizan la plataforma para acceder a rutas de aprendizaje personalizadas y curadas que les permiten aprender de manera más eficiente y organizada. También pueden contribuir con la creación y curación de rutas, compartir recursos, y evaluar el contenido.
+- **Software Developers and Programmers:**
+  - **Description:** Professionals in the software industry looking to improve or update their technical skills in programming languages, frameworks, and emerging technologies. These users have prior experience in software development and are familiar with advanced technical concepts.
+  - **Interaction with the system:** They use the platform to access personalized and curated learning paths that allow them to learn more efficiently and in an organized manner. They can also contribute to the creation and curation of paths, share resources, and evaluate content.
 
-- Estudiantes de Tecnología:
-  - Descripción: Estudiantes de carreras relacionadas con la informática, ingeniería de software, ciencias de la computación o áreas afines que buscan complementar su educación formal con conocimientos prácticos en tecnologías específicas.
-  - Interacción con el sistema: Acceden a rutas de aprendizaje para guiar su autoaprendizaje, participar en evaluaciones y actividades interactivas, y colaborar con otros estudiantes en el intercambio de recursos y conocimientos.
+- **Technology Students:**
+  - **Description:** Students in fields related to computer science, software engineering, or similar areas who seek to complement their formal education with practical knowledge in specific technologies.
+  - **Interaction with the system:** They access learning paths to guide their self-study, participate in evaluations and interactive activities, and collaborate with other students in exchanging resources and knowledge.
 
-- Profesores y Mentores:
-  - Descripción: Profesionales dedicados a la enseñanza de tecnologías que buscan recursos estructurados para apoyar la formación de sus alumnos. Estos usuarios tienen experiencia en la enseñanza y buscan herramientas para facilitar el proceso de aprendizaje.
-  - Interacción con el sistema: Utilizan la plataforma para crear y compartir rutas de aprendizaje con sus alumnos, evaluar el progreso de sus estudiantes, y proporcionar retroalimentación y orientación personalizada.
+- **Teachers and Mentors:**
+  - **Description:** Professionals dedicated to teaching technologies who seek structured resources to support their students' learning. These users have teaching experience and are looking for tools to facilitate the learning process.
+  - **Interaction with the system:** They use the platform to create and share learning paths with their students, evaluate their students' progress, and provide personalized feedback and guidance.
 
-- Curadores de Contenido:
-  - Descripción: Expertos en diversas tecnologías que colaboran en la selección y evaluación del contenido disponible en la plataforma para asegurar su calidad y relevancia.
-  - Interacción con el sistema: Participan en la creación, organización y curación de rutas de aprendizaje, evaluando y seleccionando recursos que cumplan con altos estándares de calidad.
+- **Content Curators:**
+  - **Description:** Experts in various technologies who collaborate in selecting and evaluating the content available on the platform to ensure its quality and relevance.
+  - **Interaction with the system:** They participate in the creation, organization, and curation of learning paths, evaluating and selecting resources that meet high-quality standards.
 
-### Contexto del Sistema:
-Interacción con componentes de hardware y software como
+##### System Context:
+Interaction with hardware and software components such as
 
-- Frontend (Cliente):
-  - Hardware: Dispositivos de los usuarios finales, que pueden incluir PCs, laptops, tablets y smartphones.
-  - Software: Navegadores web modernos compatibles con React (Google Chrome, Mozilla Firefox, Safari, etc.).
+- **Frontend (Client):**
+  - **Hardware:** End-user devices, which may include PCs, laptops, tablets, and smartphones.
+  - **Software:** Modern web browsers compatible with React (Google Chrome, Mozilla Firefox, Safari, etc.).
 
-- Backend (Servidor):
-  - Hardware: Servidores en la nube que soportan la ejecución de aplicaciones web. Estos servidores deben ser escalables para manejar múltiples solicitudes simultáneas.
-  - Software: Frameworks como FastAPI o Django, bases de datos relacionales o NoSQL (dependiendo de la elección del proyecto), y servicios de autenticación y seguridad.
+- **Backend (Server):**
+  - **Hardware:** Cloud servers that support the execution of web applications. These servers must be scalable to handle multiple simultaneous requests.
+  - **Software:** Frameworks such as FastAPI or Django, relational or NoSQL databases (depending on the project's choice), and authentication and security services.
 
-- Sistemas Externos:
-  - APIs de Terceros: APIs de contenido educativo.
-  - Plataformas de Evaluación y Certificación: Herramientas externas que podrían integrarse para evaluar el progreso de los usuarios y emitir certificaciones. (Opcional, probablemente no se integre)
+- **External Systems:**
+  - **Third-Party APIs:** Educational content APIs.
+  - **Evaluation and Certification Platforms:** External tools that could be integrated to assess user progress and issue certifications. (Optional, probably will not be integrated)
 
-### Diagrama de contexto
+##### Context Diagram
+![SoftServe_context_diagram drawio](https://github.com/user-attachments/assets/df1b4e91-0b27-4a6e-9776-8286f35022df)
 
-![SoftServe_diagrama_de_contexto drawio](https://github.com/user-attachments/assets/df1b4e91-0b27-4a6e-9776-8286f35022df)
+#### 1.4 Interaction Process Description
 
-## 1.4 Descripción del proceso de interacción
+##### 1. Learning Path User
+This includes Software Developers, Programmers, and Technology Students.
 
-### 1. Usuario de Rutas de Aprendizaje
-Esto engloba a Desarrolladores de Software, Programadores, y Estudiantes de Tecnología.
+1. **Registration and Login:**
+   - The user registers on the platform or logs in using an authentication system.
 
-1. **Registro e Inicio de Sesión:**
-   - El usuario se registra en la plataforma o inicia sesión utilizando un sistema de autenticación.
+2. **Profile Configuration:**
+   - The user completes their profile by indicating their current knowledge level in various technologies, what they want to learn, the time available, and their content preferences (videos, readings, exercises, etc.).
 
-2. **Configuración del Perfil:**
-   - El usuario completa su perfil indicando su nivel de conocimiento actual en diversas tecnologías, lo que desea aprender, el tiempo disponible, y sus preferencias de contenido (videos, lecturas, ejercicios, etc.).
+3. **Learning Path Generation:**
+   - Based on the parameters entered, the platform automatically generates a personalized learning path that includes relevant and sequential content.
 
-3. **Generación de Ruta de Aprendizaje:**
-   - Con base en los parámetros ingresados, la plataforma genera automáticamente una ruta de aprendizaje personalizada que incluye contenido relevante y secuencial.
+4. **Content Consumption:**
+   - Access the resources (videos, readings, exercises) provided in the generated path.
+   - Mark completed sections.
 
-4. **Consumo del Contenido:**
-   - Accede a los recursos (videos, lecturas, ejercicios) proporcionados en la ruta generada.
-   - Marca las secciones completadas.
+5. **Evaluation and Feedback:**
+   - Complete interactive assessments (quizzes, coding exercises) to measure their understanding.
+   - Provide feedback on the quality and usefulness of the content.
 
-5. **Evaluación y Retroalimentación:**
-   - Completa evaluaciones interactivas (quizzes, ejercicios de código) para medir su comprensión.
-   - Proporciona retroalimentación sobre la calidad y utilidad del contenido.
+6. **Progress Monitoring:**
+   - View their progress on the path, receive additional recommendations, or adjust the path according to new preferences.
 
-6. **Monitoreo de Progreso:**
-   - Puede ver su progreso en la ruta, recibir recomendaciones adicionales, o ajustes en la ruta según nuevas preferencias.
+##### 2. Content Managers
+This includes **Teachers, Mentors, and Content Curators.**
 
-### 2. Gestores de Contenido
-Esto engloba a **Profesores, Mentores, y Curadores de Contenido.**
+1. **Registration and Login:**
+   - The content manager registers or logs in.
 
-1. **Registro e Inicio de Sesión:**
-   - El gestor de contenido se registra o inicia sesión.
+2. **Content Creation and Curation:**
+   - Upload or link external educational resources (videos, readings, exercises) and classify them according to the technologies taught, required skills, difficulty level, and other relevant parameters.
+   - Update or adjust the content according to user needs or received feedback.
 
-2. **Creación y Curación de Contenido:**
-   - Sube o vincula recursos educativos externos (videos, lecturas, ejercicios) y los clasifica según tecnologías enseñadas, habilidades requeridas, nivel de dificultad, y otros parámetros relevantes.
-   - Actualiza o ajusta el contenido según las necesidades de los usuarios o la retroalimentación recibida.
+3. **Parameter Assignment:**
+   - Define necessary technologies, skills, and prior knowledge levels that the user must have to access the content.
 
-3. **Asignación de Parámetros:**
-   - Define tecnologías necesarias, habilidades, y niveles de conocimiento previos que el usuario debe tener para acceder al contenido.
+4. **Content Usage Monitoring and Evaluation:**
+   - Monitor content usage through a control panel.
+   - Provide recommendations and updates based on usage statistics and received feedback.
 
-4. **Monitoreo y Evaluación del Uso del Contenido:**
-   - Monitorea el uso del contenido a través de un panel de control.
-   - Proporciona recomendaciones y actualizaciones basadas en las estadísticas de uso y el feedback recibido.
+##### Flow Diagrams
 
-### Diagramas de Flujo
+![softserve_user_flow](https://github.com/user-attachments/assets/997bb606-0c6b-465e-b4cc-6ad0122e82d1)
 
-![softserve_flujo_usuario](https://github.com/user-attachments/assets/997bb606-0c6b-465e-b4cc-6ad0122e82d1)
+#### 1.5 Glossary of Terms
 
-## 1.5 Glosario de términos 
+1. **Web Application:**
+   A program that users can access and use through a web browser on devices like computers, tablets, or mobile phones. Web applications are interactive and run on a server.
 
-1. **Aplicación Web**: 
-   Un programa que los usuarios pueden acceder y usar a través de un navegador web en dispositivos como computadoras, tabletas o teléfonos móviles. Las aplicaciones web son interactivas y se ejecutan en un servidor.
+2. **Backend:**
+   The "back" part of an application that handles business logic, processes, and data management. It is responsible for connecting the frontend and the database, ensuring everything works correctly, even though it is not visible to the end user.
 
-2. **Backend**:
-   La parte "trasera" de una aplicación que maneja la lógica de negocio, procesos, y la gestión de datos. Es responsable de la conexión entre el frontend y la base de datos, asegurando que todo funcione correctamente, aunque no sea visible para el usuario final.
+3. **Frontend:**
+   The "front" or visible part of a web application with which users directly interact. It includes everything the user sees and uses, such as buttons, forms, and graphics. It is developed using technologies like HTML, CSS, and JavaScript.
 
-3. **Frontend**:
-   La parte "delantera" o visible de una aplicación web con la que los usuarios interactúan directamente. Incluye todo lo que el usuario ve y utiliza, como botones, formularios, y gráficos. Se desarrolla utilizando tecnologías como HTML, CSS, y JavaScript.
+4. **FastAPI:**
+   A Python framework that allows creating APIs (Application Programming Interface) quickly and efficiently. It is known for its high performance and ease of use, ideal for developing web services that respond to user requests.
 
-4. **FastAPI**:
-   Un framework de Python que permite crear APIs (Interfaz de Programación de Aplicaciones) de manera rápida y eficiente. Es conocido por su alto rendimiento y facilidad de uso, ideal para desarrollar servicios web que respondan a las solicitudes de los usuarios.
+5. **Django:**
+   A Python web framework designed to facilitate the rapid development of secure and scalable applications. It provides many pre-built tools, such as authentication and database management, allowing developers to focus on specific aspects of their project.
 
-5. **Django**:
-   Un framework web en Python diseñado para facilitar el desarrollo rápido de aplicaciones seguras y escalables. Proporciona muchas herramientas preconstruidas, como autenticación y administración de bases de datos, para que los desarrolladores puedan enfocarse en aspectos específicos de su proyecto.
+6. **React:**
+   A JavaScript library for building dynamic and interactive user interfaces. React allows the creation of reusable components that efficiently manage the application's view, improving the user experience.
 
-6. **React**:
-   Una biblioteca de JavaScript para construir interfaces de usuario dinámicas y interactivas. React permite crear componentes reutilizables que gestionan la vista de la aplicación de manera eficiente, mejorando la experiencia del usuario.
+7. **Framework:**
+   A set of tools and libraries that provide a basic structure for developing software, making the developer's job easier and faster. Frameworks include predefined design rules and patterns that help build applications more quickly and with fewer errors.
 
-7. **Framework**:
-   Un conjunto de herramientas y bibliotecas que proporcionan una estructura básica para desarrollar software, facilitando y agilizando el trabajo del desarrollador. Los frameworks incluyen reglas y patrones de diseño predefinidos que ayudan a construir aplicaciones de manera más rápida y con menos errores.
+8. **API:**
+   A set of rules and protocols that allows different applications to communicate. APIs enable the integration of external functionalities into an application, such as payment services or social networks.
 
-8. **API**:
-   Un conjunto de reglas y protocolos que permite que diferentes aplicaciones se comuniquen entre sí. Las APIs permiten integrar funcionalidades externas en una aplicación, como servicios de pago o redes sociales.
+9. **Authentication:**
+   The process of verifying the identity of a user attempting to access a system. It is commonly done through a username and password but can also include more advanced methods like two-factor authentication.
 
-9. **Autenticación**:
-   El proceso de verificar la identidad de un usuario que intenta acceder a un sistema. Comúnmente se realiza mediante un nombre de usuario y una contraseña, aunque también puede incluir métodos más avanzados como la autenticación de dos factores.
+10. **Content Curation:**
+    The process of selecting, organizing, and presenting educational content in a way that is relevant and useful to users. Content curators ensure that the material available on a platform is of high quality and well-structured.
 
-10. **Curación de Contenidos**:
-    El proceso de seleccionar, organizar y presentar contenido educativo de manera que sea relevante y útil para los usuarios. Los curadores de contenido aseguran que el material disponible en una plataforma sea de alta calidad y esté bien estructurado.
+11. **Learning Path:**
+    A study itinerary that guides the user through a series of resources and activities to acquire a specific skill or knowledge. Paths can be personalized according to the user's needs and preferences.
 
-11. **Ruta de Aprendizaje**:
-    Un itinerario de estudio que guía al usuario a través de una serie de recursos y actividades para adquirir una habilidad o conocimiento específico. Las rutas pueden ser personalizadas según las necesidades y preferencias del usuario.
+12. **Interactive Evaluation:**
+    Tools and activities within a learning platform that allow measuring the knowledge and skills acquired by the user, such as quizzes and practical exercises.
 
-12. **Evaluación Interactiva**:
-    Herramientas y actividades dentro de una plataforma de aprendizaje que permiten medir el conocimiento y las habilidades adquiridas por el usuario, como quizzes y ejercicios prácticos.
+13. **Scrum Master:**
+    A role in the agile Scrum methodology, responsible for guiding the development team, ensuring that the proper processes are followed, and removing any obstacles that may hinder the project's progress.
 
-13. **Scrum Master**:
-    Un rol en la metodología ágil Scrum, encargado de guiar al equipo de desarrollo, asegurar que se sigan los procesos adecuados, y eliminar cualquier obstáculo que pueda impedir el progreso del proyecto.
+14. **UX/UI:**
+    UX (User Experience) refers to how a user feels when interacting with a product or service. UI (User Interface) is the graphic design of the interface through which the user interacts with that product. Both aspects aim to improve usability and user satisfaction.
 
-14. **UX/UI**:
-    UX (Experiencia de Usuario) se refiere a cómo un usuario se siente al interactuar con un producto o servicio. UI (Interfaz de Usuario) es el diseño gráfico de la interfaz a través de la cual el usuario interactúa con ese producto. Ambos aspectos buscan mejorar la usabilidad y satisfacción del usuario.
+15. **Relational Databases:**
+    Data storage systems that organize information in tables with rows and columns. They use the SQL language to manage and manipulate data, allowing complex queries and relationships between different tables.
 
-15. **Bases de Datos Relacionales**:
-    Sistemas de almacenamiento de datos que organizan la información en tablas con filas y columnas. Utilizan el lenguaje SQL para gestionar y manipular los datos, permitiendo consultas complejas y relaciones entre diferentes tablas.
+16.
 
-16. **NoSQL**:
-    Un tipo de base de datos que no sigue el modelo relacional tradicional. Es más flexible y escalable, diseñado para manejar grandes volúmenes de datos distribuidos y no estructurados, comúnmente usado en aplicaciones que requieren alta disponibilidad y rendimiento.
+ **NoSQL:**
+    A type of database that does not follow the traditional relational model. It is more flexible and scalable, designed to handle large volumes of distributed and unstructured data, commonly used in applications requiring high availability and performance.
 
-17. **APIs de Terceros**:
-    APIs proporcionadas por servicios externos que pueden ser integradas en una aplicación para extender su funcionalidad, como integrar un sistema de pago o conectarse a redes sociales.
+17. **Third-Party APIs:**
+    APIs provided by external services that can be integrated into an application to extend its functionality, such as integrating a payment system or connecting to social networks.
 
-# Sección 2. Determinación de necesidades
+### Section 2. Needs Assessment
 
-## 2.1 Determinación de necesidades
+#### 2.1 Needs Assessment
 
-Técnicas escogidas para la elaboración y licitación de requisitos:
+Techniques chosen for the elaboration and tender of requirements:
 
-### Entrevistas:
-Las entrevistas son reuniones bien puede ser virtual o presenciales, en las que se plantean una serie de preguntas para obtener las correspondientes respuestas en el contexto de un determinado dominio de problemas para así licitar los requisitos del sistema tanto funcionales como no funcionales por medio de unas historias de usuario.
+##### Interviews:
+Interviews are meetings that can be virtual or face-to-face, where a series of questions are asked to obtain the corresponding answers in the context of a specific problem domain to tender the system's functional and non-functional requirements through user stories.
 
-### Reuniones:
-Se utilizará un esquema de reuniones periódicas con el objetivo de informar los avances del desarrollo, así como corregir problemas o discrepancias entre el requisito del usuario y el sistema desarrollado en caso de que haga falta, con el objetivo de encaminar toda la solución hacia la satisfacción y cumplimiento de requisitos correctamente.
+##### Meetings:
+A scheme of periodic meetings will be used to inform the development progress, correct problems or discrepancies between the user's requirement and the developed system if necessary, with the aim of guiding the entire solution toward the correct fulfillment and satisfaction of requirements.
 
-Para ver las Sesiones: Visitar la página: [Evidencias de ceremonias](https://github.com/QuitoTactico/SoftServe-Project/wiki/Evidencias-de-Ceremonias)
+To view the sessions: Visit the page: [Ceremony Evidence](https://github.com/QuitoTactico/SoftServe-Project/wiki/Evidencias-de-Ceremonias)
 
-
-## 2.2 Exploración de antecedentes y aplicaciones similares
+#### 2.2 Exploration of Background and Similar Applications
 
 | Coursera  | Udemy | edX |
-| ------------- | ------------- | ------------- |
+|-----------|-------|-----|
 | [Coursera](https://www.coursera.org/)  | [Udemy](https://www.udemy.com/)  | [edX](https://www.edx.org/) |
 | ![image](https://github.com/user-attachments/assets/b9f9cbbb-f773-4eba-9834-0c0b271a0d2c)  | ![image](https://github.com/user-attachments/assets/12b21e46-1c2c-4a2e-9d8f-87953ae5bb61)  | ![image](https://github.com/user-attachments/assets/bf942b1b-edb4-4d72-af0e-424d2d15c6d9) |
-| Coursera ofrece una amplia variedad de cursos y especializaciones pero su enfoque es más generalizado. Nuestra plataforma se destaca por la personalización profunda basada en el análisis de las interacciones y las inteligencias individuales de cada usuario, lo que permite crear rutas de aprendizaje únicas y adaptadas a cada necesidad.  | Udemy es una plataforma masiva de cursos online, pero su enfoque es más centrado en la oferta y demanda de cursos, nuestro enfoque se diferencia en que el aprendizaje es más personalizado ya que cada persona tiene su propio ritmo y las rutas se moldean a las inteligencias individuales, no a la producción en masa  | edX ofrece cursos de alta calidad, sin embargo, su estructura tiende a ser rígida y por ende, poco flexible, por lo que nuestro enfoque se basa en aumentar la flexibilidad para mejorar la experiencia de usuario ofreciendo una experiencia más inmersiva y atractiva |
+| Coursera offers a wide variety of courses and specializations, but its approach is more generalized. Our platform stands out for deep personalization based on analyzing the interactions and individual intelligences of each user, allowing the creation of unique learning paths tailored to each need. | Udemy is a massive online course platform, but its approach is more focused on the supply and demand of courses. Our approach differs in that learning is more personalized, as each person has their own pace, and the paths are shaped to individual intelligences, not mass production. | edX offers high-quality courses, but its structure tends to be rigid and, therefore, not very flexible. Our approach is based on increasing flexibility to improve the user experience by offering a more immersive and engaging experience. |
 
+### Section 3. User Story Mapping and Product Backlog
 
-# Sección 3. User story mapping y backlog del producto
-
-## 3.1 Story mapping
-Realice el Story Mapping del sistema que se va a desarrollar; éste
-puede realizarse en páginas como Canva o Miro. Anexar el link al story
-mapping.
+#### 3.1 Story Mapping
+Create the Story Mapping of the system to be developed; this can be done on platforms like Canva or Miro. Attach the link to the story mapping.
 
 https://www.canva.com/design/DAGNmQo9cV4/70Tj-X6EjL4qQvjo5Bt2OQ/edit?utm_content=DAGNmQo9cV4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
-## 3.2 Backlog del producto
-Diligenciar el Backlog del producto en la plataforma de gestión de
-proyectos. En esta sección de la Wiki, anexar una captura de pantalla
-de dicho backlog.
+#### 3.2 Product Backlog
+Fill out the product backlog in the project management platform. In this section of the Wiki, attach a screenshot of that backlog.
 
-Deben ser al menos 20 historias de usuario, reunidas en épicas.
-Las historias de usuario relacionadas a requisitos no funcionales
-deben tener algo que las diferencie de las demás, por ejemplo,
-nombrarlas como HU NF.
+There must be at least 20 user stories, gathered into epics. User stories related to non-functional requirements must have something that differentiates them from the others, for example, naming them as HU NF.
 
-# Sección 4. Sprint Backlog
+### Section 4. Sprint Backlog
 
-## 4.1 Sprint Backlog
-Detalle las historias de usuario asignadas para el siguiente Sprint
-(Sprint 1), esto implica especificar criterios de aceptación, integrante
-responsable de la historia, tareas que se deben cumplir para realizar
-las historias de usuario y estimación de esfuerzo.
+#### 4.1 Sprint Backlog
+Detail the user stories assigned for the next Sprint (Sprint 1), specifying acceptance criteria, the team member responsible for the story, tasks to be completed to accomplish the user stories, and effort estimation.
 
-# Sección 5. Prototipos iniciales
+### Section 5. Initial Prototypes
 
-## 5.1 Prototipos iniciales 
-Por cada actividad identificada en el diagrama de procesos presente
-la pantalla que apoyaría esta actividad. Por ejemplo: si el usuario debe
-registrarse la primera vez que ingresa al sistema, presente la pantalla
-de registro. Si luego el usuario debe reportar el ingreso, entonces
-muestre la pantalla para reportar el ingreso.
-Es posible usar herramientas para diseño de prototipos o mockups:
-balsamiq, Adobe xd, figma 
+#### 5.1 Initial Prototypes
+For each activity identified in the process diagram, present the screen that would support this activity. For example, if the user must register the first time they enter the system, present the registration screen. If the user must then report entry, show the screen to report entry.
+It is possible to use tools for prototype or mockup design: Balsamiq, Adobe XD, Figma.
