@@ -163,10 +163,10 @@ This includes **Teachers, Mentors, and Content Curators.**
 
 Techniques chosen for the elaboration and tender of requirements:
 
-##### Interviews:
+**Interviews:**
 Interviews are meetings that can be virtual or face-to-face, where a series of questions are asked to obtain the corresponding answers in the context of a specific problem domain to tender the system's functional and non-functional requirements through user stories.
 
-##### Meetings:
+**Meetings:**
 A scheme of periodic meetings will be used to inform the development progress, correct problems or discrepancies between the user's requirement and the developed system if necessary, with the aim of guiding the entire solution toward the correct fulfillment and satisfaction of requirements.
 
 To view the sessions: Visit the page: [Ceremony Evidence](https://github.com/QuitoTactico/SoftServe-Project/wiki/Evidencias-de-Ceremonias)
