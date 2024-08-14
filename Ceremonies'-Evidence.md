@@ -1,0 +1,25 @@
+### Sprint 0
+
+| Session Number | Date       | Selected Technique | Evidence      | Meeting Conflicts  | Topics Discussed                                                                 | Participants                                       |
+|----------------|------------|--------------------|---------------|-------------------|----------------------------------------------------------------------------------|----------------------------------------------------|
+| 0              | 08/06/2024 | Interview          | Section 1.1    | The selection of technologies and languages to work with was somewhat challenging | System contextualization, technology stack, working methodology, and delivery/meeting dates | Pablo, Miguel, Esteban, León, Jonathan, Moisés     |
+| 1              | 08/13/2024 | Interview          | Section 1.1    | Deciding which functionalities would be included in the project scope, as it did not arise from a real demand. In other words, defining the problem. | General questions about scope, feedback on our progress, and better definition/agreement on the requirements (with approval) | Pablo, Miguel, Esteban, León, Jonathan              |
+
+## Section 1.1
+
+### 08/06/2024
+We had a call with Mr. León Daniel, which all team members were able to attend. Unfortunately, at the time, we were not aware of the need to document the contact evidence.
+![image](https://github.com/user-attachments/assets/07c4c013-3c58-424e-9f38-58b6884426f8)
+
+During the call, we agreed to have virtual meetings every Tuesday from 12:00 to 12:30 PM.
+![image](https://github.com/user-attachments/assets/948a068f-9517-44e9-ba33-9f44e11e29b6)
+
+After that, we agreed to create a group chat including him for more direct and straightforward communication.
+![image](https://github.com/user-attachments/assets/4983bbbe-8c26-43f0-aee5-34c7694f38f3)
+
+We were provided with a document containing detailed project information.
+![image](https://github.com/user-attachments/assets/61d9b599-fc86-481e-8f01-076346c0632f)
+
+### 08/13/2024
+We had a second call with Mr. León to get his approval on our progress and early definitions, answer general questions about the project scope, and discuss the technologies to be used for testing.
+![image](https://github.com/user-attachments/assets/86d3d3ec-fa17-4bf0-99cf-4a38aef9006b)
