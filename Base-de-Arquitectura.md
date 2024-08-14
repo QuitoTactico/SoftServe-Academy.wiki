@@ -85,4 +85,23 @@ In the architecture of the learning platform, we have defined several modular co
 Develop the class diagram for the project – this class diagram will focus on the application domain (business elements). Focus on models, ignoring controllers, or other additional programmed classes.
 
 ## 6. System Component Diagram
-A diagram that describes the architectural solution of the system. See the example image below. Justify the architectural selection made according to the type of application and the priority non-functional requirements.
+
+![P2_components drawio](https://github.com/user-attachments/assets/daeaa5ba-41ce-4935-b323-8683930378f5)
+
+The architectural solution chosen for the system is based on a modular, component-based approach. This approach is well-suited for the type of application—a collaborative learning platform—because it allows for flexibility, scalability, and maintainability. The priority non-functional requirements such as security, performance, scalability, and usability are addressed through the careful selection and interaction of components.
+
+This architecture not only meets the system's functional requirements but also addresses critical non-functional requirements, such as scalability, performance, and security, ensuring that the platform remains robust, flexible, and user-friendly as it grows.
+
+- **Authentication:** Ensures security by managing user access, crucial for protecting user data. Its modularity allows security updates without affecting other components.
+
+- **Account:** Centralizes user data management, interacting with Authentication for security and Learning Route Generator for personalization, ensuring scalability and consistency.
+
+- **Learning Route Interface:** Provides a user-friendly experience, crucial for usability. Its separation allows UI updates without impacting the system's logic.
+
+- **Learning Route Generator:** Personalizes learning paths based on user data, supporting adaptability and scalability by handling complex data efficiently.
+
+- **Users:** Serves as the backbone for user information, ensuring consistent access across components and supporting scalability as the user base grows.
+
+- **Resources:** Manages educational content independently, allowing easy integration of new resources without affecting other system parts.
+
+- **Learning Routes:** Defines and manages learning paths, enabling flexible content updates and personalization without disrupting user interactions.
