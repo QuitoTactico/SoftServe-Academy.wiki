@@ -83,7 +83,8 @@ In the architecture of the learning platform, we have defined several modular co
 
 ## 5. Class Diagram
 Develop the class diagram for the project – this class diagram will focus on the application domain (business elements). Focus on models, ignoring controllers, or other additional programmed classes.
-![Diagrama clases softserve](https://github.com/user-attachments/assets/4bc927ed-d1a4-4de0-8edc-23093f3ef2f4)
+![Diagrama clases softserve](https://github.com/user-attachments/assets/a59be5d6-2817-4473-a2a1-4de40cbbdd2a)
+
 
 
 ## 6. System Component Diagram
