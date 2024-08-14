@@ -1,26 +1,24 @@
-## 1. Alcance 
+## 1. Scope
 
-El sistema propuesto es una plataforma de aprendizaje colaborativa orientada a la creación, evaluación, curación, organización y difusión de rutas de aprendizaje en el ámbito tecnológico. El sistema permitirá a los usuarios acceder a recursos educativos externos, organizar estos recursos en rutas de aprendizaje personalizadas, y evaluar su progreso a través de actividades interactivas.
+The proposed system is a collaborative learning platform aimed at the creation, evaluation, curation, organization, and dissemination of learning paths in the technology sector. The system will allow users to access external educational resources, organize these resources into personalized learning paths, and assess their progress through interactive activities.
 
-**Características Incluidas en el Alcance:**
-- **Creación de Rutas de Aprendizaje:** Los usuarios podrán crear rutas de aprendizaje personalizadas que integren contenido externo, como videos y tutoriales, mediante enlaces o contenido embebido.
-- **Curación de Contenidos:** Profesores, mentores, y curadores de contenido podrán seleccionar, evaluar y organizar recursos educativos externos, asegurando su relevancia y calidad.
-- **Evaluación de Progreso:** Los usuarios podrán realizar evaluaciones interactivas para medir su comprensión del material y recibir retroalimentación basada en su rendimiento.
-- **Generación de Recomendaciones:** La plataforma generará recomendaciones de rutas de aprendizaje basadas en el perfil, preferencias, y progreso del usuario.
-- **Interfaz de Usuario Intuitiva:** El sistema contará con una interfaz de usuario amigable, desarrollada con React, que permitirá una fácil navegación y uso.
+**Features Included in the Scope:**
+- **Creation of Learning Paths:** Users will be able to create personalized learning paths that integrate external content, such as videos and tutorials, through links or embedded content.
+- **Content Curation:** Teachers, mentors, and content curators will be able to select, evaluate, and organize external educational resources, ensuring their relevance and quality.
+- **Progress Evaluation:** Users will be able to perform interactive assessments to measure their understanding of the material and receive feedback based on their performance.
+- **Recommendation Generation:** The platform will generate learning path recommendations based on the user's profile, preferences, and progress.
+- **Intuitive User Interface:** The system will feature a user-friendly interface, developed with React, allowing for easy navigation and use.
 
-**Límites del Sistema:**
-- **Dependencia de Contenido Externo:** El sistema no alojará contenido propio, sino que dependerá completamente de enlaces a tutoriales, videos y otros recursos educativos externos.
-- **No Integración de Certificaciones:** No se incluirán plataformas de evaluación y certificación externas; sin embargo, es posible que en futuras versiones se considere su integración.
+**System Boundaries:**
+- **Dependence on External Content:** The system will not host proprietary content but will rely entirely on links to tutorials, videos, and other external educational resources.
+- **No Certification Integration:** External evaluation and certification platforms will not be included; however, their integration may be considered in future versions.
 
-**Producto Mínimo Viable (PMV):**
-El PMV incluirá las funcionalidades básicas necesarias para permitir a los usuarios crear y seguir rutas de aprendizaje personalizadas, curar y organizar contenido externo, y evaluar su progreso mediante actividades interactivas. Este primer lanzamiento permitirá validar la viabilidad del sistema y recoger retroalimentación de los usuarios para futuras iteraciones.
+**Minimum Viable Product (MVP):**
+The MVP will include the basic functionalities necessary to allow users to create and follow personalized learning paths, curate and organize external content, and assess their progress through interactive activities. This first release will validate the system's viability and gather user feedback for future iterations.
 
-El alcance del sistema está diseñado para ofrecer una solución enfocada y eficiente a las necesidades actuales del aprendizaje autónomo en la industria tecnológica, maximizando el uso de recursos existentes en la web sin necesidad de crear o gestionar contenido propietario.
+The system's scope is designed to provide a focused and efficient solution to the current needs of autonomous learning in the technology industry, maximizing the use of existing web resources without the need to create or manage proprietary content.
 
-## 2. Descripción de los componentes
-
-### Component Description
+## 2. Component Description
 
 In the architecture of the learning platform, we have defined several modular components, each performing a specific function within the larger system. These components are self-contained, allowing for easy integration and maintenance. Below is a list and description of these components:
 
@@ -54,38 +52,32 @@ In the architecture of the learning platform, we have defined several modular co
    - **Functionality:** Allows the creation, modification, and storage of learning routes, including the association of resources and the definition of parameters such as the required knowledge level.
    - **Interaction:** It is closely linked with the **Learning Route Interface** component to display, organize, and update learning routes, and with the **Users** component to customize routes according to the user's profile.
 
-## 3. Dimensión del sistema
+## 3. System Dimension
 
-- **Escalabilidad:**
-  - **Crecimiento de usuarios y contenido:** Escalabilidad horizontal para agregar al menos 1000 usuarios adicionales por mes sin degradación del rendimiento. Capacidad de integrar al menos 100 nuevos recursos externos diariamente.
+- **Scalability:**
+  - **Growth of users and content:** Horizontal scalability to add at least 1,000 additional users per month without performance degradation. Capacity to integrate at least 100 new external resources daily.
 
-- **Rendimiento:**
-  - **Tiempos de carga:** El tiempo de carga de cualquier recurso debe ser inferior a 3 segundos en un entorno con un ancho de banda de al menos 10 Mbps.
-  - **Manejo de volumen:** Soportar simultáneamente al menos 1000 usuarios concurrentes con una latencia de respuesta de servidor no mayor a 200 ms.
+- **Performance:**
+  - **Load times:** The load time for any resource should be less than 3 seconds in an environment with a bandwidth of at least 10 Mbps.
+  - **Volume handling:** Support at least 1,000 concurrent users with server response latency of no more than 200 ms.
 
-- **Adaptabilidad:**
-  - **Rutas de aprendizaje adaptativas:** Implementar un sistema que ajuste las recomendaciones de contenido en menos de 1 minuto después de que un usuario cambie sus preferencias.
+- **Adaptability:**
+  - **Adaptive learning routes:** Implement a system that adjusts content recommendations within less than 1 minute after a user changes their preferences.
 
-## 4. Req no funcionales
+## 4. Non-Functional Requirements
 
-- **Seguridad:**
-  - **Autenticación:** Implementar autenticación de usuario con contraseña.
+- **Security:**
+  - **Authentication:** Implement user authentication with a password.
 
-- **Usabilidad:**
-  - **Interfaz intuitiva:** Realizar pruebas de usabilidad con al menos un grupo representativo de 5 a 10 usuarios para obtener una tasa de éxito en la realización de tareas clave de al menos el 95%.
-  - **Experiencia de usuario:** El tiempo máximo para completar las principales tareas de la plataforma no debe exceder los 3 clics o 15 segundos.
+- **Usability:**
+  - **Intuitive interface:** Conduct usability tests with at least a representative group of 5 to 10 users to achieve a success rate of at least 95% in completing key tasks.
+  - **User experience:** The maximum time to complete the platform's main tasks should not exceed 3 clicks or 15 seconds.
 
-- **Accesibilidad:**
-  - **Cumplimiento de estándares:** Satisfacer pruebas de accesibilidad que garanticen una conformidad del 100% en las funciones principales de la plataforma.
+- **Accessibility:**
+  - **Compliance with standards:** Meet accessibility tests that ensure 100% compliance with the platform's main functions.
 
-## 5. Diagrama de clases
-Desarrolle el diagrama de clases del proyecto – este diagrama de
-clases se enfocará en el dominio de la aplicación (elementos del
-negocio). Enfóquese en los modelos, olvídese de los controladores, u
-otras clases adicionales programadas
+## 5. Class Diagram
+Develop the class diagram for the project – this class diagram will focus on the application domain (business elements). Focus on models, ignoring controllers, or other additional programmed classes.
 
-## 6.Diagrama de componentes del sistema
-Diagrama que describa la solución arquitectónica del sistema, ver
-imagen de ejemplo debajo. Justifique la selección arquitectónica
-hecha acorde al tipo de aplicación y los requisitos no funcionales
-prioritarios
+## 6. System Component Diagram
+A diagram that describes the architectural solution of the system. See the example image below. Justify the architectural selection made according to the type of application and the priority non-functional requirements.
