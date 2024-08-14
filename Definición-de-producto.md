@@ -203,6 +203,8 @@ https://github.com/users/QuitoTactico/projects/2
 #### 5.1 Initial Prototypes
 
 https://softserve-academy-c8a6e8.webflow.io 
+<img width="1680" alt="image" src="https://github.com/user-attachments/assets/2fe2b0f4-da4a-484f-89c0-8cb43d084e26">
+
 
 To detail the User Journey we used an additional tool: Relume.io, it allowed us to be more complex and detailed on the website.
  
