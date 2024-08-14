@@ -203,8 +203,18 @@ https://github.com/users/QuitoTactico/projects/2
 #### 5.1 Initial Prototypes
 
 https://softserve-academy-c8a6e8.webflow.io 
+Landing Page
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/2fe2b0f4-da4a-484f-89c0-8cb43d084e26">
+Courses Page
+<img width="963" alt="image" src="https://github.com/user-attachments/assets/9e915883-cd83-4845-a6fe-5604a21fdf59">
+Login/Sign Up
+<img width="1215" alt="image" src="https://github.com/user-attachments/assets/f1cd0806-bc61-45d0-a8d5-6f0e87694d02">
+<img width="1143" alt="image" src="https://github.com/user-attachments/assets/4e997ffe-bd74-4964-bfc0-25cb6f6b4caf">
+User Page
+<img width="1293" alt="image" src="https://github.com/user-attachments/assets/b0c769cf-2ef9-4f3e-9d6f-3692b9fe4e7c">
 
 
 To detail the User Journey we used an additional tool: Relume.io, it allowed us to be more complex and detailed on the website.
- 
+ <img width="1089" alt="Screenshot 2024-08-14 at 3 51 05 PM" src="https://github.com/user-attachments/assets/0f4cb7f9-f5d3-43d3-a61a-0eecd1bb2e21">
+
+<img width="1107" alt="Screenshot 2024-08-14 at 3 51 22 PM" src="https://github.com/user-attachments/assets/499309cf-616b-4985-9ef3-0905c018e4ad">
