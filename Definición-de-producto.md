@@ -197,5 +197,8 @@ Detail the user stories assigned for the next Sprint (Sprint 1), specifying acce
 ### Section 5. Initial Prototypes
 
 #### 5.1 Initial Prototypes
+
 For each activity identified in the process diagram, present the screen that would support this activity. For example, if the user must register the first time they enter the system, present the registration screen. If the user must then report entry, show the screen to report entry.
 It is possible to use tools for prototype or mockup design: Balsamiq, Adobe XD, Figma.
+
+https://softserve-academy-c8a6e8.webflow.io 
