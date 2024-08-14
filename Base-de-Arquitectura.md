@@ -1,6 +1,22 @@
 ## 1. Alcance 
-Se refiere al alcance del sistema, que hará y hasta donde se realizará,
-se complementa además con el producto mínimo viable
+
+El sistema propuesto es una plataforma de aprendizaje colaborativa orientada a la creación, evaluación, curación, organización y difusión de rutas de aprendizaje en el ámbito tecnológico. El sistema permitirá a los usuarios acceder a recursos educativos externos, organizar estos recursos en rutas de aprendizaje personalizadas, y evaluar su progreso a través de actividades interactivas.
+
+**Características Incluidas en el Alcance:**
+- **Creación de Rutas de Aprendizaje:** Los usuarios podrán crear rutas de aprendizaje personalizadas que integren contenido externo, como videos y tutoriales, mediante enlaces o contenido embebido.
+- **Curación de Contenidos:** Profesores, mentores, y curadores de contenido podrán seleccionar, evaluar y organizar recursos educativos externos, asegurando su relevancia y calidad.
+- **Evaluación de Progreso:** Los usuarios podrán realizar evaluaciones interactivas para medir su comprensión del material y recibir retroalimentación basada en su rendimiento.
+- **Generación de Recomendaciones:** La plataforma generará recomendaciones de rutas de aprendizaje basadas en el perfil, preferencias, y progreso del usuario.
+- **Interfaz de Usuario Intuitiva:** El sistema contará con una interfaz de usuario amigable, desarrollada con React, que permitirá una fácil navegación y uso.
+
+**Límites del Sistema:**
+- **Dependencia de Contenido Externo:** El sistema no alojará contenido propio, sino que dependerá completamente de enlaces a tutoriales, videos y otros recursos educativos externos.
+- **No Integración de Certificaciones:** No se incluirán plataformas de evaluación y certificación externas; sin embargo, es posible que en futuras versiones se considere su integración.
+
+**Producto Mínimo Viable (PMV):**
+El PMV incluirá las funcionalidades básicas necesarias para permitir a los usuarios crear y seguir rutas de aprendizaje personalizadas, curar y organizar contenido externo, y evaluar su progreso mediante actividades interactivas. Este primer lanzamiento permitirá validar la viabilidad del sistema y recoger retroalimentación de los usuarios para futuras iteraciones.
+
+El alcance del sistema está diseñado para ofrecer una solución enfocada y eficiente a las necesidades actuales del aprendizaje autónomo en la industria tecnológica, maximizando el uso de recursos existentes en la web sin necesidad de crear o gestionar contenido propietario.
 
 ## 2. Descripción de los componentes
 Enumerar y describir los componentes de la arquitectura del
