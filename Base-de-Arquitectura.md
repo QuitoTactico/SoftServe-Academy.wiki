@@ -19,9 +19,6 @@ The MVP will include the basic functionalities necessary to allow users to creat
 The system's scope is designed to provide a focused and efficient solution to the current needs of autonomous learning in the technology industry, maximizing the use of existing web resources without the need to create or manage proprietary content.
 
 ## 2. Component Description
-Here is the updated description with the new component:
-
-### Component Description
 
 In the architecture of the learning platform, we have defined several modular components, each performing a specific function within the larger system. These components are self-contained, allowing for easy integration and maintenance. Below is a list and description of these components:
 
