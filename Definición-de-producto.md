@@ -1,9 +1,9 @@
 ### Section 1. Project Overview
 
 #### 1.1 Problem Description and Software Solution
-The company SoftServe requested a Tech Learning Path Designer.
+The company SoftServe requested a Tech Learning Route Designer.
 
-Lifelong and autonomous learning is one of the main characteristics of the technology industry. It is possible to find almost all the necessary resources on the internet to learn a programming language, framework, technology, or role; however, finding curated content, organizing it beyond a list of links, evaluating it, or sharing it is not as simple. This project seeks to develop a collaborative platform for the construction, evaluation, curation, organization, and dissemination of learning paths oriented toward the technology industry.
+Lifelong and autonomous learning is one of the main characteristics of the technology industry. It is possible to find almost all the necessary resources on the internet to learn a programming language, framework, technology, or role; however, finding curated content, organizing it beyond a list of links, evaluating it, or sharing it is not as simple. This project seeks to develop a collaborative platform for the construction, evaluation, curation, organization, and dissemination of learning routes oriented toward the technology industry.
 
 We plan to solve this by developing a web application using a Javascript framework like React for the frontend and a Python-based framework such as FastAPI or Django for the backend.
 
@@ -24,19 +24,19 @@ A table listing the team members, a contact method, and the role they play (deve
 
 - **Software Developers and Programmers:**
   - **Description:** Professionals in the software industry looking to improve or update their technical skills in programming languages, frameworks, and emerging technologies. These users have prior experience in software development and are familiar with advanced technical concepts.
-  - **Interaction with the system:** They use the platform to access personalized and curated learning paths that allow them to learn more efficiently and in an organized manner. They can also contribute to the creation and curation of paths, share resources, and evaluate content.
+  - **Interaction with the system:** They use the platform to access personalized and curated learning routes that allow them to learn more efficiently and in an organized manner. They can also contribute to the creation and curation of routes, share resources, and evaluate content.
 
 - **Technology Students:**
   - **Description:** Students in fields related to computer science, software engineering, or similar areas who seek to complement their formal education with practical knowledge in specific technologies.
-  - **Interaction with the system:** They access learning paths to guide their self-study, participate in evaluations and interactive activities, and collaborate with other students in exchanging resources and knowledge.
+  - **Interaction with the system:** They access learning routes to guide their self-study, participate in evaluations and interactive activities, and collaborate with other students in exchanging resources and knowledge.
 
 - **Teachers and Mentors:**
   - **Description:** Professionals dedicated to teaching technologies who seek structured resources to support their students' learning. These users have teaching experience and are looking for tools to facilitate the learning process.
-  - **Interaction with the system:** They use the platform to create and share learning paths with their students, evaluate their students' progress, and provide personalized feedback and guidance.
+  - **Interaction with the system:** They use the platform to create and share learning routes with their students, evaluate their students' progress, and provide personalized feedback and guidance.
 
 - **Content Curators:**
   - **Description:** Experts in various technologies who collaborate in selecting and evaluating the content available on the platform to ensure its quality and relevance.
-  - **Interaction with the system:** They participate in the creation, organization, and curation of learning paths, evaluating and selecting resources that meet high-quality standards.
+  - **Interaction with the system:** They participate in the creation, organization, and curation of learning routes, evaluating and selecting resources that meet high-quality standards.
 
 **System Context:**
 Interaction with hardware and software components such as
@@ -58,7 +58,7 @@ Interaction with hardware and software components such as
 
 #### 1.4 Interaction Process Description
 
-##### 1. Learning Path User
+##### 1. Learning Routes User
 This includes Software Developers, Programmers, and Technology Students.
 
 1. **Registration and Login:**
@@ -67,11 +67,11 @@ This includes Software Developers, Programmers, and Technology Students.
 2. **Profile Configuration:**
    - The user completes their profile by indicating their current knowledge level in various technologies, what they want to learn, the time available, and their content preferences (videos, readings, exercises, etc.).
 
-3. **Learning Path Generation:**
-   - Based on the parameters entered, the platform automatically generates a personalized learning path that includes relevant and sequential content.
+3. **Learning Route Generation:**
+   - Based on the parameters entered, the platform automatically generates a personalized learning route that includes relevant and sequential content.
 
 4. **Content Consumption:**
-   - Access the resources (videos, readings, exercises) provided in the generated path.
+   - Access the resources (videos, readings, exercises) provided in the generated route.
    - Mark completed sections.
 
 5. **Evaluation and Feedback:**
@@ -79,7 +79,7 @@ This includes Software Developers, Programmers, and Technology Students.
    - Provide feedback on the quality and usefulness of the content.
 
 6. **Progress Monitoring:**
-   - View their progress on the path, receive additional recommendations, or adjust the path according to new preferences.
+   - View their progress on the route, receive additional recommendations, or adjust the route according to new preferences.
 
 ##### 2. Content Managers
 This includes **Teachers, Mentors, and Content Curators.**
@@ -134,8 +134,8 @@ This includes **Teachers, Mentors, and Content Curators.**
 10. **Content Curation:**
     The process of selecting, organizing, and presenting educational content in a way that is relevant and useful to users. Content curators ensure that the material available on a platform is of high quality and well-structured.
 
-11. **Learning Path:**
-    A study itinerary that guides the user through a series of resources and activities to acquire a specific skill or knowledge. Paths can be personalized according to the user's needs and preferences.
+11. **Learning Route:**
+    A study itinerary that guides the user through a series of resources and activities to acquire a specific skill or knowledge. Routes can be personalized according to the user's needs and preferences.
 
 12. **Interactive Evaluation:**
     Tools and activities within a learning platform that allow measuring the knowledge and skills acquired by the user, such as quizzes and practical exercises.
@@ -177,7 +177,7 @@ To view the sessions: Visit the page: [Ceremony Evidence](https://github.com/Qui
 |-----------|-------|-----|
 | [Coursera](https://www.coursera.org/)  | [Udemy](https://www.udemy.com/)  | [edX](https://www.edx.org/) |
 | ![image](https://github.com/user-attachments/assets/b9f9cbbb-f773-4eba-9834-0c0b271a0d2c)  | ![image](https://github.com/user-attachments/assets/12b21e46-1c2c-4a2e-9d8f-87953ae5bb61)  | ![image](https://github.com/user-attachments/assets/bf942b1b-edb4-4d72-af0e-424d2d15c6d9) |
-| Coursera offers a wide variety of courses and specializations, but its approach is more generalized. Our platform stands out for deep personalization based on analyzing the interactions and individual intelligences of each user, allowing the creation of unique learning paths tailored to each need. | Udemy is a massive online course platform, but its approach is more focused on the supply and demand of courses. Our approach differs in that learning is more personalized, as each person has their own pace, and the paths are shaped to individual intelligences, not mass production. | edX offers high-quality courses, but its structure tends to be rigid and, therefore, not very flexible. Our approach is based on increasing flexibility to improve the user experience by offering a more immersive and engaging experience. |
+| Coursera offers a wide variety of courses and specializations, but its approach is more generalized. Our platform stands out for deep personalization based on analyzing the interactions and individual intelligences of each user, allowing the creation of unique learning routes tailored to each need. | Udemy is a massive online course platform, but its approach is more focused on the supply and demand of courses. Our approach differs in that learning is more personalized, as each person has their own pace, and the routes are shaped to individual intelligences, not mass production. | edX offers high-quality courses, but its structure tends to be rigid and, therefore, not very flexible. Our approach is based on increasing flexibility to improve the user experience by offering a more immersive and engaging experience. |
 
 ### Section 3. User Story Mapping and Product Backlog
 
