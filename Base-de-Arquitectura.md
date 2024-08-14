@@ -19,6 +19,9 @@ The MVP will include the basic functionalities necessary to allow users to creat
 The system's scope is designed to provide a focused and efficient solution to the current needs of autonomous learning in the technology industry, maximizing the use of existing web resources without the need to create or manage proprietary content.
 
 ## 2. Component Description
+Here is the updated description with the new component:
+
+### Component Description
 
 In the architecture of the learning platform, we have defined several modular components, each performing a specific function within the larger system. These components are self-contained, allowing for easy integration and maintenance. Below is a list and description of these components:
 
@@ -37,20 +40,25 @@ In the architecture of the learning platform, we have defined several modular co
    - **Functionality:** Allows users to view learning routes, mark content as completed, and receive recommendations based on their progress and preferences. It also supports the creation and customization of new routes.
    - **Interaction:** This component interacts with the **Learning Routes** models to fetch and display learning routes and with the **Resources** models to integrate and display educational content.
 
-4. **Users:**
+4. **Learning Route Generator:**
+   - **Description:** This component is responsible for creating personalized learning routes based on the user's preferences and profile data stored in the **Account** component, it's the main core of the project.
+   - **Functionality:** Generates customized learning paths by analyzing user preferences, knowledge levels, and learning goals. It dynamically creates sequences of educational resources to fit the user's needs.
+   - **Interaction:** This component interacts with the **Account** component to retrieve user preferences and with the **Learning Routes** models to create and store the generated routes.
+
+5. **Users:**
    - **Description:** This component represents the users within the system, storing all relevant information such as name, email, knowledge level, and learning preferences.
    - **Functionality:** Manages the creation and modification of user records, allowing other components to access this information to personalize the learning experience.
-   - **Interaction:** It interacts with the **Authentication** and **Account** components to manage credentials and user profiles.
+   - **Interaction:** It interacts with the **Authentication**, **Account**, and **Learning Route Generator** components to manage credentials, user profiles, and learning path generation.
 
-5. **Resources:**
+6. **Resources:**
    - **Description:** This component represents the various educational resources used in the learning routes, such as videos, articles, and interactive exercises.
    - **Functionality:** Stores information about the resources, including links, descriptions, and parameters such as difficulty level or covered technologies. It is crucial for the curation and organization of content.
-   - **Interaction:** It is mainly used in the **Learning Route Interface** component to integrate and display resources within the learning routes.
+   - **Interaction:** It is mainly used in the **Learning Route Interface** and **Learning Route Generator** components to integrate and display resources within the learning routes.
 
-6. **Learning Routes:**
+7. **Learning Routes:**
    - **Description:** This component defines the learning routes that users follow to acquire new skills or knowledge. A route may consist of several resources organized sequentially.
    - **Functionality:** Allows the creation, modification, and storage of learning routes, including the association of resources and the definition of parameters such as the required knowledge level.
-   - **Interaction:** It is closely linked with the **Learning Route Interface** component to display, organize, and update learning routes, and with the **Users** component to customize routes according to the user's profile.
+   - **Interaction:** It is closely linked with the **Learning Route Interface** and **Learning Route Generator** components to display, organize, and update learning routes, and with the **Users** component to customize routes according to the user's profile.
 
 ## 3. System Dimension
 
