@@ -189,10 +189,14 @@ Fill out the product backlog in the project management platform. In this section
 
 There must be at least 20 user stories, gathered into epics. User stories related to non-functional requirements must have something that differentiates them from the others, for example, naming them as HU NF.
 
+https://github.com/users/QuitoTactico/projects/2
+
 ### Section 4. Sprint Backlog
 
 #### 4.1 Sprint Backlog
 Detail the user stories assigned for the next Sprint (Sprint 1), specifying acceptance criteria, the team member responsible for the story, tasks to be completed to accomplish the user stories, and effort estimation.
+
+https://github.com/users/QuitoTactico/projects/2
 
 ### Section 5. Initial Prototypes
 
