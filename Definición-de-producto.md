@@ -149,9 +149,7 @@ This includes **Teachers, Mentors, and Content Curators.**
 15. **Relational Databases:**
     Data storage systems that organize information in tables with rows and columns. They use the SQL language to manage and manipulate data, allowing complex queries and relationships between different tables.
 
-16.
-
- **NoSQL:**
+16. **NoSQL:**
     A type of database that does not follow the traditional relational model. It is more flexible and scalable, designed to handle large volumes of distributed and unstructured data, commonly used in applications requiring high availability and performance.
 
 17. **Third-Party APIs:**
