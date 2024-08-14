@@ -206,3 +206,6 @@ For each activity identified in the process diagram, present the screen that wou
 It is possible to use tools for prototype or mockup design: Balsamiq, Adobe XD, Figma.
 
 https://softserve-academy-c8a6e8.webflow.io 
+
+To detail the User Journey we used an additional tool: Relume.io, it allowed us to be more complex and detailed on the website.
+ 
