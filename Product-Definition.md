@@ -54,7 +54,7 @@ Interaction with hardware and software components such as
   - **Evaluation and Certification Platforms:** External tools that could be integrated to assess user progress and issue certifications. (Optional, probably will not be integrated)
 
 **Context Diagram**
-![SoftServe_context_diagram drawio](https://github.com/user-attachments/assets/df1b4e91-0b27-4a6e-9776-8286f35022df)
+![image](https://github.com/user-attachments/assets/199a8770-fceb-4563-a966-34d7098a15e4)
 
 #### 1.4 Interaction Process Description
 
