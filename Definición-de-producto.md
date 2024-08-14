@@ -58,7 +58,7 @@ Interaction with hardware and software components such as
 
 #### 1.4 Interaction Process Description
 
-##### 1. Learning Routes User
+**1. Learning Routes User**
 This includes Software Developers, Programmers, and Technology Students.
 
 1. **Registration and Login:**
@@ -81,7 +81,7 @@ This includes Software Developers, Programmers, and Technology Students.
 6. **Progress Monitoring:**
    - View their progress on the route, receive additional recommendations, or adjust the route according to new preferences.
 
-##### 2. Content Managers
+**2. Content Managers**
 This includes **Teachers, Mentors, and Content Curators.**
 
 1. **Registration and Login:**
