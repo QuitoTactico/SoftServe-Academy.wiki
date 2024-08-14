@@ -185,9 +185,6 @@ Create the Story Mapping of the system to be developed; this can be done on plat
 https://www.canva.com/design/DAGNmQo9cV4/70Tj-X6EjL4qQvjo5Bt2OQ/edit?utm_content=DAGNmQo9cV4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 #### 3.2 Product Backlog
-Fill out the product backlog in the project management platform. In this section of the Wiki, attach a screenshot of that backlog.
-
-There must be at least 20 user stories, gathered into epics. User stories related to non-functional requirements must have something that differentiates them from the others, for example, naming them as HU NF.
 
 https://github.com/users/QuitoTactico/projects/2
 
@@ -201,9 +198,6 @@ https://github.com/users/QuitoTactico/projects/2
 ### Section 5. Initial Prototypes
 
 #### 5.1 Initial Prototypes
-
-For each activity identified in the process diagram, present the screen that would support this activity. For example, if the user must register the first time they enter the system, present the registration screen. If the user must then report entry, show the screen to report entry.
-It is possible to use tools for prototype or mockup design: Balsamiq, Adobe XD, Figma.
 
 https://softserve-academy-c8a6e8.webflow.io 
 
