@@ -180,7 +180,7 @@ To view the sessions: Visit the page: [Ceremony Evidence](https://github.com/Qui
 ### Section 3. User Story Mapping and Product Backlog
 
 #### 3.1 Story Mapping
-![image](https://github.com/user-attachments/assets/28fb8f6d-db1a-4991-8858-997bf8a17278)
+![image](https://github.com/user-attachments/assets/ca2baab6-776b-46c1-baf2-34689c73bc16)
 https://www.canva.com/design/DAGNmQo9cV4/70Tj-X6EjL4qQvjo5Bt2OQ/edit?
 utm_content=DAGNmQo9cV4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
