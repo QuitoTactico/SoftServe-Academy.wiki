@@ -180,9 +180,9 @@ To view the sessions: Visit the page: [Ceremony Evidence](https://github.com/Qui
 ### Section 3. User Story Mapping and Product Backlog
 
 #### 3.1 Story Mapping
-Create the Story Mapping of the system to be developed; this can be done on platforms like Canva or Miro. Attach the link to the story mapping.
-
-https://www.canva.com/design/DAGNmQo9cV4/70Tj-X6EjL4qQvjo5Bt2OQ/edit?utm_content=DAGNmQo9cV4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+![image](https://github.com/user-attachments/assets/cdf3b60e-a3c8-49e6-907d-c4760be01b06)
+https://www.canva.com/design/DAGNmQo9cV4/70Tj-X6EjL4qQvjo5Bt2OQ/edit?
+utm_content=DAGNmQo9cV4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 #### 3.2 Product Backlog
 
