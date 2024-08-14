@@ -19,12 +19,40 @@ El PMV incluirá las funcionalidades básicas necesarias para permitir a los usu
 El alcance del sistema está diseñado para ofrecer una solución enfocada y eficiente a las necesidades actuales del aprendizaje autónomo en la industria tecnológica, maximizando el uso de recursos existentes en la web sin necesidad de crear o gestionar contenido propietario.
 
 ## 2. Descripción de los componentes
-Enumerar y describir los componentes de la arquitectura del
-proyecto, entendiendo como componente una parte modular y
-autocontenida que desempeña una función específica dentro del
-sistema más grande. Cada componente tiene su propia funcionalidad
-y puede interactuar con otros componentes a través de interfaces
-definidas.
+
+### Component Description
+
+In the architecture of the learning platform, we have defined several modular components, each performing a specific function within the larger system. These components are self-contained, allowing for easy integration and maintenance. Below is a list and description of these components:
+
+1. **Authentication:**
+   - **Description:** This component is responsible for managing the security and access to the system. Its primary function is to verify the identity of users attempting to access the platform, ensuring that only authorized users can interact with the various services.
+   - **Functionality:** Provides login, new user registration, password recovery, and multi-factor authentication services. This component is critical for protecting users' personal information and learning routes.
+   - **Interaction:** It primarily interacts with the **Account** component to access the user details necessary for authentication and with the **Users** component to validate credentials.
+
+2. **Account:**
+   - **Description:** This component manages all information related to user accounts, such as profiles, personal settings, and preferences.
+   - **Functionality:** Allows users to create, update, and delete their accounts, as well as configure their preferences to personalize the learning experience. It also manages the linking of accounts with other services or external platforms.
+   - **Interaction:** It interacts with the **Authentication** component to validate credentials and with the **Users** model to store and retrieve user profile information.
+
+3. **Learning Route Interface:**
+   - **Description:** This component provides the interface through which users interact with learning routes. It is the central point for accessing, organizing, and tracking progress in learning routes.
+   - **Functionality:** Allows users to view learning routes, mark content as completed, and receive recommendations based on their progress and preferences. It also supports the creation and customization of new routes.
+   - **Interaction:** This component interacts with the **Learning Routes** models to fetch and display learning routes and with the **Resources** models to integrate and display educational content.
+
+4. **Users:**
+   - **Description:** This component represents the users within the system, storing all relevant information such as name, email, knowledge level, and learning preferences.
+   - **Functionality:** Manages the creation and modification of user records, allowing other components to access this information to personalize the learning experience.
+   - **Interaction:** It interacts with the **Authentication** and **Account** components to manage credentials and user profiles.
+
+5. **Resources:**
+   - **Description:** This component represents the various educational resources used in the learning routes, such as videos, articles, and interactive exercises.
+   - **Functionality:** Stores information about the resources, including links, descriptions, and parameters such as difficulty level or covered technologies. It is crucial for the curation and organization of content.
+   - **Interaction:** It is mainly used in the **Learning Route Interface** component to integrate and display resources within the learning routes.
+
+6. **Learning Routes:**
+   - **Description:** This component defines the learning routes that users follow to acquire new skills or knowledge. A route may consist of several resources organized sequentially.
+   - **Functionality:** Allows the creation, modification, and storage of learning routes, including the association of resources and the definition of parameters such as the required knowledge level.
+   - **Interaction:** It is closely linked with the **Learning Route Interface** component to display, organize, and update learning routes, and with the **Users** component to customize routes according to the user's profile.
 
 ## 3. Dimensión del sistema
 
