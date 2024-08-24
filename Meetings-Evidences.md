@@ -26,7 +26,7 @@ We had a second call with Mr. León to get his approval on our progress and earl
 
 | Session Number | Date       | Selected Technique | Evidence      | Meeting Conflicts  | Topics Discussed                                                                 | Participants                                       |
 |----------------|------------|--------------------|---------------|-------------------|----------------------------------------------------------------------------------|----------------------------------------------------|
-| 3              | 08/06/2024 | Interview          | [Images](#08062024)  | This was the second try of weekly meeting | We showed him the full mock-up, and the "definitive" FR of the current sprint. He told us some retrospective about thinking more parameters for the user and content analysis | Pablo, Miguel, Esteban, León, Jonathan |
+| 3              | 08/06/2024 | Interview          | [Images](#08232024)  | This was the second try of weekly meeting | We showed him the full mock-up, and the "definitive" FR of the current sprint. He told us some retrospective about thinking more parameters for the user and content analysis | Pablo, Miguel, Esteban, León, Jonathan |
 
 ### 08/23/2024
 ![Captura de pantalla (1010)](https://github.com/user-attachments/assets/921ca639-9d9c-4284-9892-1705d340ce9f)
