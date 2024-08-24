@@ -1,11 +1,9 @@
-### Sprint 0
+# Sprint 0
 
 | Session Number | Date       | Selected Technique | Evidence      | Meeting Conflicts  | Topics Discussed                                                                 | Participants                                       |
 |----------------|------------|--------------------|---------------|-------------------|----------------------------------------------------------------------------------|----------------------------------------------------|
-| 0              | 08/06/2024 | Interview          | Section 1.1    | The selection of technologies and languages to work with was somewhat challenging | System contextualization, technology stack, working methodology, and delivery/meeting dates | Pablo, Miguel, Esteban, León, Jonathan, Moisés     |
-| 1              | 08/13/2024 | Interview          | Section 1.1    | Deciding which functionalities would be included in the project scope, as it did not arise from a real demand. In other words, defining the problem. | General questions about scope, feedback on our progress, and better definition/agreement on the requirements (with approval) | Pablo, Miguel, Esteban, León, Jonathan              |
-
-## Section 1.1
+| 0              | 08/06/2024 | Interview          | ### 08/06/2024   | The selection of technologies and languages to work with was somewhat challenging | System contextualization, technology stack, working methodology, and delivery/meeting dates | Pablo, Miguel, Esteban, León, Jonathan, Moisés     |
+| 1              | 08/13/2024 | Interview          | [a](#08/06/2024)    | Deciding which functionalities would be included in the project scope, as it did not arise from a real demand. In other words, defining the problem. | General questions about scope, feedback on our progress, and better definition/agreement on the requirements (with approval) | Pablo, Miguel, Esteban, León, Jonathan              |
 
 ### 08/06/2024
 We had a call with Mr. León Daniel, which all team members were able to attend. Unfortunately, at the time, we were not aware of the need to document the contact evidence.
