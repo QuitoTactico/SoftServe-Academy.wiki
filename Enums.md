@@ -2,5 +2,6 @@
 
 | Tabla  | Atributo | Posibles valores |
 | ------------- | ------------- | ------------- |
-|   | Content Cell  | s |
-| Content Cell | Content Cell | Si |
+| Preference, Resource | ResourceType |"audio", "quiz","guías", "documentación" |
+| Skill | Skilltype | "Lenguaje de programación", "librería", "bases de datos", "despliegue", "nube", "framework", "sistemas de información", "low-code", "no-code", "ofimática" |
+| Resource | Language | "es", "en", "ru", "br", "ch", "in" |
