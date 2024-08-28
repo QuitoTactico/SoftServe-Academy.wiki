@@ -5,3 +5,10 @@
 | Preference, Resource | ResourceType | `Audio`, `Quiz`, `Guides`, `Documentation` |
 | Skill | SkillType | `Programming Language`, `Library`, `Databases`, `Deployment`, `Cloud`, `Framework`, `Information Systems`, `Low-Code`, `No-Code`, `Office Software` |
 | Resource | Language | `Es`, `En`, `Ru`, `Br`, `Ch`, `In` |
+
+```python
+
+sex_penis = 1
+print(2)
+
+```
