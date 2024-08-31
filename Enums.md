@@ -1,6 +1,6 @@
 | Table  | Attribute | Possible Values |
 | ------------- | ------------- | ------------- |
-| Preference, Resource | ResourceType | `Audio`, `Quiz`, `Guides`, `Documentation` |
+| Preference, Resource | ResourceType | `Quiz`, `Guides`, `Documentation`, `Summary`, `Introduction` |
 | Skill | SkillType | `Programming Language`, `Library`, `Databases`, `Deployment`, `Cloud`, `Framework`, `Information Systems`, `Low-Code`, `No-Code`, `Office Software` |
 | Resource | Language | `Es`, `En`, `Ru`, `Br`, `Ch`, `In` |
 
