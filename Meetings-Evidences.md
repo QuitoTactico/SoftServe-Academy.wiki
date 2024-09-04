@@ -1,9 +1,21 @@
-# Sprint 0
+# Table
+
+## Sprint 0
 
 | Session Number | Date       | Selected Technique | Evidence      | Meeting Conflicts  | Topics Discussed                                                                 | Participants                                       |
 |----------------|------------|--------------------|---------------|-------------------|----------------------------------------------------------------------------------|----------------------------------------------------|
 | 1              | 08/06/2024 | Interview          | [Images](#08062024)  | The selection of technologies and languages to work with was somewhat challenging | System contextualization, technology stack, working methodology, and delivery/meeting dates | Pablo, Miguel, Esteban, León, Jonathan, Moisés     |
 | 2              | 08/13/2024 | Interview          | [Images](#08132024)    | Deciding which functionalities would be included in the project scope, as it did not arise from a real demand. In other words, defining the problem. | General questions about scope, feedback on our progress, and better definition/agreement on the requirements (with approval) | Pablo, Miguel, Esteban, León, Jonathan              |
+
+## Sprint 1
+
+| Session Number | Date       | Selected Technique | Evidence      | Meeting Conflicts  | Topics Discussed                                                                 | Participants                                       |
+|----------------|------------|--------------------|---------------|-------------------|----------------------------------------------------------------------------------|----------------------------------------------------|
+| 3              | 08/06/2024 | Interview          | [Images](#08232024)  | This was the second try of weekly meeting | We showed him the full mock-up, and the "definitive" FR of the current sprint. He told us some retrospective about thinking more parameters for the user and content analysis | Pablo, Miguel, Esteban, León, Jonathan |
+
+# Images 
+
+## Sprint 0
 
 ### 08/06/2024
 We had a call with Mr. León Daniel, which all team members were able to attend. Unfortunately, at the time, we were not aware of the need to document the contact evidence.
@@ -22,11 +34,7 @@ We were provided with a document containing detailed project information.
 We had a second call with Mr. León to get his approval on our progress and early definitions, answer general questions about the project scope, and discuss the technologies to be used for testing.
 ![image](https://github.com/user-attachments/assets/86d3d3ec-fa17-4bf0-99cf-4a38aef9006b)
 
-# Sprint 1
-
-| Session Number | Date       | Selected Technique | Evidence      | Meeting Conflicts  | Topics Discussed                                                                 | Participants                                       |
-|----------------|------------|--------------------|---------------|-------------------|----------------------------------------------------------------------------------|----------------------------------------------------|
-| 3              | 08/06/2024 | Interview          | [Images](#08232024)  | This was the second try of weekly meeting | We showed him the full mock-up, and the "definitive" FR of the current sprint. He told us some retrospective about thinking more parameters for the user and content analysis | Pablo, Miguel, Esteban, León, Jonathan |
+## Sprint 1
 
 ### 08/23/2024
 ![Captura de pantalla (1010)](https://github.com/user-attachments/assets/921ca639-9d9c-4284-9892-1705d340ce9f)
