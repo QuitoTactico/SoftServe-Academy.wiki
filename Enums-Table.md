@@ -6,4 +6,4 @@
 | `skillType` | Skill | `Programming Language`, `Library`, `Database`, `Deployment`, `Cloud`, `Framework`, `Information Systems`, `Low-Code`, `No-Code`, `Office Software` |
 | `language` | LearningResource | `Es`, `En`, `Ru`, `Br`, `Ch`, `In` |
 
-![CLASS DIAGRAM](https://github.com/user-attachments/assets/6a7ae196-78d8-4f7e-a815-358c718852c1)
+![Diagrama clases softserve V7](https://github.com/user-attachments/assets/028cb97d-8d7d-4288-883a-26febc5f1cf0)
