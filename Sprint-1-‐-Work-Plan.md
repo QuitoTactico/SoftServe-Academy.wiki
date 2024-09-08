@@ -284,3 +284,17 @@ The deadlines are realistic, as each sprint focuses on a manageable set of tasks
 The schedule and key milestones of the project are designed to be realistic, measurable, and achievable, ensuring a smooth and organized development process. Each sprint is aligned with the gradual implementation needs of the platform, starting with basic functionalities and moving towards more complex features such as automatic learning path generation and interactive assessments.
 
 # 4. contingencies
+
+# 5. References
+https://datareportal.com/reports/digital-2022-colombia
+https://virtuemarketresearch.com/report/edtech-market
+https://www.expertmarketresearch.com/reports/digital-education-market
+https://career.softserveinc.com/es/about/colombia
+https://about.coursera.org/
+https://www.edx.org/es
+https://platzi.com/
+https://www.udemy.com/es/
+https://www.6wresearch.com/industry-report/colombia-digital-education-market
+https://www.futuremarketinsights.com/reports/edutech-industry-analysis-in-latin-america
+https://www.marketdataforecast.com/
+https://www.dane.gov.co/index.php/estadisticas-por-tema/tecnologia-e-innovacion/tecnologias-de-la-informacion-y-las-comunicaciones-tic
