@@ -76,3 +76,20 @@ This multidisciplinary team is made up of developers, testers, analysts and desi
 - **Leon Daniel Jaramillo Ramirez**
 
 
+#### Products/services:
+The proposed system stands out for its ability to innovate and differentiate itself in the market. Here's how these features and functions answer key questions about target market alignment:
+
+**Innovation and differentiation of products/services:**
+
+The platform offers several features that make it unique and valuable in the educational field, especially in the technology sector:
+
+- **Creating custom learning paths:**  This functionality allows users to design tailored learning paths, integrating external content such as videos and tutorials. Not only does this facilitate more relevant learning tailored to individual needs, but it also personalizes the user experience, thus differentiating it from other platforms that offer more generic solutions.
+- **Content curation by experts:**  Teachers, mentors, and curators can curate and organize educational resources, ensuring the quality and relevance of materials. This collaborative and selective approach ensures that users have access to the best resources, something that not all platforms offer.
+- **Interactive assessment of progress:**  The ability to conduct interactive assessments and receive personalized feedback is crucial to keeping users engaged and ensuring they are actually learning. This represents an added value that differentiates this platform from other self-directed learning tools that lack this function.
+
+**Are they aligned with the needs of the target market?**
+
+The system is designed with the specific needs of users in the technology sector in mind, who demand flexible, personalized learning solutions that take advantage of the resources already available on the web:
+
+- **Adaptation to specific profiles:**  The platform not only offers tailored content, but also generates recommendations based on the user's profile and preferences, ensuring that learning is aligned with their objectives and level of knowledge.
+- **Focus on ease of use:**  With an interface developed in Django, the platform ensures a smooth and intuitive user experience, which is critical to attracting a target audience that values efficiency and usability.
