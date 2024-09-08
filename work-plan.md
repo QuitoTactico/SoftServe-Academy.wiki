@@ -42,19 +42,21 @@ Soft skills: Adaptability, Teamwork, Positivity.
 Techniques: JavaScript, Web Development, Python, PHP, SQL.
 Soft skills: Good communication, Responsible, Teamwork, Adaptability.
 
-**Experience:**
+  - **Experience:**
 
-Company: psyedu.
+    Company: psyedu.
  
-Role: Web Developer.
+    Role: Web Developer.
 
-I was in charge of the creation and maintenance of the website of a small company that offers psychological care services.
+    I was in charge of the creation and maintenance of the website of a small company 
+    that offers psychological care services.
 
-Company: Acacia SAS.
+    Company: Acacia SAS.
 
-Role: Analyst and software developer.
+    Role: Analyst and software developer.
 
-Research and application of AI in the creation of a chatbot suitable for the needs of the business.
+    Research and application of AI in the creation of a chatbot suitable for the needs 
+    of the business.
 
 - **Moises David Arrieta Hernandez (Analyst)**
 
@@ -66,13 +68,13 @@ Soft skills: Adaptability, Responsible, Teamwork, Patience.
 Techniques: Flutterflow, Python, Figma, PowerApps.
 Soft skills: Leadership, Assertive communication, Organizational approach, Teamwork.
 
-**Experience:**
+  - **Experience:**
 
-Company: Threshold Experts
+      Company: Threshold Experts
 
-Role: Digital Product Quality Manager 
+      Role: Digital Product Quality Manager 
 
-Verify the quality of digital products in the company
+      Verify the quality of digital products in the company
 
 
 This multidisciplinary team is made up of developers, testers, analysts and designers, who combine their technical and soft skills to achieve the objectives of the project, as well as the participation, guidance and mentoring of one of the company's workers such as:
@@ -108,5 +110,11 @@ The target market of our platform is mainly focused on technology students, cove
 
 
 ![Screenshot 2024-09-08 152328](https://github.com/user-attachments/assets/d702da9a-102d-4fef-89d7-414eab0a1c8b)
+
+**TIC contribution to GDP:** Approximately 2.9% of Colombia's GDP.
+**TIC professionals:** Represents an estimated number of 1.5 million people.
+**Students in technology:** Approximately 0.8 million students.
+ Years 2023-2024
+
 
 
