@@ -25,13 +25,21 @@ In short, SoftServe Academy is more than just an educational platform; It is an 
 #### Founders/Management Team:
 The work team is composed of the following students:
 - **Esteban Vergara Giraldo (Developer)**
+
 Techniques: Python, C++, Java, Web development, SQL, PowerApps.
 Soft skills: Leadership, Assertive communication, Teamwork, Adaptability.
+
 - **Miguel Ángel Cock Cano (Tester)**
+
 Techniques: C, Python, JavaScript, GO.
 Soft skills: Adaptability, Teamwork, Positivity.
+
 - **Jonathan Betancur Espinosa (Developer, Scrum Master)**
+
 Techniques: JavaScript, Web Development, Python, PHP, SQL.
 Soft skills: Good communication, Responsible, Teamwork, Adaptability.
+**experience:** Company: psyedu
+                Role: Web Developer
+I was in charge of the creation and maintenance of the website of a small company that offers psychological care services.
 
 
