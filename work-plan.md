@@ -1,6 +1,6 @@
-### Executive Summary
+### 1. Executive Summary
 
-#### Business Description:
+#### 1.1 Business Description:
 SoftServe Academy is an innovative collaborative platform designed to transform the way professionals and students in the technology industry acquire and manage their knowledge. In an environment where continuous, autonomous learning has become essential, SoftServe Academy offers a comprehensive solution that bridges the gap between dispersed educational resources and specific learning needs.
 The platform stands out for its ability to create, assess, curate, organize, and share customized learning paths that are tailored to the specific requirements of the tech industry. Unlike simple resource lists, SoftServe Academy employs advanced algorithms to generate dynamic, personalized learning paths based on each user's level of prior knowledge, learning objectives, time availability, and content preferences.
 
@@ -22,7 +22,7 @@ SoftServe Academy is built with modern technologies, offering a smooth and engag
 In short, SoftServe Academy is more than just an educational platform; It is an ecosystem that empowers technology professionals and students so that they can effectively acquire knowledge and stay ahead of the curve in an ever-evolving world.
 
 
-#### Founders/Management Team:
+#### 1.2 Founders/Management Team:
 The work team is composed of the following students:
 - **Esteban Vergara Giraldo (Developer)**
 
@@ -76,7 +76,7 @@ This multidisciplinary team is made up of developers, testers, analysts and desi
 - **Leon Daniel Jaramillo Ramirez**
 
 
-#### Products/services:
+#### 1.3 Products/services:
 The proposed system stands out for its ability to innovate and differentiate itself in the market. Here's how these features and functions answer key questions about target market alignment:
 
 **Innovation and differentiation of products/services:**
