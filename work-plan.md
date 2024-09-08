@@ -4,16 +4,19 @@
 SoftServe Academy is an innovative collaborative platform designed to transform the way professionals and students in the technology industry acquire and manage their knowledge. In an environment where continuous, autonomous learning has become essential, SoftServe Academy offers a comprehensive solution that bridges the gap between dispersed educational resources and specific learning needs.
 The platform stands out for its ability to create, assess, curate, organize, and share customized learning paths that are tailored to the specific requirements of the tech industry. Unlike simple resource lists, SoftServe Academy employs advanced algorithms to generate dynamic, personalized learning paths based on each user's level of prior knowledge, learning objectives, time availability, and content preferences.
 
+
 **Target audience:**
 - **Software developers and programmers:** Professionals looking to improve their technical skills and stay up to date with the latest technologies.
 - **Technology Students:** College students and self-learners who want to access structured learning paths to complement their formal or self-taught education.
 - **Teachers and mentors:** Educators who are looking for high-quality resources to integrate into their curricula and mentorship.
 - **Content curators:** Professionals responsible for ensuring that the educational materials available on the platform are relevant, current, and of high quality.
 
+
 **Key features:**
 - **Personalized learning paths:** The platform generates educational itineraries that are unique to each user, thus optimizing their learning process.
 - **Curated content:** Content curators ensure that educational materials are of high quality and aligned with the current demands of the tech sector.
 - **Progress tracking:** Users can monitor their progress along learning paths, facilitating structured and efficient learning.
+
 
 **Technologies used:**
 
@@ -76,6 +79,7 @@ This multidisciplinary team is made up of developers, testers, analysts and desi
 - **Leon Daniel Jaramillo Ramirez**
 
 
+
 #### 1.3 Products/services:
 The proposed system stands out for its ability to innovate and differentiate itself in the market. Here's how these features and functions answer key questions about target market alignment:
 
@@ -87,9 +91,17 @@ The platform offers several features that make it unique and valuable in the edu
 - **Content curation by experts:**  Teachers, mentors, and curators can curate and organize educational resources, ensuring the quality and relevance of materials. This collaborative and selective approach ensures that users have access to the best resources, something that not all platforms offer.
 - **Interactive assessment of progress:**  The ability to conduct interactive assessments and receive personalized feedback is crucial to keeping users engaged and ensuring they are actually learning. This represents an added value that differentiates this platform from other self-directed learning tools that lack this function.
 
+
 **Are they aligned with the needs of the target market?**
 
 The system is designed with the specific needs of users in the technology sector in mind, who demand flexible, personalized learning solutions that take advantage of the resources already available on the web:
 
 - **Adaptation to specific profiles:**  The platform not only offers tailored content, but also generates recommendations based on the user's profile and preferences, ensuring that learning is aligned with their objectives and level of knowledge.
 - **Focus on ease of use:**  With an interface developed in Django, the platform ensures a smooth and intuitive user experience, which is critical to attracting a target audience that values efficiency and usability.
+
+#### 1.4 Target market:
+The target market of our platform is mainly focused on technology students, covering a wide age range, from 10 to 50 years old. While the platform can be useful for all types of audiences, our initial focus is on technology, providing specialized content and personalized learning paths that cater to both young people in training and professionals in continuous development within the tech sector.
+
+| Focus on technology  | Ages     |
+|----------------------|----------|
+|Young people in training - Professionals in continuous development| 10 years - 50 years |
