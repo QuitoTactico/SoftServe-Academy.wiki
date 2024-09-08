@@ -127,4 +127,11 @@ Our main competitors in the online tech education market are Coursera, Udemy, Pl
 
 - **Strengths of competitors:**
 
+| Coursera  | Udemy | edX | Platzi |
+|-----------|-------|-----|--------|
+| [Coursera](https://www.coursera.org/)  | [Udemy](https://www.udemy.com/)  | [edX](https://www.edx.org/) | [platzi](https://platzi.com/) |
+| ![image](https://github.com/user-attachments/assets/b9f9cbbb-f773-4eba-9834-0c0b271a0d2c)  | ![image](https://github.com/user-attachments/assets/12b21e46-1c2c-4a2e-9d8f-87953ae5bb61)  | ![image](https://github.com/user-attachments/assets/bf942b1b-edb4-4d72-af0e-424d2d15c6d9) | 
+![image](https://github.com/user-attachments/assets/d4ab5f36-7afb-4bd1-acf0-08e53e2e9186) |
+| coursera Offers high-quality courses in collaboration with prestigious universities, and awards internationally recognized certifications. |Udemy: It has a wide variety of courses in multiple disciplines, accessible at competitive prices, and allows independent instructors to publish their own courses. | Similar to Coursera, it collaborates with renowned universities and offers specialized programs, including microdegrees and professional certificates. |
+
 
