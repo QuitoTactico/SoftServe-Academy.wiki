@@ -131,6 +131,21 @@ Our main competitors in the online tech education market are Coursera, Udemy, Pl
 |-----------|-------|-----|--------|
 | [Coursera](https://www.coursera.org/)  | [Udemy](https://www.udemy.com/)  | [edX](https://www.edx.org/) | [platzi](https://platzi.com/) |
 | ![image](https://github.com/user-attachments/assets/b9f9cbbb-f773-4eba-9834-0c0b271a0d2c)  | ![image](https://github.com/user-attachments/assets/12b21e46-1c2c-4a2e-9d8f-87953ae5bb61)  | ![image](https://github.com/user-attachments/assets/bf942b1b-edb4-4d72-af0e-424d2d15c6d9) |![image](https://github.com/user-attachments/assets/d4ab5f36-7afb-4bd1-acf0-08e53e2e9186) |
-| coursera Offers high-quality courses in collaboration with prestigious universities, and awards internationally recognized certifications. |Udemy: It has a wide variety of courses in multiple disciplines, accessible at competitive prices, and allows independent instructors to publish their own courses. | Similar to Coursera, it collaborates with renowned universities and offers specialized programs, including microdegrees and professional certificates. |
+| coursera Offers high-quality courses in collaboration with prestigious universities, and awards internationally recognized certifications. |Udemy: It has a wide variety of courses in multiple disciplines, accessible at competitive prices, and allows independent instructors to publish their own courses. | Similar to Coursera, it collaborates with renowned universities and offers specialized programs, including microdegrees and professional certificates. | platzi: Focuses on the Latin American market, offering content in Spanish and an active community that supports continuous learning. |
+
+
+ - **Comparative weaknesses:**
+None of these platforms offer the ability to automatically design learning paths based on user profile, preferences, and progress, as our platform does. While Coursera, Udemy, Platzi, and edX allow users to select courses, our solution excels at automatically personalizing learning paths, optimizing time and study resources for each user.
+
+
+
+#### 1.6 Short-term and long-term goals:
+# 1. Sprint 1 Completion (September 11):
+
+- **Registration and Login**: Implementation of the registration and login functionalities for both students and content managers.
+
+- **Content Management**: Content updates, profile creation for content managers, and the functionality for uploading and monitoring resources.
+
+- **Clarity**: Clearly defined objectives to establish a solid foundation of initial functionalities (registration, login, and content management) that are essential for users to start using the platform.
 
 
