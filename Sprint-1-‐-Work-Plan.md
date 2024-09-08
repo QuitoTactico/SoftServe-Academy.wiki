@@ -175,7 +175,7 @@ Long-term goals focus on optimizing the user experience through adaptive learnin
 # 2. Business Description:
 ### 2.1 History and background:
 
-|Year | Relevant Fact |
+|**Year** | **Relevant Fact** |
 |-----|---------------|
 |1993 |SoftServe is founded in Lviv, Ukraine, by three PhD students with a background in software development. The company focuses on tailor-made software solutions.|
 |2004 |SoftServe joins the Microsoft Partner Ecosystem, allowing it to collaborate closely with Microsoft and be recognized for its innovation in business analytics|
@@ -204,3 +204,11 @@ This table provides an overview of the key milestones in SoftServe's evolution, 
 - **Vision:** Our vision is to become the leading platform for autonomous learning in the technology sector, recognized for its ability to personalize educational paths and empower continuous skill development in a dynamic and ever-evolving environment.
 
 
+### 2.3 Values
+| **SoftServe Values**           | **Our Project Values**        |
+|--------------------------------|-------------------------------|
+| Continuous Innovation          | Personalization               |
+| Quality                        | Accessibility                 |
+| Collaboration                  | Content Quality               |
+| Continuous Learning            | Collaboration and Community   |
+| Social Responsibility          | Innovation                    |
