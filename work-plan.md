@@ -42,7 +42,7 @@ Soft skills: Adaptability, Teamwork, Positivity.
 Techniques: JavaScript, Web Development, Python, PHP, SQL.
 Soft skills: Good communication, Responsible, Teamwork, Adaptability.
 
-     **Experience:**
+       Experience:
 
     Company: psyedu.
  
@@ -68,7 +68,7 @@ Soft skills: Adaptability, Responsible, Teamwork, Patience.
 Techniques: Flutterflow, Python, Figma, PowerApps.
 Soft skills: Leadership, Assertive communication, Organizational approach, Teamwork.
 
-       **Experience:**
+         Experience:
 
       Company: Threshold Experts
 
@@ -116,5 +116,15 @@ The target market of our platform is mainly focused on technology students, cove
 **Students in technology:** Approximately 0.8 million students.
  Years 2023-2024
 
+
+![image](https://github.com/user-attachments/assets/0d077bcb-97e6-4373-942f-ace68de105c5)
+
+Graph showing the projected growth of the digital education market in Colombia from 2024 to 2034, with a compound annual growth rate (CAGR) of 14.5%. The market size is expected to grow from 6.5 billion USD in 2024 to 25.3 billion USD in 2034. This growth reflects the growing adoption of digital educational platforms and the transformation of learning models in the country.
+
+
+#### 1.5 Competence
+Our main competitors in the online tech education market are Coursera, Udemy, Platzi, and edX. These platforms are widely recognized for offering courses in various areas of knowledge, especially in technology, and have a large user base.
+
+- **Strengths of competitors:**
 
 
