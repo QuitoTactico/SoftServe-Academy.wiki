@@ -1,6 +1,6 @@
 # 1. Executive Summary
 
-#### 1.1 Business Description:
+### 1.1 Business Description:
 SoftServe Academy is an innovative collaborative platform designed to transform the way professionals and students in the technology industry acquire and manage their knowledge. In an environment where continuous, autonomous learning has become essential, SoftServe Academy offers a comprehensive solution that bridges the gap between dispersed educational resources and specific learning needs.
 The platform stands out for its ability to create, assess, curate, organize, and share customized learning paths that are tailored to the specific requirements of the tech industry. Unlike simple resource lists, SoftServe Academy employs advanced algorithms to generate dynamic, personalized learning paths based on each user's level of prior knowledge, learning objectives, time availability, and content preferences.
 
@@ -25,7 +25,7 @@ SoftServe Academy is built with modern technologies, offering a smooth and engag
 In short, SoftServe Academy is more than just an educational platform; It is an ecosystem that empowers technology professionals and students so that they can effectively acquire knowledge and stay ahead of the curve in an ever-evolving world.
 
 
-#### 1.2 Founders/Management Team:
+### 1.2 Founders/Management Team:
 The work team is composed of the following students:
 - **Esteban Vergara Giraldo (Developer)**
 
@@ -82,7 +82,7 @@ This multidisciplinary team is made up of developers, testers, analysts and desi
 
 
 
-#### 1.3 Products/services:
+### 1.3 Products/services:
 The proposed system stands out for its ability to innovate and differentiate itself in the market. Here's how these features and functions answer key questions about target market alignment:
 
 **Innovation and differentiation of products/services:**
@@ -101,7 +101,7 @@ The system is designed with the specific needs of users in the technology sector
 - **Adaptation to specific profiles:**  The platform not only offers tailored content, but also generates recommendations based on the user's profile and preferences, ensuring that learning is aligned with their objectives and level of knowledge.
 - **Focus on ease of use:**  With an interface developed in Django, the platform ensures a smooth and intuitive user experience, which is critical to attracting a target audience that values efficiency and usability.
 
-#### 1.4 Target market:
+### 1.4 Target market:
 The target market of our platform is mainly focused on technology students, covering a wide age range, from 10 to 50 years old. While the platform can be useful for all types of audiences, our initial focus is on technology, providing specialized content and personalized learning paths that cater to both young people in training and professionals in continuous development within the tech sector.
 
 | Focus on technology  | Ages     |
@@ -122,7 +122,7 @@ The target market of our platform is mainly focused on technology students, cove
 Graph showing the projected growth of the digital education market in Colombia from 2024 to 2034, with a compound annual growth rate (CAGR) of 14.5%. The market size is expected to grow from 6.5 billion USD in 2024 to 25.3 billion USD in 2034. This growth reflects the growing adoption of digital educational platforms and the transformation of learning models in the country.
 
 
-#### 1.5 Competence
+### 1.5 Competence
 Our main competitors in the online tech education market are Coursera, Udemy, Platzi, and edX. These platforms are widely recognized for offering courses in various areas of knowledge, especially in technology, and have a large user base.
 
 - **Strengths of competitors:**
