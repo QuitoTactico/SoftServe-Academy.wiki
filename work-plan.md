@@ -10,6 +10,27 @@ The platform stands out for its ability to create, assess, curate, organize, and
 - **Teachers and mentors:** Educators who are looking for high-quality resources to integrate into their curricula and mentorship.
 - **Content curators:** Professionals responsible for ensuring that the educational materials available on the platform are relevant, current, and of high quality.
 
+**Key features:**
+- **Personalized learning paths:** The platform generates educational itineraries that are unique to each user, thus optimizing their learning process.
+- **Curated content:** Content curators ensure that educational materials are of high quality and aligned with the current demands of the tech sector.
+- **Progress tracking:** Users can monitor their progress along learning paths, facilitating structured and efficient learning.
 
+**Technologies used:**
+SoftServe Academy is built with modern technologies, offering a smooth and engaging user interface. The backend of the platform is developed using Python, with frameworks such as Django, ensuring robust performance and scalability.
+
+In short, SoftServe Academy is more than just an educational platform; It is an ecosystem that empowers technology professionals and students so that they can effectively acquire knowledge and stay ahead of the curve in an ever-evolving world.
+
+
+#### Founders/Management Team:
+The work team is composed of the following students:
+- **Esteban Vergara Giraldo (Developer)**
+Techniques: Python, C++, Java, Web development, SQL, PowerApps.
+Soft skills: Leadership, Assertive communication, Teamwork, Adaptability.
+- **Miguel Ángel Cock Cano (Tester)**
+Techniques: C, Python, JavaScript, GO.
+Soft skills: Adaptability, Teamwork, Positivity.
+- **Jonathan Betancur Espinosa (Developer, Scrum Master)**
+Techniques: JavaScript, Web Development, Python, PHP, SQL.
+Soft skills: Good communication, Responsible, Teamwork, Adaptability.
 
 
