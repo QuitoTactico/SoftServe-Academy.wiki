@@ -38,8 +38,8 @@ Soft skills: Adaptability, Teamwork, Positivity.
 
 Techniques: JavaScript, Web Development, Python, PHP, SQL.
 Soft skills: Good communication, Responsible, Teamwork, Adaptability.
-**experience:** Company: psyedu
-                Role: Web Developer
+**Experience:** Company: psyedu. -
+                Role: Web Developer.
 I was in charge of the creation and maintenance of the website of a small company that offers psychological care services.
 
 
