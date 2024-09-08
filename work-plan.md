@@ -16,6 +16,7 @@ The platform stands out for its ability to create, assess, curate, organize, and
 - **Progress tracking:** Users can monitor their progress along learning paths, facilitating structured and efficient learning.
 
 **Technologies used:**
+
 SoftServe Academy is built with modern technologies, offering a smooth and engaging user interface. The backend of the platform is developed using Python, with frameworks such as Django, ensuring robust performance and scalability.
 
 In short, SoftServe Academy is more than just an educational platform; It is an ecosystem that empowers technology professionals and students so that they can effectively acquire knowledge and stay ahead of the curve in an ever-evolving world.
