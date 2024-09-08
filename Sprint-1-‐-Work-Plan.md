@@ -212,3 +212,38 @@ This table provides an overview of the key milestones in SoftServe's evolution, 
 | Collaboration                  | Content Quality               |
 | Continuous Learning            | Collaboration and Community   |
 | Social Responsibility          | Innovation                    |
+
+
+### 2.4 Market Analysis
+
+#### **Market Research of the EdTech Project in Colombia**
+
+- **Depth and breadth of research:** The EdTech market in Colombia has shown significant growth in recent years, driven by the pandemic and the need for digital solutions for education. This market is expected to continue expanding at a compound annual rate (CAGR) of 14.5% between 2024 and 2034. This positions Colombia as a key country in Latin America for the adoption of educational technologies, especially in the academic sector.
+
+- **Reliable and up-to-date sources:** The data comes from recent market studies on the EdTech sector in Latin America and Colombia, highlighting investment in digital infrastructure and the interest of global companies such as Coursera, Udemy, and Platzi in this market.
+
+
+#### **Market Segmentation**
+
+- **The market is primarily segmented into two types of users:** academic institutions and companies looking for training solutions for their employees. In addition, there is a remarkable growth in self-paced learning among individual consumers, which includes students, parents, and professionals looking to improve their skills.
+
+- **The academic institution and enterprise segments have particular needs for learning management systems (LMS) and training platforms that adapt to hybrid and digital models. On the other hand, individual consumers require flexibility and personalization in learning paths.
+
+
+#### **Target Customers**
+
+- The main users in the Colombian EdTech market include students and professionals looking for technology training and skill development. Academic institutions and businesses are also important customers that require scalable technology solutions for corporate education and training.
+
+- There is a growing demand for platforms that offer flexible and accessible learning, particularly through cloud-based technologies that enable access from any device and location. This reflects a preference for hybrid and digital education models in Colombia.
+
+#### **Competitor Analysis**
+
+- The main competitors in the EdTech market in Colombia include global platforms such as Coursera, Udemy, edX, and Platzi, all focused on online education. These platforms offer a variety of courses and certifications, but none have an automatic focus on creating custom learning paths, which sets our project apart. 
+
+- While competitors are strong in offering a vast amount of content and partnerships with prestigious universities, one of their weaknesses is the lack of automatic personalization of educational paths, which is a differentiating point of our platform.
+
+
+This research provides a detailed view of the target market, highlighting both the opportunities and challenges within the EdTech sector in Colombia and Latin America.
+
+
+# 3. Implementation
