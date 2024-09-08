@@ -140,6 +140,10 @@ None of these platforms offer the ability to automatically design learning paths
 
 
 ### 1.6 Short-term and long-term goals:
+Project goals can be categorized into short-term and long-term goals, taking into account user stories, planned functionalities in sprints, and questions about clarity and consistency in goals.
+
+**Short-Term Goals (Sprints 1 and 2):**
+
 ####  Sprint 1 Completion (September 11):
 
 - **Registration and Login**: Implementation of the registration and login functionalities for both students and content managers.
@@ -147,5 +151,28 @@ None of these platforms offer the ability to automatically design learning paths
 - **Content Management**: Content updates, profile creation for content managers, and the functionality for uploading and monitoring resources.
 
 - **Clarity**: Clearly defined objectives to establish a solid foundation of initial functionalities (registration, login, and content management) that are essential for users to start using the platform.
+
+#### Sprint 2 Completion (October 9):
+- **Learning Path:** Generation of adaptive and personalized learning paths for users (students and content managers).
+- **Content Consumption:** Implementation of functionalities for users to consume and monitor content, with evaluation of progress and the creation of automatic paths based on learning.
+- **Consistency:** This sprint focuses on building on the functionalities of Sprint 1, allowing users not only to access the content, but also to receive learning paths adjusted to their profile.
+
+
+**Long-Term Goals (Sprint 3 and Full Project):**
+#### Completion of Sprint 3 (October 23):
+- **Progress and Assessment Tracking:** Integration of interactive assessments and detailed tracking of user progress, ensuring that students receive personalized feedback.
+- **Feedback and Recommendations:** Collecting feedback and generating additional recommendations based on user performance.
+
+#### Final Project Delivery (October 30):
+- **Complete Platform:** The long-term goal is to have a fully functional platform that allows users to record their progress, receive continuous feedback and personalized recommendations, and follow automated learning paths that dynamically adjust to their needs and performance.
+- **Long-Term Consistency:** The platform must evolve to not only be useful on an individual level, but also scale towards wider use in the technology market, providing a comprehensive learning experience.
+
+The short-term goals are aimed at building the foundations of the platform, ensuring that the basic functionalities (registration, login, content) are ready and tested.
+
+Long-term goals focus on optimizing the user experience through adaptive learning paths, progress tracking, and interactive assessment, ensuring that the platform meets the standards and requirements of the target market.
+
+
+# 2. Business Description:
+### 2.1 History and background:
 
 
