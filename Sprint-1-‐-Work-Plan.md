@@ -247,3 +247,40 @@ This research provides a detailed view of the target market, highlighting both t
 
 
 # 3. Implementation
+
+#### 3.1 Schedule:
+
+**Realism and Detail of the Schedule**:
+   - The project is divided into three main sprints, each with clearly defined completion dates. The sprints focus on key functionalities, which allows for a gradual and realistic delivery of the product.
+   - **Key Dates**:
+     - **Sprint 1**: Ends on September 11.
+     - **Sprint 2**: Ends on October 9.
+     - **Sprint 3**: Ends on October 23.
+     - **Final Delivery**: October 30.
+   - Each sprint has achievable goals, and the functionalities are logically grouped to ensure that the milestones are realistic and measurable within the assigned deadlines.
+
+The key milestones are clearly identified, with deliverables defined for each sprint:
+
+   - **Sprint 1**: User registration and authentication, content management.
+   - **Sprint 2**: Learning path generation, content consumption, and progress tracking.
+   - **Sprint 3**: Interactive assessments, feedback, and additional recommendations.
+
+The deadlines are realistic, as each sprint focuses on a manageable set of tasks, ensuring the feasibility of the objectives.
+
+
+#### 3.2 Key milestones:
+
+**Importance and Coherence of the Established Milestones**:
+   - Each sprint contains key milestones that are fundamental to the platform’s functionality:
+     - **Sprint 1** lays the foundation of the system with registration and content management, which is essential for any platform user.
+     - **Sprint 2** moves towards the automatic generation of learning paths, which is the project's main differentiator, ensuring the personalization of the learning experience.
+     - **Sprint 3** adds an advanced level of functionality, with interactive assessments and recommendations, enhancing the user experience through continuous feedback.
+   - The milestones are coherent and well-aligned with the overall project objectives, focusing on fundamental features that allow the system to be functional from the first sprint.
+
+**Are they measurable and achievable?**
+   - Yes, the established milestones are measurable, as each one focuses on specific functionalities (registration, learning path generation, assessments) that can be easily tested and validated at the end of each sprint.
+   - The division of tasks into sprints ensures that objectives can be progressively achieved, allowing the team to focus on specific developments without becoming overwhelmed by large deliverables.
+
+The schedule and key milestones of the project are designed to be realistic, measurable, and achievable, ensuring a smooth and organized development process. Each sprint is aligned with the gradual implementation needs of the platform, starting with basic functionalities and moving towards more complex features such as automatic learning path generation and interactive assessments.
+
+# 4. contingencies
