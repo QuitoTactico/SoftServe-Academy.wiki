@@ -192,15 +192,15 @@ This table provides an overview of the key milestones in SoftServe's evolution, 
 
 **SoftServe's Mission and Vision**
 
-**Mission:** SoftServe's mission is to drive innovation, quality, and speed in the development of technology solutions to meet the expectations of its customers and end users. SoftServe is dedicated to helping companies solve complex business problems, create industry-disrupting technology, and accelerate growth and innovation while optimizing operational efficiency.
+- **Mission:** SoftServe's mission is to drive innovation, quality, and speed in the development of technology solutions to meet the expectations of its customers and end users. SoftServe is dedicated to helping companies solve complex business problems, create industry-disrupting technology, and accelerate growth and innovation while optimizing operational efficiency.
 
-**vision:** SoftServe's vision is to be a global leader in technology solutions, fostering an environment of continuous learning and collaboration that enables its employees and customers to reach their full potential, using advanced technology to digitally transform businesses and societies.
+- **vision:** SoftServe's vision is to be a global leader in technology solutions, fostering an environment of continuous learning and collaboration that enables its employees and customers to reach their full potential, using advanced technology to digitally transform businesses and societies.
 
 
 **Mission and Vision of Our Project**
 
-**Mission:** The mission of our project is to offer a collaborative learning platform specialized in the technology industry, which allows students and professionals to create, customize and follow efficient learning paths, adapted to their individual needs and the demands of the technology market.
+- **Mission:** The mission of our project is to offer a collaborative learning platform specialized in the technology industry, which allows students and professionals to create, customize and follow efficient learning paths, adapted to their individual needs and the demands of the technology market.
 
-**Vision:** Our vision is to become the leading platform for autonomous learning in the technology sector, recognized for its ability to personalize educational paths and empower continuous skill development in a dynamic and ever-evolving environment.
+- **Vision:** Our vision is to become the leading platform for autonomous learning in the technology sector, recognized for its ability to personalize educational paths and empower continuous skill development in a dynamic and ever-evolving environment.
 
 
