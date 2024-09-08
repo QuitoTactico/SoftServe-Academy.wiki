@@ -107,4 +107,5 @@ The target market of our platform is mainly focused on technology students, cove
 |Young people in training - Professionals in continuous development| 10 years - 50 years |
 
 
+![Grafica TIC](https://ibb.co/Hxxj5L1)
 
