@@ -42,7 +42,7 @@ Soft skills: Adaptability, Teamwork, Positivity.
 Techniques: JavaScript, Web Development, Python, PHP, SQL.
 Soft skills: Good communication, Responsible, Teamwork, Adaptability.
 
-   - **Experience:**
+     **Experience:**
 
     Company: psyedu.
  
@@ -68,7 +68,7 @@ Soft skills: Adaptability, Responsible, Teamwork, Patience.
 Techniques: Flutterflow, Python, Figma, PowerApps.
 Soft skills: Leadership, Assertive communication, Organizational approach, Teamwork.
 
-  - **Experience:**
+       **Experience:**
 
       Company: Threshold Experts
 
