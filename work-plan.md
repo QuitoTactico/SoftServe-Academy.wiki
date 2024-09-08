@@ -38,8 +38,41 @@ Soft skills: Adaptability, Teamwork, Positivity.
 
 Techniques: JavaScript, Web Development, Python, PHP, SQL.
 Soft skills: Good communication, Responsible, Teamwork, Adaptability.
-**Experience:** Company: psyedu. -
-                Role: Web Developer.
+
+**Experience:**
+
+Company: psyedu.
+ 
+Role: Web Developer.
+
 I was in charge of the creation and maintenance of the website of a small company that offers psychological care services.
+
+Company: Acacia SAS.
+
+Role: Analyst and software developer.
+
+Research and application of AI in the creation of a chatbot suitable for the needs of the business.
+
+- **Moises David Arrieta Hernandez (Analyst)**
+
+Techniques: JavaScript, Web Development, Python, SQL.
+Soft skills: Adaptability, Responsible, Teamwork, Patience.
+
+- **Pablo Baez Santamaria (Designer-Scrum master)**
+
+Techniques: Flutterflow, Python, Figma, PowerApps.
+Soft skills: Leadership, Assertive communication, Organizational approach, Teamwork.
+
+**Experience:**
+
+Company: Threshold Experts
+
+Role: Digital Product Quality Manager 
+
+Verify the quality of digital products in the company
+
+
+This multidisciplinary team is made up of developers, testers, analysts and designers, who combine their technical and soft skills to achieve the objectives of the project, as well as the participation, guidance and mentoring of one of the company's workers such as:
+- **Leon Daniel Jaramillo Ramirez**
 
 
