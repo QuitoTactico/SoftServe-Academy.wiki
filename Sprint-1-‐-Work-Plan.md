@@ -159,7 +159,7 @@ Project goals can be categorized into short-term and long-term goals, taking int
 
 
 **Long-Term Goals (Sprint 3 and Full Project):**
-#### Completion of Sprint 3 (October 23):
+#### Sprint 3 completion (October 23):
 - **Progress and Assessment Tracking:** Integration of interactive assessments and detailed tracking of user progress, ensuring that students receive personalized feedback.
 - **Feedback and Recommendations:** Collecting feedback and generating additional recommendations based on user performance.
 
@@ -174,5 +174,33 @@ Long-term goals focus on optimizing the user experience through adaptive learnin
 
 # 2. Business Description:
 ### 2.1 History and background:
+
+|Year | Relevant Fact |
+|-----|---------------|
+|1993 |SoftServe is founded in Lviv, Ukraine, by three PhD students with a background in software development. The company focuses on tailor-made software solutions.|
+|2004 |SoftServe joins the Microsoft Partner Ecosystem, allowing it to collaborate closely with Microsoft and be recognized for its innovation in business analytics|
+|2013 | Begins significant expansion by opening offices in the United States, Poland, United Kingdom, Amsterdam, Sofia, and Stockholm, achieving $100 million in annual revenues.|
+|2015 | SoftServe opens its European headquarters in Lviv, Ukraine, and organizes an event in San Francisco to address the geopolitical situation in Ukraine. Chris Baker Named CEO, Succeeding Co-Founder Taras Kytsmey. |
+|2017 |SoftServe acquires Coders Center, a company based in Wrocław, Poland, as part of its expansion strategy in Europe. |
+|2020 | The company faces a ransomware attack, but manages to contain it quickly and restore most of its systems. SoftServe also implements new security policies to prevent future attacks.|
+|2023 | SoftServe is recognized as a Challenger in the Gartner Magic Quadrant™ for custom software development services worldwide, highlighting its ability to deliver innovative, high-quality solutions. |
+
+This table provides an overview of the key milestones in SoftServe's evolution, highlighting its ability to grow, innovate, and respond to challenges in the competitive technology sector.
+
+
+### 2.2 Mission & Vision
+
+**SoftServe's Mission and Vision**
+
+**Mission:** SoftServe's mission is to drive innovation, quality, and speed in the development of technology solutions to meet the expectations of its customers and end users. SoftServe is dedicated to helping companies solve complex business problems, create industry-disrupting technology, and accelerate growth and innovation while optimizing operational efficiency.
+
+**vision:** SoftServe's vision is to be a global leader in technology solutions, fostering an environment of continuous learning and collaboration that enables its employees and customers to reach their full potential, using advanced technology to digitally transform businesses and societies.
+
+
+**Mission and Vision of Our Project**
+
+**Mission:** The mission of our project is to offer a collaborative learning platform specialized in the technology industry, which allows students and professionals to create, customize and follow efficient learning paths, adapted to their individual needs and the demands of the technology market.
+
+**Vision:** Our vision is to become the leading platform for autonomous learning in the technology sector, recognized for its ability to personalize educational paths and empower continuous skill development in a dynamic and ever-evolving environment.
 
 
