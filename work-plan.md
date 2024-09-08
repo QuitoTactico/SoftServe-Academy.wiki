@@ -1,4 +1,4 @@
-### 1. Executive Summary
+# 1. Executive Summary
 
 #### 1.1 Business Description:
 SoftServe Academy is an innovative collaborative platform designed to transform the way professionals and students in the technology industry acquire and manage their knowledge. In an environment where continuous, autonomous learning has become essential, SoftServe Academy offers a comprehensive solution that bridges the gap between dispersed educational resources and specific learning needs.
@@ -139,8 +139,8 @@ None of these platforms offer the ability to automatically design learning paths
 
 
 
-#### 1.6 Short-term and long-term goals:
-# 1. Sprint 1 Completion (September 11):
+### 1.6 Short-term and long-term goals:
+####  Sprint 1 Completion (September 11):
 
 - **Registration and Login**: Implementation of the registration and login functionalities for both students and content managers.
 
