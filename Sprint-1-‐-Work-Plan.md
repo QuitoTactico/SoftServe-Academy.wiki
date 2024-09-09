@@ -91,7 +91,6 @@ The platform offers several features that make it unique and valuable in the edu
 
 - **Creating custom learning paths:**  This functionality allows users to design tailored learning paths, integrating external content such as videos and tutorials. Not only does this facilitate more relevant learning tailored to individual needs, but it also personalizes the user experience, thus differentiating it from other platforms that offer more generic solutions.
 - **Content curation by experts:**  Teachers, mentors, and curators can curate and organize educational resources, ensuring the quality and relevance of materials. This collaborative and selective approach ensures that users have access to the best resources, something that not all platforms offer.
-- **Interactive assessment of progress:**  The ability to conduct interactive assessments and receive personalized feedback is crucial to keeping users engaged and ensuring they are actually learning. This represents an added value that differentiates this platform from other self-directed learning tools that lack this function.
 
 
 **Are they aligned with the needs of the target market?**
