@@ -4,7 +4,7 @@ We use pylint for the static code analisis and set up a ".pylintrc" file to enfo
 
 # 2. Naming conventions
 
-We use camel casing to name the models since thats django defaoult naming convention
+We use pascal cassing to name the models since thats django defaoult naming convention
 
 We use sanake casing for the rest of the proyect like function names and variables
 
