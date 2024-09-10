@@ -6,6 +6,4 @@
 | `skillType` | Skill | `Programming Language`, `Library`, `Database`, `Deployment`, `Cloud`, `Framework`, `Information Systems`, `Low-Code`, `No-Code`, `Office Software` |
 | `language` | LearningResource | `es`, `en`, `ru`, `pt`, `zh`, `hi`, `ja` |
 
-![image](https://github.com/user-attachments/assets/a6fb0c7f-b73a-46ab-9dcb-e05f95388089)
-
-
+![Imagen de WhatsApp 2024-09-09 a las 23 09 06_9abc1e1e](https://github.com/user-attachments/assets/94f2ac12-6b2d-4982-bcb8-ccc8b598f6dc)
