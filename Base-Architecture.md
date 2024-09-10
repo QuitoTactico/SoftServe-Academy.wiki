@@ -83,9 +83,15 @@ In the architecture of the learning platform, we have defined several modular co
 
 ## 5. Class Diagram
 Develop the class diagram for the project – this class diagram will focus on the application domain (business elements). Focus on models, ignoring controllers, or other additional programmed classes.
-![Diagrama clases softserve](https://github.com/user-attachments/assets/a59be5d6-2817-4473-a2a1-4de40cbbdd2a)
 
+Conceptually, this is the class diagram we had planned.
+![CLASS DIAGRAM](https://github.com/user-attachments/assets/cca8f7ae-63d6-4f52-a6af-ef2574c9cc10)
 
+In development, it was simplified with some of the django tools, and named with snake_case when needed (in the attributes), becoming this:  
+![SoftServeAcademy_models](https://github.com/user-attachments/assets/157deedf-9100-4871-8dc5-8ce40ed95178)  
+(With the same functions)
+
+The most notable changes in the development one are the mix between user and contentManager, they are now differenced by the is_superuser bool attribute, inherited from django models. Also the mix of all the middle tables between skill and other classes, because in django development they didn't had to be different, they had the same attributes.
 
 ## 6. System Component Diagram
 
