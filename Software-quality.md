@@ -68,3 +68,7 @@ Traceback (most recent call last):
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
 
+### 2. 
+![WhatsApp Image 2024-09-09 at 22 00 21_39be05b6](https://github.com/user-attachments/assets/10695fa3-ea67-4e60-a1b5-b11360d8be85)
+
+
