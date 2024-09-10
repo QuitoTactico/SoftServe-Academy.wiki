@@ -92,7 +92,7 @@ This multidisciplinary team is made up of developers, testers, analysts and desi
       Company: University of Antioquia.
       Roles: Route 2 Coordinator - ICT Mission 2022 - Professor - Consulting Engineer - Research Engineer
 
-      Company: secretary
+      Company: secretary of Marinilla
       Role: Secretary of Information Systems and Processes
 
       Company: Tecnológico de Antioquia.
