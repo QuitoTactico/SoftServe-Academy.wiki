@@ -1,0 +1,75 @@
+Softserve Academy - Frontend documentation
+
+In this document we describe the key aspects of Softserve Academy’s mockups, focusing on the design elements, user interface (UI) details, and frontend development considerations to bring the project to life. The Figma mockups serve as the foundation for this documentation.
+
+1. **Mockup Overview**
+
+The Figma prototype of Softserve Academy presents a well-structured learning platform that prioritizes user experience, ease of navigation, and clear presentation of content. The mockups include multiple key sections, such as:
+
+- **Home Page**
+- **Learning Path Selection**
+- **User Profile & Settings**
+- **Course Search and Filtering**
+- **Learning Routes**
+  
+Each of these sections has been designed with a focus on clean, minimalistic design and easy-to-use components, focusing the design in the learning path to make the process as easier as possible.
+
+2. **Design Elements and UI Components**
+
+**Color Scheme:**
+The color palette is a mix of blues and greens with gradient transitions, providing a modern and inviting feel and based on the softserve website. These colors are used across different components for consistency:
+
+- **Primary Colors**: Shades of blue and green.
+- **Accent Colors**: Light grays and whites for backgrounds and text.
+- **Hover/Active States**: Darker shades for clickable items.
+  
+**Icons and Buttons:**
+- **Icons**: Used for navigation, content types (guides, quizzes, articles), and actions (edit, delete, continue). Icons are simple, flat, and in line with the modern UI style.
+- **Buttons**: Rounded corners with hover effects. Primary buttons (e.g., "Search," "Continue Learning") use a bold blue color with white text, while secondary buttons are lighter.
+
+**Grid and Layout:**
+- The layout follows a **grid system** for responsiveness, ensuring that the platform is mobile-friendly and adjusts well to various screen sizes.
+- **Padding and Margins**: Generous use of white space ensures the UI feels uncluttered, and elements are spaced out for better readability and accessibility.
+
+**Navigation Bar:**
+- Fixed at the top with links to *Home*, *About*, *Routes*, and *Pricing*, along with a user account button.
+- The navigation bar features gradient color and simple drop-downs for accessing the learning routes.
+
+**Content Cards:**
+- **Learning paths** and **courses** are represented as content cards with relevant information, such as title, level, and a brief description. Cards have hover effects and progress bars showing completion.
+
+3. **Frontend Development Considerations**
+
+**Component Structure:**
+- **Modular Components**: Each section (e.g., Learning Path cards, User Profile) should be developed as reusable components to ensure scalability and maintainability.
+- **Props and State Management**: In a framework like React or Vue, props should pass data between parent and child components. Global state management (e.g., Vuex for Vue or Context API for React) can be used to handle user data, preferences, and learning routes.
+
+**Interactive Elements:**
+- **Search & Filters**: The search functionality and filters (topics, levels, hours, etc.) should be dynamic, using JavaScript to update the displayed courses based on user input.
+- **Learning Routes**: Each learning route should be selectable, and clicking “Continue Learning” should take the user to the next course in their personalized path.
+
+4. **Key Sections and Functionalities**
+
+**Home Page:**
+- The landing page introduces Softserve Academy, providing high-level information about learning routes, available courses, and key features.
+- The **call-to-action** (CTA) buttons like *Start Learning* and *Explore Courses* should be clearly visible and strategically placed.
+
+**Learning Path Selection:**
+- Users can filter learning paths by content type (guides, quizzes, articles), learning style (autodidact, guided), and language. The search bar allows users to quickly find specific courses.
+- Each learning path card shows the course title, level, and progress. Users can easily continue learning from where they left off.
+
+**User Profile & Settings:**
+- The profile page contains user-specific information such as name, email, preferences (available learning time, education level), and a visual dashboard displaying current and target skills.
+- Users can update their information or manage their learning preferences.
+
+**Course Search and Filtering:**
+- A key feature that allows users to search and filter courses based on multiple criteria (e.g., topic, language, level).
+- The search functionality should be fast and responsive, providing real-time filtering based on user inputs.
+
+**Learning Routes:**
+- This section displays the user’s personalized learning journey. Each course has a **progress tracker** showing the percentage completed.
+- The user can click on a course to resume learning, with courses dynamically updating based on user preferences and progress.
+
+Conclusion
+
+This documentation outlines the core design principles and frontend development considerations for the Softserve Academy platform, as presented in the Figma mockups. By adhering to these guidelines, the development team can ensure the platform is visually cohesive, functional, and optimized for user engagement across all devices.
