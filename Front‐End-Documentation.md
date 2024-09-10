@@ -70,6 +70,33 @@ The color palette is a mix of blues and greens with gradient transitions, provid
 - This section displays the user’s personalized learning journey. Each course has a progress tracker showing the percentage completed.
 - The user can click on a course to resume learning, with courses dynamically updating based on user preferences and progress.
 
+## Color Palette Section for Frontend Development
+
+This color palette is inspired by the SoftServe project, focusing on clean, modern, and functional design principles. The palette has been segmented into specific roles for various elements in the user interface and different views.
+
+<img width="971" alt="image" src="https://github.com/user-attachments/assets/04b046cf-a943-40e5-bf70-7f892aeb8ae8">
+
+### Primary UI Colors:
+- Cyan (#40B0E6) and Green Light (#E1C7A5):  
+   These colors are prominently used across the user interface (UI) for elements such as buttons, input fields, highlights, and progress bars. They are chosen to create a vibrant and approachable feel that aligns with user interaction. Their brightness makes them ideal for guiding users through tasks and indicating success or progress.
+
+### Admin and Registration Views:
+- Purple (#6213C8) and Orange (#C95B3D):  
+   These colors are reserved for special sections like the Admin Dashboard and Registration/Authentication views. Purple adds a professional, distinguished tone, making it suitable for management-related actions, while Orange is used to draw attention to key actions like registering or handling admin alerts. Together, they ensure that administrative tasks and onboarding processes stand out and are easily recognizable.
+
+### Background and Footer:
+- White darker (#FDFAFA) and Black (#000000):  
+   White serves as the primary background color, providing a clean and minimal canvas that lets other colors stand out, while Black is used for text and footer sections, ensuring high contrast and readability. This combination maintains clarity and structure throughout the site, regardless of content density.
+
+
+### Special Buttons and Links:
+- Dark Blue (#15309F):  
+   This deep blue is used specifically for important buttons and hyperlinks, providing a sense of importance and actionability. It is typically applied to call-to-action buttons and key navigation links, where user engagement is encouraged.
+
+### Overall Design Principles:
+This palette creates a balance between vibrant, attention-grabbing colors for user interaction and more neutral tones that enhance readability and usability. Each color serves a distinct role, ensuring a cohesive user experience while maintaining a polished, professional interface. The combination of functional UI colors with accent colors for admin and registration views provides clear visual hierarchies and guides users through their journey.
+
+
 ## Conclusion
 
 This documentation outlines the core design principles and frontend development considerations for the Softserve Academy platform, as presented in the Figma mockups. By adhering to these guidelines, the development team can ensure the platform is visually cohesive, functional, and optimized for user engagement across all devices.
