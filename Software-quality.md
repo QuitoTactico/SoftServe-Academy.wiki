@@ -2,7 +2,7 @@
 
 We´ve tried to use Pylint for static code analysis to ensure that our Django project adheres to best practices in terms of code quality. We used a custom configuration file, .pylintrc, has been set up to enforce our code style, ensuring consistency across the project. This file includes specific rules and thresholds to manage warnings and errors, optimizing both development workflow and maintainability. But it didn´t work well
 
-Key Benefits:
+### Key Benefits:
 
 Early detection of syntax errors, unused variables, and potential bugs.
 Ensures adherence to naming conventions and code standards.
