@@ -104,7 +104,7 @@ This multidisciplinary team is made up of developers, testers, analysts and desi
       Company: IEB
       Role: Software Developer
 
-      Company: SIDA
+      Company: ASDI
       Role: Software Engineer
 
       Company: Universidad Nacional de Colombia
