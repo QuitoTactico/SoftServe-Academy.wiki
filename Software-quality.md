@@ -29,19 +29,12 @@ Promotes uniformity, making the code more maintainable and easier for teams to c
 | Path creation     | end to end   |               |
 | Resourse upload   | end to end   |               |
 | Content update    | end to end   |               |
-<html>
-<body>
-<!--StartFragment-->
 Functionality | Type of Test | Justification
--- | -- | --
-User Registration | End-to-End | Ensures that new users can successfully create accounts and start using the platform without issues.
-Profile Setup | End-to-End | Verifies that users can customize their profiles and preferences, a critical feature for personalized learning paths.
-Path Creation | End-to-End | Validates that users can create new learning paths, ensuring the core functionality of the platform works as expected.
-Resource Upload | End-to-End | Ensures that users can upload educational resources to their learning paths, maintaining the integrity of content management.
-Content Update | End-to-End | Confirms that users can update and manage existing content, ensuring flexibility and dynamic content in the platform.
-
-<!--EndFragment-->
-</body>
-</html>
+-- | -- | -- |
+User Registration | End-to-End | Ensures that new users can successfully create accounts and start using the platform without issues. |
+Profile Setup | End-to-End | Verifies that users can customize their profiles and preferences, a critical feature for personalized learning paths. |
+Path Creation | End-to-End | Validates that users can create new learning paths, ensuring the core functionality of the platform works as expected. |
+Resource Upload | End-to-End | Ensures that users can upload educational resources to their learning paths, maintaining the integrity of content management. |
+Content Update | End-to-End | Confirms that users can update and manage existing content, ensuring flexibility and dynamic content in the platform. |
 
 # 4. Extras
