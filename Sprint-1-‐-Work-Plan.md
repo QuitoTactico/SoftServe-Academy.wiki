@@ -42,7 +42,7 @@ Soft skills: Adaptability, Teamwork, Positivity.
 Techniques: JavaScript, Web Development, Python, PHP, SQL.
 Soft skills: Good communication, Responsible, Teamwork, Adaptability.
 
-       Experience:
+    Experience:
 
     Company: psyedu.
  
@@ -68,7 +68,7 @@ Soft skills: Adaptability, Responsible, Teamwork, Patience.
 Techniques: Flutterflow, Python, Figma, PowerApps.
 Soft skills: Leadership, Assertive communication, Organizational approach, Teamwork.
 
-         Experience:
+      Experience:
 
       Company: Threshold Experts
 
@@ -79,6 +79,7 @@ Soft skills: Leadership, Assertive communication, Organizational approach, Teamw
 
 This multidisciplinary team is made up of developers, testers, analysts and designers, who combine their technical and soft skills to achieve the objectives of the project, as well as the participation, guidance and mentoring of one of the company's workers such as:
 - **Leon Daniel Jaramillo Ramirez**
+
 **Skills:** NVIDIA Omniverse - Amazon Web Services (AWS)
 
       Experience:
