@@ -74,7 +74,7 @@ The color palette is a mix of blues and greens with gradient transitions, provid
 
 This color palette is inspired by the SoftServe project, focusing on clean, modern, and functional design principles. The palette has been segmented into specific roles for various elements in the user interface and different views.
 
-<img width="971" alt="image" src="https://github.com/user-attachments/assets/04b046cf-a943-40e5-bf70-7f892aeb8ae8">
+![Palette 1](https://github.com/user-attachments/assets/70bbccdf-e006-4868-a9c9-bf67715eb73b)
 
 ### Primary UI Colors:
 - Cyan (#40B0E6) and Green Light (#E1C7A5):  
