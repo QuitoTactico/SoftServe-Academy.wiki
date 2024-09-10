@@ -33,4 +33,38 @@ Content Update | End-to-End | Confirms that users can update and manage existing
 # 4. Extras
 
 
-# Use cases
+# 5. Use cases
+## Error reports:
+### 1.
+PS C:\Users\USuario\Desktop\Code\py\SoftServe-Academy> pylint .\home\
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\USuario\AppData\Local\Programs\Python\Python312\Scripts\pylint.exe\_main_.py", line 7, in <module>
+  File "C:\Users\USuario\AppData\Local\Programs\Python\Python312\Lib\site-packages\pylint\_init_.py", line 34, in run_pylint
+    PylintRun(argv or sys.argv[1:])
+  File "C:\Users\USuario\AppData\Local\Programs\Python\Python312\Lib\site-packages\pylint\lint\run.py", line 162, in _init_
+    args = _config_initialization(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USuario\AppData\Local\Programs\Python\Python312\Lib\site-packages\pylint\config\config_initialization.py", line 45, in _config_initialization
+    config_data, config_args = config_file_parser.parse_config_file(
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USuario\AppData\Local\Programs\Python\Python312\Lib\site-packages\pylint\config\config_file_parser.py", line 126, in parse_config_file
+    return _RawConfParser.parse_config_file(file_path, self.verbose_mode)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USuario\AppData\Local\Programs\Python\Python312\Lib\site-packages\pylint\config\config_file_parser.py", line 113, in parse_config_file
+    return _RawConfParser.parse_ini_file(file_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USuario\AppData\Local\Programs\Python\Python312\Lib\site-packages\pylint\config\config_file_parser.py", line 40, in parse_ini_file
+    parser.read_file(fp)
+  File "C:\Users\USuario\AppData\Local\Programs\Python\Python312\Lib\configparser.py", line 705, in read_file
+    self._read(f, source)
+  File "C:\Users\USuario\AppData\Local\Programs\Python\Python312\Lib\configparser.py", line 999, in _read
+    for lineno, line in enumerate(fp, start=1):
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+  File "C:\Users\USuario\AppData\Local\Programs\Python\Python312\Lib\encodings\utf_8_sig.py", line 69, in _buffer_decode
+    return codecs.utf_8_decode(input, errors, final)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+
