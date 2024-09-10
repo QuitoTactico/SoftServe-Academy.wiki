@@ -21,14 +21,6 @@ Enhances readability and reduces ambiguity in large codebases.
 Promotes uniformity, making the code more maintainable and easier for teams to collaborate on.
 
 # 3. Automatic testing
-
-| Functionality     | Type of test | Justification |
-|-------------------|--------------|---------------|
-| user registration | end to end   |               |
-| Profile setup     | end to end   |               |
-| Path creation     | end to end   |               |
-| Resourse upload   | end to end   |               |
-| Content update    | end to end   |               |
 Functionality | Type of Test | Justification
 -- | -- | -- |
 User Registration | End-to-End | Ensures that new users can successfully create accounts and start using the platform without issues. |
