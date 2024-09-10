@@ -79,6 +79,36 @@ Soft skills: Leadership, Assertive communication, Organizational approach, Teamw
 
 This multidisciplinary team is made up of developers, testers, analysts and designers, who combine their technical and soft skills to achieve the objectives of the project, as well as the participation, guidance and mentoring of one of the company's workers such as:
 - **Leon Daniel Jaramillo Ramirez**
+**Skills:** NVIDIA Omniverse - Amazon Web Services (AWS)
+
+      Experience:
+      Company: sofserve
+      Role: SoftServe Academy Mentor
+
+      Company: Eafit
+      Role: Professor
+
+      Company: University of Antioquia.
+      Roles: Route 2 Coordinator - ICT Mission 2022 - Professor - Consulting Engineer - Research Engineer
+
+      Company: secretary
+      Role: Secretary of Information Systems and Processes
+
+      Company: Tecnológico de Antioquia.
+      Role: Teacher.
+
+      Company: Universidad pedagógica y tecnológica de colombia.
+      Role: Full professor.
+
+      Company: IEB
+      Role: Software Developer
+
+      Company: SIDA
+      Role: Software Engineer
+
+      Company: Universidad Nacional de Colombia
+      Role: Intern
+
 
 
 
