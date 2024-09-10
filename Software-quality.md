@@ -15,7 +15,8 @@ Our project follows a strict naming convention to maintain clarity and consisten
 - **PascalCase** is used for naming Django models in alignment with Django's default style. This ensures that model class names are distinct and easily recognizable.
 - **snake_case** is adopted for naming functions and variables. This is the standard in Python and provides consistency across the codebase.
 - **UPPER_CASE** is reserved for constants, making them easily identifiable and ensuring that they are not unintentionally modified.
-Why This Matters?
+
+## Why This Matters?
 
 - Enhances readability and reduces ambiguity in large codebases.
 - Promotes uniformity, making the code more maintainable and easier for teams to collaborate on.
