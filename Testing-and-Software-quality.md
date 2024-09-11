@@ -39,11 +39,16 @@ This part of the survey focuses on understanding how visually appealing the appl
 [EXEL WITH CALCULATED AVERAGES](https://eafit-my.sharepoint.com/:x:/g/personal/macockc_eafit_edu_co/ETCrPm2X075LnROWs0dhxKIBIE8BZk70KM6A7GoHyZQpkA?)
 
 <img src="https://github.com/user-attachments/assets/388cab44-f026-4cdc-83f3-12683b94cde8" alt="micrsoft forms test stats" width="600">
-<img src="https://github.com/user-attachments/assets/2ec66e2d-b8ef-4df8-95fb-7d29efb23c6a" alt="exel with the info" width="600">
+<img src="https://github.com/user-attachments/assets/85e146dc-46f4-41e7-8929-e3156e68fd33" alt="exel with the info" width="600">
+
 
 # Functional testing
 
+To test our aplication we focus on doing E2E testing simulating all the user stories, like how the user enters the aplication, creates an acount, logs ing, updates their profile, creates a learning route and enters a content. We made tests for the admin too, how he adds a new content to the page and how he creates an skill. 
 
+Some parts o the test where made to be like random with the user inputing a random information in the page, like selecting between, video, text or audio for their preferences, some others where made to test the complete path of a given user.
+
+We use Playwrite as our testing tool at the end for this sprint, playwrite allowed us to create the user tests with ease
 
 ### Error reports:
 
