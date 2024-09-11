@@ -1,14 +1,26 @@
-# 1. Static code analisis
+# Usability testing
+
+<img src="" alt="playwrite test result example" width="600" height="400">
+<img src="" alt="playwrite test result example" width="600" height="400">
+<img src="" alt="playwrite test result example" width="600" height="400">
+
+# Functional testing
+
+
+
+# Software quality
+
+## 1. Static code analisis
 
 We´ve tried to use Pylint for static code analysis to ensure that our Django project adheres to best practices in terms of code quality. We used a custom configuration file, .pylintrc, has been set up to enforce our code style, ensuring consistency across the project. This file includes specific rules and thresholds to manage warnings and errors, optimizing both development workflow and maintainability. But it didn´t work well
 
-### Key Benefits:
+#### Key Benefits:
 
 Early detection of syntax errors, unused variables, and potential bugs.
 Ensures adherence to naming conventions and code standards.
 Improves the readability and quality of the codebase.
 
-# 2. Naming conventions
+## 2. Naming conventions
 
 Our project follows a strict naming convention to maintain clarity and consistency:
 
@@ -16,12 +28,12 @@ Our project follows a strict naming convention to maintain clarity and consisten
 - **snake_case** is adopted for naming functions and variables. This is the standard in Python and provides consistency across the codebase.
 - **UPPER_CASE** is reserved for constants, making them easily identifiable and ensuring that they are not unintentionally modified.
 
-## Why This Matters?
+### Why This Matters?
 
 - Enhances readability and reduces ambiguity in large codebases.
 - Promotes uniformity, making the code more maintainable and easier for teams to collaborate on.
 
-# 3. Automatic testing
+## 3. Automatic testing
 
 Functionality | Type of Test | Justification
 -- | -- | -- |
@@ -31,14 +43,14 @@ Path Creation | End-to-End | Validates that users can create new learning paths,
 Resource Upload | End-to-End | Ensures that users can upload educational resources to their learning paths, maintaining the integrity of content management. |
 Content Update | End-to-End | Confirms that users can update and manage existing content, ensuring flexibility and dynamic content in the platform. |
 
-# 4. Extras
+## 4. Extras
 
 
-# 5. Use cases
+## 5. Use cases
 
-## Error reports:
+### Error reports:
 
-### 1. When we tried to use Pylint, we couldn’t manage to make it work. The reason for the problem was that when we ran the analysis, the program also analyzed the libraries we used. If the libraries didn’t follow our conventions, the program failed and gave us the following console prompt.
+#### 1. When we tried to use Pylint, we couldn’t manage to make it work. The reason for the problem was that when we ran the analysis, the program also analyzed the libraries we used. If the libraries didn’t follow our conventions, the program failed and gave us the following console prompt.
 
 ``` bash
 PS C:\Users\USuario\Desktop\Code\py\SoftServe-Academy> pylint .\home\
@@ -74,9 +86,6 @@ Traceback (most recent call last):
 UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
 ```
 
-### 2. 
-<img src="[path/to/image.png](https://github.com/user-attachments/assets/10695fa3-ea67-4e60-a1b5-b11360d8be85)" alt="playwrite test result example" width="300" height="200">
-<img src="[path/to/image.png](https://github.com/user-attachments/assets/667207ff-75cc-448f-9dbf-26077c04a167)" alt="playwrite test result example" width="300" height="200">
-
-
-
+#### 2. Aqui podemos ver ejemplos del resultado de correr las pruebas con playwrite 
+<img src="https://github.com/user-attachments/assets/f148b371-d3d7-4efd-b5cc-10fc21a7f4cc" alt="playwrite test result example" width="600" height="400">
+<img src="https://github.com/user-attachments/assets/cbd22855-be84-4f41-a422-79e4b855c6ac" alt="playwrite test result example" width="600" height="400">
