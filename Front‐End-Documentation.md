@@ -13,17 +13,17 @@ The Figma prototype of Softserve Academy presents a structured learning platform
 - User Profile & Settings
 - Course Search and Filtering
 - Inside Content
-![Inside Content](https://github.com/user-attachments/assets/5e8b1f77-bfce-4c6d-a7d3-e9ca5fcaff30)
+![Inside Content](https://github.com/user-attachments/assets/975deabd-b727-4d18-a63c-15a6f9d63a27)
 
 This mockup showcases the detailed mockup of a course in Softserve Academy. It provides an engaging and informative interface for learners to preview and begin the course. The page features a course preview video, course duration, language, and relevant tags to help users quickly assess its content. Additional course details such as the creator’s name, upload date, and a rating system with user reviews create transparency and help with decision-making. The "Start Now" button encourages immediate action, while the "Write a Review" and review section fosters community feedback. The clean and interactive layout enhances the user experience by offering all the necessary course details in an accessible format.
 
 - Learning Route
-![Learning Route Logged](https://github.com/user-attachments/assets/9adaec70-5bbe-4bc1-b559-48203bb00934)
+![Learning Route Logged](https://github.com/user-attachments/assets/3de671f5-e993-408b-9458-a755cfc78b83)
 
 The "Learning Routes" page in the Softserve Academy’s personalized learning experience. Features a tailored set of courses based on the user's chosen preferences such as content type, learning style, and weekly availability. The courses are grouped into categories like programming languages, tech development, and languages, with each section displaying the learning path progression from beginner to advanced topics. Users can track their progress through each course level, ensuring they are on a structured and focused journey toward mastering their selected skills. The dynamic and visually clear approach learning, allowing users to easily continue where they left off. The "Learning Path" button enables them to update their preferences, making this experience adaptive to their evolving needs.
 
 - Learning Path Selection
-![Learning Path](https://github.com/user-attachments/assets/11b628e0-aa9f-4ccd-9d91-6479f36c93ad)
+![Learning Path](https://github.com/user-attachments/assets/4e30d76c-c945-4c89-81fb-544b925c5649)
 
 The learning path in Softserve Academy is a critical feature that enhances the user experience by offering personalized, structured courses tailored to individual preferences, such as content type, learning style, and language. By allowing users to filter through a variety of options like guides, quizzes, or articles, and select their preferred mode of learning—whether autodidact, guided, or through challenges—users can focus on their specific learning goals and progress at their own pace. This approach ensures an engaging, adaptive learning experience that keeps users motivated and efficiently drives them toward their educational objectives.
 
@@ -84,10 +84,11 @@ The color palette is a mix of blues and greens with gradient transitions, provid
 - The user can click on a course to resume learning, with courses dynamically updating based on user preferences and progress.
 
 ## Color Palette Section for Frontend Development
+![Palette 1](https://github.com/user-attachments/assets/7ed4aa88-cc68-4612-918d-e7a19488c54f)
+
 
 This color palette is inspired by the SoftServe project, focusing on clean, modern, and functional design principles. The palette has been segmented into specific roles for various elements in the user interface and different views.
 
-![Palette 1](https://github.com/user-attachments/assets/70bbccdf-e006-4868-a9c9-bf67715eb73b)
 
 ### Primary UI Colors:
 - Cyan (#40B0E6) and Green Light (#E1C7A5):  
