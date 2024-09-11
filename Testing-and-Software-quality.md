@@ -28,7 +28,7 @@ This part of the survey focuses on evaluating the viability of the application, 
 
 <img src="https://github.com/user-attachments/assets/842d64e4-8aaf-47f7-b971-2180b8adf821" alt="micrsoft forms test" width="600">
 
-### Estetics
+### Esthetics
 
 This part of the survey focuses on understanding how visually appealing the application is to users. They are asked to evaluate the design and general appearance of several important sections of the app. The goal is to determine whether users find the application visually pleasant and whether its design contributes to a positive user experience. They also have the opportunity to justify their ratings, which provides valuable insight into which areas of the visual design may need improvement.
 
@@ -36,37 +36,39 @@ This part of the survey focuses on understanding how visually appealing the appl
 
 ## Error reports:
 
-[EXEL WITH CALCULATED AVERAGES](https://eafit-my.sharepoint.com/:x:/g/personal/macockc_eafit_edu_co/ETCrPm2X075LnROWs0dhxKIBIE8BZk70KM6A7GoHyZQpkA?)
+[EXCEL WITH CALCULATED AVERAGES](https://eafit-my.sharepoint.com/:x:/g/personal/macockc_eafit_edu_co/ETCrPm2X075LnROWs0dhxKIBIE8BZk70KM6A7GoHyZQpkA?)
 
 <img src="https://github.com/user-attachments/assets/388cab44-f026-4cdc-83f3-12683b94cde8" alt="micrsoft forms test stats" width="600">
-<img src="https://github.com/user-attachments/assets/85e146dc-46f4-41e7-8929-e3156e68fd33" alt="exel with the info" width="600">
+<img src="https://github.com/user-attachments/assets/85e146dc-46f4-41e7-8929-e3156e68fd33" alt="excel with the info" width="600">
 
-Design: The average score is 3.7. It's not bad, but there's room for improvement. Users think the design could be a bit easier to use, mostly in the parts of the profile since they didn't know how to fill some imformation.
+Design: The average score is 3.7. It's not bad, but there's room for improvement. Users think the design could be a bit easier to use, mostly in the parts of the profile since they didn't know how to fill some information.
 
 Creativity: It scored 4.2, which is pretty good. Users see the app as innovative, but there’s always room to make it feel more unique or different.
 
 Viability: The average here is 4, meaning the app serves its purpose, but there may be small issues that didn’t work perfectly for some users. Overall, it's on the right track.
 
-Aesthetics: With a 3.96, most people think the app looks good, but there are a few details that could be improved to make it more visually appealing like in the desing the profile was really simple in comparison to the other views.
+Aesthetics: With a 3.96, most people think the app looks good, but there are a few details that could be improved to make it more visually appealing like in the design the profile was really simple in comparison to the other views.
 
 # Functional testing
 
 ## Plan
 
-To test our aplication we focus on doing E2E testing simulating all the user stories, like how the user enters the aplication, creates an acount, logs ing, updates their profile, creates a learning route and enters a content. We made tests for the admin too, how he adds a new content to the page and how he creates an skill. 
+To test our application we focus on doing E2E testing simulating all the user stories, like how the user enters the application, creates an account, logs ing, updates their profile, creates a learning route and enters a content. We made tests for the admin too, how he adds a new content to the page and how he creates an skill. 
 
-Some parts o the test where made to be like random with the user inputing a random information in the page, like selecting between, video, text or audio for their preferences, some others where made to test the complete path of a given user.
+Some parts o the test where made to be like random with the user imputing a random information in the page, like selecting between, video, text or audio for their preferences, some others where made to test the complete path of a given user.
 
-We use Playwrite as our testing tool at the end for this sprint, playwrite allowed us to create the user tests with ease.
+We use Playwright as our testing tool at the end for this sprint, playwright allowed us to create the user tests with ease.
 
-While the test where being made we manage to find many buggs of how the aplication behaves, but most of the come to the conclusion that we are missing information in the database, but the app worked in the parts where the data base has information.
+While the test where being made we manage to find many bugs of how the application behaves, but most of the come to the conclusion that we are missing information in the database, but the app worked in the parts where the data base has information.
+
+We didn't plan any unit testing since like we saw in the class it didn't look feasible, for example testing the database alone didn't give us the whole perspective of how the user interacted with it, we may do unit testing in the future to test something like performance but we see that it's best to keep doing and improving E2E testing since most of the problems can be seen through it.
 
 ## Error reports:
 
-### Here we can see the result view that playwrite gives us to analize where the app failed
+### Here we can see the result view that playwright gives us to analyze where the app failed
 
-<img src="https://github.com/user-attachments/assets/f148b371-d3d7-4efd-b5cc-10fc21a7f4cc" alt="playwrite test result example" width="600">
-<img src="https://github.com/user-attachments/assets/cbd22855-be84-4f41-a422-79e4b855c6ac" alt="playwrite test result example" width="600">
+<img src="https://github.com/user-attachments/assets/f148b371-d3d7-4efd-b5cc-10fc21a7f4cc" alt="playwright test result example" width="600">
+<img src="https://github.com/user-attachments/assets/cbd22855-be84-4f41-a422-79e4b855c6ac" alt="playwright test result example" width="600">
 
 ### Error Report 1: Error when selecting video as content preference
 
@@ -75,7 +77,7 @@ While the test where being made we manage to find many buggs of how the aplicati
     Steps to Reproduce: 
     1. Log in
     2. Updating the profile selecting Video as content
-    3. Selecting a tecnology
+    3. Selecting a technology
     4. And creating a learning path
     Expected Result: The application should allow the user to create content with video preference and provide access to the learning route.
     Actual Result: The user is unable to create content, and access to the learning route is blocked.
@@ -94,7 +96,7 @@ While the test where being made we manage to find many buggs of how the aplicati
     Steps to Reproduce: 
     1. Log in
     2. Updating the profile selecting Video as content
-    3. Selecting a tecnology
+    3. Selecting a technology
     4. Creating a learning path
     Expected Result: The application should allow content creation when audio is selected and give access to the learning route.
     Actual Result: The user is unable to create content, and the learning route is inaccessible.
@@ -165,7 +167,7 @@ While the test where being made we manage to find many buggs of how the aplicati
 
 # Software quality
 
-## 1. Static code analisis
+## 1. Static code analysis
 
 We tried to use Pylint for static code analysis to ensure that our Django project adheres to best practices in terms of code quality. We used a custom configuration file, .pylintrc, has been set up to enforce our code style, ensuring consistency across the project. This file includes specific rules and thresholds to manage warnings and errors, optimizing both development workflow and maintainability. But it didn´t work well
 
