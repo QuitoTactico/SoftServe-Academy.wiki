@@ -68,24 +68,30 @@ While the test where being made we manage to find many buggs of how the aplicati
 <img src="https://github.com/user-attachments/assets/f148b371-d3d7-4efd-b5cc-10fc21a7f4cc" alt="playwrite test result example" width="600">
 <img src="https://github.com/user-attachments/assets/cbd22855-be84-4f41-a422-79e4b855c6ac" alt="playwrite test result example" width="600">
 
-Error Report 1: Error when selecting video as content preference
+###Error Report 1: Error when selecting video as content preference
 
-    Title: Error when trying to create content with video preference selected
-    Description: When the user selects video as the preferred content type, the application fails to create the content. This prevents further interaction with the application and blocks access to the learning route.
-    Steps to Reproduce: 1.
-    2.
-    3.
-    4.
-    Expected Result: The application should allow the user to create content with video preference and provide access to the learning route.
-    Actual Result: The user is unable to create content, and access to the learning route is blocked.
-    Severity: High
-    Environment:
-        Operating System: Windows 10
-        Node.js version: 21
-        Playwright version: Latest
-        Python version: 3.12
-        Django version: 5.1
-
+> Title: Error when trying to create content with video preference selected
+> Description: When the user selects video as the preferred content type, the application fails to create the content. This prevents further interaction with the application and blocks access to the learning route.
+> 
+> Steps to Reproduce: 
+> 
+> 1.
+> 2.
+> 3.
+> 4.
+>
+>Expected Result: The application should allow the user to create content with video preference and provide access to the learning route.
+>
+>Actual Result: The user is unable to create content, and access to the learning route is blocked.
+>
+>Severity: High
+>Environment:
+>
+>    - Operating System: Windows 10
+>    - Node.js version: 21
+>    - Playwright version: Latest
+>    - Python version: 3.12
+>    - Django version: 5.1
 Error Report 2: Error when selecting audio as content preference
 
     Title: Error when trying to create content with audio preference selected
