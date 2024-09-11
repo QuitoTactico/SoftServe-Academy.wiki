@@ -76,7 +76,7 @@ While the test where being made we manage to find many buggs of how the aplicati
     1. Log in
     2. Updating the profile selecting Video as content
     3. Selecting a tecnology
-    4. 
+    4. And creating a learning path
     Expected Result: The application should allow the user to create content with video preference and provide access to the learning route.
     Actual Result: The user is unable to create content, and access to the learning route is blocked.
     Severity: High
@@ -92,10 +92,10 @@ While the test where being made we manage to find many buggs of how the aplicati
     Title: Error when trying to create content with audio preference selected
     Description: The application fails to create content when audio is selected as the preferred content type. This blocks access to the learning route and prevents the user from using the application.
     Steps to Reproduce: 
-    1.
-    2.
-    3.
-    4.
+    1. Log in
+    2. Updating the profile selecting Video as content
+    3. Selecting a tecnology
+    4. Creating a learning path
     Expected Result: The application should allow content creation when audio is selected and give access to the learning route.
     Actual Result: The user is unable to create content, and the learning route is inaccessible.
     Severity: High
@@ -111,10 +111,10 @@ While the test where being made we manage to find many buggs of how the aplicati
     Title: Ability to log in when already logged in
     Description: The system allows a user to log in again even when they are already logged into their account. The previous session's data is not retained, and no security vulnerabilities were identified, but it disrupts access to the previous session's data.
     Steps to Reproduce: 
-    1.
-    2.
-    3.
-    4.
+    1. Log in
+    2. Go home
+    3. Click the "join free" or "get started" button
+    4. Log in again
     Expected Result: The system should prevent a user from logging in again while they are already logged in.
     Actual Result: A user can initiate a second login, which results in the loss of access to the previous session’s data.
     Severity: Low
@@ -130,10 +130,10 @@ While the test where being made we manage to find many buggs of how the aplicati
     Title: Negative time values allowed when setting preferences
     Description: The application allows users to enter negative time values when configuring preferences, causing the system to malfunction.
     Steps to Reproduce: 
-    1.
-    2.
-    3.
-    4.
+    1. Log in
+    2. Go in to preferences
+    3. Fill time with negative values
+    4. Create a learning route
     Expected Result: The system should validate inputs and prevent negative time values from being entered.
     Actual Result: Users are able to input negative time values, causing the application to crash.
     Severity: Medium
@@ -149,10 +149,10 @@ While the test where being made we manage to find many buggs of how the aplicati
     Title: Unrealistically large time values allowed in preferences
     Description: The system allows users to input excessively large time values when configuring preferences, which causes the application to behave unrealistically.
     Steps to Reproduce: 
-    1.
-    2.
-    3.
-    4.
+    1. Log in
+    2. Go in to preferences
+    3. Fill time with excessively large values
+    4. Create a learning route
     Expected Result: The system should set reasonable limits for the time values allowed in preferences.
     Actual Result: Users can input extremely large time values, although the application continues to function.
     Severity: Low
