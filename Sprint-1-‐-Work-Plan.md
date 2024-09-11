@@ -27,7 +27,7 @@ In short, SoftServe Academy is more than just an educational platform; It is an 
 
 ### 1.2 Founders/Management Team:
 The work team is composed of the following students:
-- **Esteban Vergara Giraldo (Developer)**
+- **Esteban Vergara Giraldo (Developer, Architect)**
 
 Techniques: Python, C++, Java, Web development, SQL, PowerApps.
 Soft skills: Leadership, Assertive communication, Teamwork, Adaptability.
