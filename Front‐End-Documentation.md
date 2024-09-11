@@ -3,11 +3,11 @@
 
 # Softserve Academy - Frontend documentation
 
-In this document we describe the key aspects of Softserve Academy’s mockups, focusing on the design elements, user interface (UI) details, and frontend development considerations to bring the project to life. The Figma mockups serve as the foundation for this documentation.
+In this document we describe the important aspects of Softserve Academy’s mockups, focusing on the design elements, user interface (UI) details, and frontend development to create the project. The Figma mockups serve as the foundation for this documentation.
 
 ## 1. Mockup Overview
 
-The Figma prototype of Softserve Academy presents a well-structured learning platform that prioritizes user experience, ease of navigation, and clear presentation of content. The mockups include multiple key sections, such as:
+The Figma prototype of Softserve Academy presents a structured learning platform that prioritizes the user experience, ease of navigation, and clear presentation of content. The mockups include multiple key sections, such as:
 
 - Home Page
 - User Profile & Settings
@@ -15,26 +15,22 @@ The Figma prototype of Softserve Academy presents a well-structured learning pla
 - Inside Content
 ![Inside Content](https://github.com/user-attachments/assets/5e8b1f77-bfce-4c6d-a7d3-e9ca5fcaff30)
 
-This mockup showcases the detailed view of a course in Softserve Academy, specifically "Introduction to Python." It provides an engaging and informative interface for learners to preview and begin the course. The page prominently features a course preview video, course duration, language, and relevant tags to help users quickly assess its content. Additional course details such as the creator’s name, upload date, and a rating system with user reviews create transparency and help with decision-making. The "Start Now" button encourages immediate action, while the "Write a Review" and review section fosters community feedback and engagement. This clean and interactive layout enhances the user experience by offering all the necessary course details in a straightforward, accessible format.
+This mockup showcases the detailed mockup of a course in Softserve Academy. It provides an engaging and informative interface for learners to preview and begin the course. The page features a course preview video, course duration, language, and relevant tags to help users quickly assess its content. Additional course details such as the creator’s name, upload date, and a rating system with user reviews create transparency and help with decision-making. The "Start Now" button encourages immediate action, while the "Write a Review" and review section fosters community feedback. The clean and interactive layout enhances the user experience by offering all the necessary course details in an accessible format.
 
 - Learning Route
 ![Learning Route Logged](https://github.com/user-attachments/assets/9adaec70-5bbe-4bc1-b559-48203bb00934)
 
-
-The "Learning Routes" page shown in the mockup you provided is central to Softserve Academy’s personalized learning experience. It features a tailored set of courses based on the user's chosen preferences such as content type, learning style, and weekly availability. The courses are grouped into categories like programming languages, tech development, and languages, with each section displaying the learning path progression from beginner to advanced topics. Users can track their progress through each course level, ensuring they are on a structured and focused journey toward mastering their selected skills. This dynamic and visually clear approach encourages consistent learning, allowing users to easily continue where they left off. The "Learning Path" button enables them to update their preferences, making this experience adaptive to their evolving needs.
-
+The "Learning Routes" page in the Softserve Academy’s personalized learning experience. Features a tailored set of courses based on the user's chosen preferences such as content type, learning style, and weekly availability. The courses are grouped into categories like programming languages, tech development, and languages, with each section displaying the learning path progression from beginner to advanced topics. Users can track their progress through each course level, ensuring they are on a structured and focused journey toward mastering their selected skills. The dynamic and visually clear approach learning, allowing users to easily continue where they left off. The "Learning Path" button enables them to update their preferences, making this experience adaptive to their evolving needs.
 
 - Learning Path Selection
 ![Learning Path](https://github.com/user-attachments/assets/11b628e0-aa9f-4ccd-9d91-6479f36c93ad)
 
 The learning path in Softserve Academy is a critical feature that enhances the user experience by offering personalized, structured courses tailored to individual preferences, such as content type, learning style, and language. By allowing users to filter through a variety of options like guides, quizzes, or articles, and select their preferred mode of learning—whether autodidact, guided, or through challenges—users can focus on their specific learning goals and progress at their own pace. This approach ensures an engaging, adaptive learning experience that keeps users motivated and efficiently drives them toward their educational objectives.
-  
-Each of these sections has been designed with a focus on clean, minimalistic design and easy-to-use components, focusing the design in the learning path to make the process as easier as possible.
 
 ## 2. Design Elements and UI Components
 
 ### Color Scheme:
-The color palette is a mix of blues and greens with gradient transitions, providing a modern and inviting feel and based on the softserve website. These colors are used across different components for consistency:
+The color palette is a mix of blues and greens with gradient transitions, providing a modern and inviting feel and based on the softserve website. These colors are used in different components for consistency:
 
 - Primary Colors: Shades of blue and green.
 - Accent Colors: Light grays and whites for backgrounds and text.
