@@ -68,35 +68,31 @@ While the test where being made we manage to find many buggs of how the aplicati
 <img src="https://github.com/user-attachments/assets/f148b371-d3d7-4efd-b5cc-10fc21a7f4cc" alt="playwrite test result example" width="600">
 <img src="https://github.com/user-attachments/assets/cbd22855-be84-4f41-a422-79e4b855c6ac" alt="playwrite test result example" width="600">
 
-###Error Report 1: Error when selecting video as content preference
+### Error Report 1: Error when selecting video as content preference
 
-> Title: Error when trying to create content with video preference selected
-> Description: When the user selects video as the preferred content type, the application fails to create the content. This prevents further interaction with the application and blocks access to the learning route.
-> 
-> Steps to Reproduce: 
-> 
-> 1.
-> 2.
-> 3.
-> 4.
->
->Expected Result: The application should allow the user to create content with video preference and provide access to the learning route.
->
->Actual Result: The user is unable to create content, and access to the learning route is blocked.
->
->Severity: High
->Environment:
->
->    - Operating System: Windows 10
->    - Node.js version: 21
->    - Playwright version: Latest
->    - Python version: 3.12
->    - Django version: 5.1
-Error Report 2: Error when selecting audio as content preference
+    Title: Error when trying to create content with video preference selected
+    Description: When the user selects video as the preferred content type, the application fails to create the content. This prevents further interaction with the application and blocks access to the learning route.
+    Steps to Reproduce: 
+    1. Log in
+    2. Updating the profile selecting Video as content
+    3. Selecting a tecnology
+    4. 
+    Expected Result: The application should allow the user to create content with video preference and provide access to the learning route.
+    Actual Result: The user is unable to create content, and access to the learning route is blocked.
+    Severity: High
+    Environment:
+        Operating System: Windows 10
+        Node.js version: 21
+        Playwright version: Latest
+        Python version: 3.12
+        Django version: 5.1
+
+### Error Report 2: Error when selecting audio as content preference
 
     Title: Error when trying to create content with audio preference selected
     Description: The application fails to create content when audio is selected as the preferred content type. This blocks access to the learning route and prevents the user from using the application.
-    Steps to Reproduce: 1.
+    Steps to Reproduce: 
+    1.
     2.
     3.
     4.
@@ -110,11 +106,12 @@ Error Report 2: Error when selecting audio as content preference
         Python version: 3.12
         Django version: 5.1
 
-Error Report 3: User can log in while already logged in
+### Error Report 3: User can log in while already logged in
 
     Title: Ability to log in when already logged in
     Description: The system allows a user to log in again even when they are already logged into their account. The previous session's data is not retained, and no security vulnerabilities were identified, but it disrupts access to the previous session's data.
-    Steps to Reproduce: 1.
+    Steps to Reproduce: 
+    1.
     2.
     3.
     4.
@@ -128,11 +125,12 @@ Error Report 3: User can log in while already logged in
         Python version: 3.12
         Django version: 5.1
 
-Error Report 4: Negative time values can be set for resource preferences
+### Error Report 4: Negative time values can be set for resource preferences
 
     Title: Negative time values allowed when setting preferences
     Description: The application allows users to enter negative time values when configuring preferences, causing the system to malfunction.
-    Steps to Reproduce: 1.
+    Steps to Reproduce: 
+    1.
     2.
     3.
     4.
@@ -146,11 +144,12 @@ Error Report 4: Negative time values can be set for resource preferences
         Python version: 3.12
         Django version: 5.1
 
-Error Report 5: Unrealistic large time values allowed in preferences
+### Error Report 5: Unrealistic large time values allowed in preferences
 
     Title: Unrealistically large time values allowed in preferences
     Description: The system allows users to input excessively large time values when configuring preferences, which causes the application to behave unrealistically.
-    Steps to Reproduce: 1.
+    Steps to Reproduce: 
+    1.
     2.
     3.
     4.
@@ -201,8 +200,12 @@ Content Update | End-to-End | Confirms that users can update and manage existing
 
 ## 4. Extras
 
+We manage to implement a Github Actions that tracks when a user does a push to the main branch, runs the apps and its tests to make sure that the bare minimum of the app is working and saves the result.
 
-## 5. Use cases
+![gitActions2](https://github.com/user-attachments/assets/d57cef4f-2407-4b8a-b8f7-6f4959811c0a)
+
+![a huevoooo](https://github.com/user-attachments/assets/17e2f057-c429-4c08-b6cc-e7cf2909ea7d)
+
 
 ## Error reports:
 
