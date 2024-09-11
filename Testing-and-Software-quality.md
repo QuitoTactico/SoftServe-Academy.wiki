@@ -57,11 +57,11 @@ Some parts o the test where made to be like random with the user inputing a rand
 
 We use Playwrite as our testing tool at the end for this sprint, playwrite allowed us to create the user tests with ease.
 
-Se pudieron encontrar muchos errores solo en el proceso de creacion de 
+While the test where being made we manage to find many buggs of how the aplication behaves, but most of the come to the conclusion that we are missing information in the database, but the app worked in the parts where the data base has information.
 
 ## Error reports:
 
-### Aqui podemos ver ejemplos del resultado de correr las pruebas con playwrite
+### Here we can see the result view that playwrite gives us to analize where the app failed
 
 <img src="https://github.com/user-attachments/assets/f148b371-d3d7-4efd-b5cc-10fc21a7f4cc" alt="playwrite test result example" width="600">
 <img src="https://github.com/user-attachments/assets/cbd22855-be84-4f41-a422-79e4b855c6ac" alt="playwrite test result example" width="600">
