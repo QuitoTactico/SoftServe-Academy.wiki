@@ -2,10 +2,24 @@
 
 [FORM THAT WE MADE](https://forms.office.com/Pages/ResponsePage.aspx?id=XrX3mb6ce0aBQ5GXgpGK-xboB9vDj4JKsVNPef03kpJUNUtWNE4xWUxPMUExQUg0RUg3MlpGTU05Ty4u)
 
+## Introduction
+
 <img src="https://github.com/user-attachments/assets/4516423d-e501-4482-bb5a-bf555a6b97fa" alt="micrsoft forms test" width="600">
+
+## Design
+
 <img src="https://github.com/user-attachments/assets/fcfa45df-3bd6-4d70-987f-68b5d26afa41" alt="micrsoft forms test" width="600">
+
+## Creativity
+
 <img src="https://github.com/user-attachments/assets/c756e2d4-4239-40ec-b56a-7d6428cce5cc" alt="micrsoft forms test" width="600">
+
+## Viability
+
 <img src="https://github.com/user-attachments/assets/842d64e4-8aaf-47f7-b971-2180b8adf821" alt="micrsoft forms test" width="600">
+
+## Estetics
+
 <img src="https://github.com/user-attachments/assets/99572a7c-4294-4991-869e-4dde31e2179d" alt="micrsoft forms test" width="600">
 
 ### Error reports:
@@ -16,6 +30,7 @@
 <img src="https://github.com/user-attachments/assets/2ec66e2d-b8ef-4df8-95fb-7d29efb23c6a" alt="exel with the info" width="600">
 
 # Functional testing
+
 
 
 ### Error reports:
