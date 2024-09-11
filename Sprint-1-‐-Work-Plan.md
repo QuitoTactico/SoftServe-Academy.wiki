@@ -136,7 +136,7 @@ The target market of our platform is mainly focused on technology students, cove
 
 | Focus on technology  | Ages     |
 |----------------------|----------|
-|Young people in training - Professionals in continuous development| 10 years - 50 years |
+|Young people in training - Professionals in continuous development| 10 years - more... |
 
 
 ![Screenshot 2024-09-08 152328](https://github.com/user-attachments/assets/d702da9a-102d-4fef-89d7-414eab0a1c8b)
