@@ -75,9 +75,8 @@ UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalidÂ
 ```
 
 ### 2. 
-![WhatsApp Image 2024-09-09 at 22 00 21_39be05b6](https://github.com/user-attachments/assets/10695fa3-ea67-4e60-a1b5-b11360d8be85)
-### 3.
-![WhatsApp Image 2024-09-09 at 22 01 44_1b18cbda](https://github.com/user-attachments/assets/667207ff-75cc-448f-9dbf-26077c04a167)
+<img src="[path/to/image.png](https://github.com/user-attachments/assets/10695fa3-ea67-4e60-a1b5-b11360d8be85)" alt="playwrite test result example" width="300" height="200">
+<img src="[path/to/image.png](https://github.com/user-attachments/assets/667207ff-75cc-448f-9dbf-26077c04a167)" alt="playwrite test result example" width="300" height="200">
 
 
 
