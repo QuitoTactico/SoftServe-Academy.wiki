@@ -57,6 +57,18 @@ In the architecture of the learning platform, we have defined several modular co
    - **Functionality:** Allows the creation, modification, and storage of learning routes, including the association of resources and the definition of parameters such as the required knowledge level.
    - **Interaction:** It is closely linked with the **Learning Route Interface** and **Learning Route Generator** components to display, organize, and update learning routes, and with the **Users** component to customize routes according to the user's profile.
 
+Aquí tienes las descripciones para los componentes **Review** y **Skill** en el mismo formato:
+
+8. **Review:**
+   - **Description:** This component allows users to evaluate and leave feedback on resources within the platform. It plays a critical role in enhancing the learning experience by providing quality assessments from peers.
+   - **Functionality:** Users can create, update, and delete reviews on resources, which may include ratings and comments. These reviews are used to influence the visibility and recommendation of resources.
+   - **Interaction:** This component interacts with the **Resources** component to link reviews to specific educational content and with the **Users** component to identify the reviewer and display their feedback.
+
+9. **Skill:**
+   - **Description:** This component tracks the skills associated with both users and resources, providing the foundation for personalized learning paths and resource recommendations.
+   - **Functionality:** Manages user skills, including current skills and target skills. For resources, it tracks required skills and the learning skills they help develop. It helps personalize learning routes and resource suggestions based on skill levels.
+   - **Interaction:** It interacts with the **Users** component to track user skills and goals, with **Learning Route Generator** to tailor learning paths, and with **Resources** to display the required and learning skills for each resource.
+
 ## 3. System Dimension
 
 - **Scalability:**
@@ -95,7 +107,7 @@ The most notable changes in the development one are the mix between user and con
 
 ## 6. System Component Diagram
 
-![WhatsApp Image 2024-08-14 at 15 52 26_fc6eb075](https://github.com/user-attachments/assets/d3aff866-343b-4c25-83d4-c05fb4cd2b1c)
+![Copia de P2_components drawio](https://github.com/user-attachments/assets/94cf04d3-1316-4c6e-86dd-81862682cd0b)
 
 The architectural solution chosen for the system is based on a modular, component-based approach. This approach is well-suited for the type of application—a collaborative learning platform—because it allows for flexibility, scalability, and maintainability. The priority non-functional requirements such as security, performance, scalability, and usability are addressed through the careful selection and interaction of components.
 
@@ -114,3 +126,7 @@ This architecture not only meets the system's functional requirements but also a
 - **Resources:** Manages educational content independently, allowing easy integration of new resources without affecting other system parts.
 
 - **Learning Routes:** Defines and manages learning paths, enabling flexible content updates and personalization without disrupting user interactions.
+
+- **Review:** Users evaluate resources, influencing recommendations and improving content quality.
+  
+- **Skill:** Defines the current and target skills of users and resources. Users update their skills as they progress, while resources specify required and learning skills.
