@@ -51,6 +51,8 @@ Aesthetics: With a 3.96, most people think the app looks good, but there are a f
 
 # Functional testing
 
+## Plan
+
 To test our aplication we focus on doing E2E testing simulating all the user stories, like how the user enters the aplication, creates an acount, logs ing, updates their profile, creates a learning route and enters a content. We made tests for the admin too, how he adds a new content to the page and how he creates an skill. 
 
 Some parts o the test where made to be like random with the user inputing a random information in the page, like selecting between, video, text or audio for their preferences, some others where made to test the complete path of a given user.
