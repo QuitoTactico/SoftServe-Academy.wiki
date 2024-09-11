@@ -1,12 +1,22 @@
 # Usability testing
 
-<img src="" alt="playwrite test result example" width="600" height="400">
-<img src="" alt="playwrite test result example" width="600" height="400">
-<img src="" alt="playwrite test result example" width="600" height="400">
+[FORM THAT WE MADE](https://forms.office.com/Pages/ResponsePage.aspx?id=XrX3mb6ce0aBQ5GXgpGK-xboB9vDj4JKsVNPef03kpJUNUtWNE4xWUxPMUExQUg0RUg3MlpGTU05Ty4u)
+
+<img src="https://github.com/user-attachments/assets/4516423d-e501-4482-bb5a-bf555a6b97fa" alt="micrsoft forms test" width="600">
+<img src="https://github.com/user-attachments/assets/fcfa45df-3bd6-4d70-987f-68b5d26afa41" alt="micrsoft forms test" width="600">
+<img src="https://github.com/user-attachments/assets/c756e2d4-4239-40ec-b56a-7d6428cce5cc" alt="micrsoft forms test" width="600">
+<img src="https://github.com/user-attachments/assets/842d64e4-8aaf-47f7-b971-2180b8adf821" alt="micrsoft forms test" width="600">
+<img src="https://github.com/user-attachments/assets/99572a7c-4294-4991-869e-4dde31e2179d" alt="micrsoft forms test" width="600">
 
 # Functional testing
 
 
+### Error reports:
+
+#### Aqui podemos ver ejemplos del resultado de correr las pruebas con playwrite
+
+<img src="https://github.com/user-attachments/assets/f148b371-d3d7-4efd-b5cc-10fc21a7f4cc" alt="playwrite test result example" width="600">
+<img src="https://github.com/user-attachments/assets/cbd22855-be84-4f41-a422-79e4b855c6ac" alt="playwrite test result example" width="600">
 
 # Software quality
 
@@ -85,7 +95,3 @@ Traceback (most recent call last):
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
 ```
-
-#### 2. Aqui podemos ver ejemplos del resultado de correr las pruebas con playwrite 
-<img src="https://github.com/user-attachments/assets/f148b371-d3d7-4efd-b5cc-10fc21a7f4cc" alt="playwrite test result example" width="600" height="400">
-<img src="https://github.com/user-attachments/assets/cbd22855-be84-4f41-a422-79e4b855c6ac" alt="playwrite test result example" width="600" height="400">
