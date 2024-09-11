@@ -4,6 +4,10 @@
 
 ## Introduction
 
+This part of the survey describes the purpose of the **Softserve Academy** application, a platform designed to create online learning paths, where users can access centralized resources in an organized way. The test asks participants to perform several steps within the app, such as creating an account, setting up their preferences, and completing a learning path with Python as the target skill.
+
+The purpose of the test is to evaluate the **usability**, focusing on how **intuitive** the interface is, its **visual aesthetics**, and the **functionality** of the platform. This will help gather feedback on how users perceive the overall experience and whether it meets the expectations of facilitating the learning process in a fast and personalized manner.
+
 <img src="https://github.com/user-attachments/assets/4516423d-e501-4482-bb5a-bf555a6b97fa" alt="micrsoft forms test" width="600">
 
 ## Design
