@@ -38,9 +38,9 @@ Content Update | End-to-End | Confirms that users can update and manage existing
 
 ## Error reports:
 
-### 1. When we tried to use pylint we couldnt manage to meke it work, the reason of the problem was that when we run the analisis, program analized the libraries that we use too and if the libraries didnt follow our conventions the program fails and gives us the following prompt.
+### 1. When we tried to use Pylint, we couldn’t manage to make it work. The reason for the problem was that when we ran the analysis, the program also analyzed the libraries we used. If the libraries didn’t follow our conventions, the program failed and gave us the following console prompt.
 
-`` bash
+``` bash
 PS C:\Users\USuario\Desktop\Code\py\SoftServe-Academy> pylint .\home\
 Traceback (most recent call last):
   File "<frozen runpy>", line 198, in _run_module_as_main
@@ -72,7 +72,7 @@ Traceback (most recent call last):
     return codecs.utf_8_decode(input, errors, final)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
-``
+```
 
 ### 2. 
 ![WhatsApp Image 2024-09-09 at 22 00 21_39be05b6](https://github.com/user-attachments/assets/10695fa3-ea67-4e60-a1b5-b11360d8be85)
