@@ -1,3 +1,5 @@
+# [Softserve Academy Figma](https://www.figma.com/proto/jeANVHsysIwjV0iIncEMzr/softserve-Academy?page-id=0%3A1&node-id=15-9&node-type=canvas&viewport=215%2C876%2C0.07&t=7lmARIbRn3UA7C4X-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=15%3A9&share=1&show-proto-sidebar=1)
+
 # Softserve Academy - Frontend documentation
 
 In this document we describe the key aspects of Softserve Academy’s mockups, focusing on the design elements, user interface (UI) details, and frontend development considerations to bring the project to life. The Figma mockups serve as the foundation for this documentation.
@@ -101,5 +103,3 @@ This palette creates a balance between vibrant, attention-grabbing colors for us
 
 This documentation outlines the core design principles and frontend development considerations for the Softserve Academy platform, as presented in the Figma mockups. By adhering to these guidelines, the development team can ensure the platform is visually cohesive, functional, and optimized for user engagement across all devices.
 
-
-[Softserve Academy Figma](https://www.figma.com/proto/jeANVHsysIwjV0iIncEMzr/softserve-Academy?page-id=0%3A1&node-id=15-9&node-type=canvas&viewport=215%2C876%2C0.07&t=7lmARIbRn3UA7C4X-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=15%3A9&share=1&show-proto-sidebar=1)
