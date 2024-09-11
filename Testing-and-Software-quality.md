@@ -2,7 +2,7 @@
 
 [FORM THAT WE MADE](https://forms.office.com/Pages/ResponsePage.aspx?id=XrX3mb6ce0aBQ5GXgpGK-xboB9vDj4JKsVNPef03kpJUNUtWNE4xWUxPMUExQUg0RUg3MlpGTU05Ty4u)
 
-## Introduction
+### Introduction
 
 This part of the survey describes the purpose of the **Softserve Academy** application, a platform designed to create online learning paths, where users can access centralized resources in an organized way. The test asks participants to perform several steps within the app, such as creating an account, setting up their preferences, and completing a learning path with Python as the target skill.
 
@@ -10,37 +10,44 @@ The purpose of the test is to evaluate the **usability**, focusing on how **intu
 
 <img src="https://github.com/user-attachments/assets/4516423d-e501-4482-bb5a-bf555a6b97fa" alt="micrsoft forms test" width="600">
 
-## Design
+### Design
 
 This part of the survey is designed for users to share their opinion on how easy they found the application to use. They are asked about their experience with things like signing up, using the control panel, customizing their preferences, and navigating through different sections. In addition to a rating from 1 to 5, they are optionally asked to explain their answers, which helps to better understand if there was anything they didn’t like or if they encountered any problems.
 
 <img src="https://github.com/user-attachments/assets/fcfa45df-3bd6-4d70-987f-68b5d26afa41" alt="micrsoft forms test" width="600">
 
-## Creativity
+### Creativity
 
 This part of the survey focuses on the creativity and innovation of the application. Users are asked whether they consider the app to be novel or disruptive in the market. The idea is for users to give a rating from 1 to 5, depending on how much they feel the app offers something different or innovative. Then, they are optionally asked to justify their answer by explaining what aspects of the app seem original or different to them, or, if they think it doesn't bring anything new, why they believe that.
 
 <img src="https://github.com/user-attachments/assets/c756e2d4-4239-40ec-b56a-7d6428cce5cc" alt="micrsoft forms test" width="600">
 
-## Viability
+### Viability
 
 This part of the survey focuses on evaluating the viability of the application, specifically whether it effectively fulfills its intended purpose. In this case, the question seems to ask whether the application successfully creates and displays routes as it was designed to. Users rate how well they believe the app performs this specific function, and then, optionally, they can justify their rating by explaining whether they were able to complete these actions smoothly or if they encountered any difficulties.
 
 <img src="https://github.com/user-attachments/assets/842d64e4-8aaf-47f7-b971-2180b8adf821" alt="micrsoft forms test" width="600">
 
-## Estetics
+### Estetics
 
 This part of the survey focuses on understanding how visually appealing the application is to users. They are asked to evaluate the design and general appearance of several important sections of the app. The goal is to determine whether users find the application visually pleasant and whether its design contributes to a positive user experience. They also have the opportunity to justify their ratings, which provides valuable insight into which areas of the visual design may need improvement.
 
 <img src="https://github.com/user-attachments/assets/99572a7c-4294-4991-869e-4dde31e2179d" alt="micrsoft forms test" width="600">
 
-### Error reports:
+## Error reports:
 
 [EXEL WITH CALCULATED AVERAGES](https://eafit-my.sharepoint.com/:x:/g/personal/macockc_eafit_edu_co/ETCrPm2X075LnROWs0dhxKIBIE8BZk70KM6A7GoHyZQpkA?)
 
 <img src="https://github.com/user-attachments/assets/388cab44-f026-4cdc-83f3-12683b94cde8" alt="micrsoft forms test stats" width="600">
 <img src="https://github.com/user-attachments/assets/85e146dc-46f4-41e7-8929-e3156e68fd33" alt="exel with the info" width="600">
 
+Design: The average score is 3.7. It's not bad, but there's room for improvement. Users think the design could be a bit easier to use, mostly in the parts of the profile since they didn't know how to fill some imformation.
+
+Creativity: It scored 4.2, which is pretty good. Users see the app as innovative, but there’s always room to make it feel more unique or different.
+
+Viability: The average here is 4, meaning the app serves its purpose, but there may be small issues that didn’t work perfectly for some users. Overall, it's on the right track.
+
+Aesthetics: With a 3.96, most people think the app looks good, but there are a few details that could be improved to make it more visually appealing like in the desing the profile was really simple in comparison to the other views.
 
 # Functional testing
 
@@ -48,11 +55,13 @@ To test our aplication we focus on doing E2E testing simulating all the user sto
 
 Some parts o the test where made to be like random with the user inputing a random information in the page, like selecting between, video, text or audio for their preferences, some others where made to test the complete path of a given user.
 
-We use Playwrite as our testing tool at the end for this sprint, playwrite allowed us to create the user tests with ease
+We use Playwrite as our testing tool at the end for this sprint, playwrite allowed us to create the user tests with ease.
 
-### Error reports:
+Se pudieron encontrar muchos errores solo en el proceso de creacion de 
 
-#### Aqui podemos ver ejemplos del resultado de correr las pruebas con playwrite
+## Error reports:
+
+### Aqui podemos ver ejemplos del resultado de correr las pruebas con playwrite
 
 <img src="https://github.com/user-attachments/assets/f148b371-d3d7-4efd-b5cc-10fc21a7f4cc" alt="playwrite test result example" width="600">
 <img src="https://github.com/user-attachments/assets/cbd22855-be84-4f41-a422-79e4b855c6ac" alt="playwrite test result example" width="600">
@@ -61,9 +70,9 @@ We use Playwrite as our testing tool at the end for this sprint, playwrite allow
 
 ## 1. Static code analisis
 
-We´ve tried to use Pylint for static code analysis to ensure that our Django project adheres to best practices in terms of code quality. We used a custom configuration file, .pylintrc, has been set up to enforce our code style, ensuring consistency across the project. This file includes specific rules and thresholds to manage warnings and errors, optimizing both development workflow and maintainability. But it didn´t work well
+We tried to use Pylint for static code analysis to ensure that our Django project adheres to best practices in terms of code quality. We used a custom configuration file, .pylintrc, has been set up to enforce our code style, ensuring consistency across the project. This file includes specific rules and thresholds to manage warnings and errors, optimizing both development workflow and maintainability. But it didn´t work well
 
-#### Key Benefits:
+### Key Benefits:
 
 Early detection of syntax errors, unused variables, and potential bugs.
 Ensures adherence to naming conventions and code standards.
@@ -97,11 +106,11 @@ Content Update | End-to-End | Confirms that users can update and manage existing
 
 ## 5. Use cases
 
-### Error reports:
+## Error reports:
 
-#### 1. When we tried to use Pylint, we couldn’t manage to make it work. The reason for the problem was that when we ran the analysis, the program also analyzed the libraries we used. If the libraries didn’t follow our conventions, the program failed and gave us the following console prompt.
+### When we tried to use Pylint, we couldn’t manage to make it work. The reason for the problem was that when we ran the analysis, the program also analyzed the libraries we used. If the libraries didn’t follow our conventions, the program failed and gave us the following console prompt.
 
-``` bash
+```bash
 PS C:\Users\USuario\Desktop\Code\py\SoftServe-Academy> pylint .\home\
 Traceback (most recent call last):
   File "<frozen runpy>", line 198, in _run_module_as_main
