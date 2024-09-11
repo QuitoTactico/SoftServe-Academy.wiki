@@ -8,6 +8,13 @@
 <img src="https://github.com/user-attachments/assets/842d64e4-8aaf-47f7-b971-2180b8adf821" alt="micrsoft forms test" width="600">
 <img src="https://github.com/user-attachments/assets/99572a7c-4294-4991-869e-4dde31e2179d" alt="micrsoft forms test" width="600">
 
+### Error reports:
+
+[EXEL WITH CALCULATED AVERAGES](https://eafit-my.sharepoint.com/:x:/g/personal/macockc_eafit_edu_co/ETCrPm2X075LnROWs0dhxKIBIE8BZk70KM6A7GoHyZQpkA?)e=lTjVTY
+
+<img src="https://github.com/user-attachments/assets/388cab44-f026-4cdc-83f3-12683b94cde8" alt="micrsoft forms test stats" width="600">
+<img src="https://github.com/user-attachments/assets/2ec66e2d-b8ef-4df8-95fb-7d29efb23c6a" alt="exel with the info" width="600">
+
 # Functional testing
 
 
