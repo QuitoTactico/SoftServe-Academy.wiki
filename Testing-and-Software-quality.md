@@ -89,6 +89,8 @@ We didn't plan any unit testing since like we saw in the class it didn't look fe
         Python version: 3.12
         Django version: 5.1
 
+![WhatsApp Image 2024-09-09 at 6 48 49 PM](https://github.com/user-attachments/assets/d7195836-a55f-4f29-8f8a-a01b2331cda4)
+
 ### Error Report 2: Error when selecting audio as content preference
 
     Title: Error when trying to create content with audio preference selected
@@ -108,6 +110,8 @@ We didn't plan any unit testing since like we saw in the class it didn't look fe
         Python version: 3.12
         Django version: 5.1
 
+![WhatsApp Image 2024-09-09 at 6 48 49 PM](https://github.com/user-attachments/assets/d7195836-a55f-4f29-8f8a-a01b2331cda4)
+
 ### Error Report 3: User can log in while already logged in
 
     Title: Ability to log in when already logged in
@@ -115,7 +119,7 @@ We didn't plan any unit testing since like we saw in the class it didn't look fe
     Steps to Reproduce: 
     1. Log in
     2. Go home
-    3. Click the "join free" or "get started" button
+    3. Go to the log in view through the searching bar
     4. Log in again
     Expected Result: The system should prevent a user from logging in again while they are already logged in.
     Actual Result: A user can initiate a second login, which results in the loss of access to the previous session’s data.
@@ -126,6 +130,8 @@ We didn't plan any unit testing since like we saw in the class it didn't look fe
         Playwright version: Latest
         Python version: 3.12
         Django version: 5.1
+
+![image](https://github.com/user-attachments/assets/8b635f3a-c359-4afc-9d0d-0c63d8d8da02)
 
 ### Error Report 4: Negative time values can be set for resource preferences
 
@@ -146,6 +152,8 @@ We didn't plan any unit testing since like we saw in the class it didn't look fe
         Python version: 3.12
         Django version: 5.1
 
+![image](https://github.com/user-attachments/assets/4a87a722-4603-4bd7-a22f-3824cb87933f)
+
 ### Error Report 5: Unrealistic large time values allowed in preferences
 
     Title: Unrealistically large time values allowed in preferences
@@ -164,6 +172,8 @@ We didn't plan any unit testing since like we saw in the class it didn't look fe
         Playwright version: Latest
         Python version: 3.12
         Django version: 5.1
+
+![image](https://github.com/user-attachments/assets/4a87a722-4603-4bd7-a22f-3824cb87933f)
 
 # Software quality
 
