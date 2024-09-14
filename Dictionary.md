@@ -1,3 +1,8 @@
+# Class Diagram
+![SoftServeAcademy_models](https://github.com/user-attachments/assets/0e834920-286e-48c6-9846-5dc51d878ff0)
+
+---
+
 # User
 ## Definition
 Represents a platform user, either a learner or a content curator (teacher, mentor). This model handles user credentials, preferences, and skills. It's essential for tracking each user's progress, skills, and learning preferences, while enabling access to personalized learning routes and resources.
