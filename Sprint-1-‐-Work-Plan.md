@@ -26,6 +26,39 @@ In short, SoftServe Academy is more than just an educational platform; It is an 
 
 
 ### 1.2 Founders/Management Team:
+This multidisciplinary team is made up of developers, testers, analysts and designers, who combine their technical and soft skills to achieve the objectives of the project, as well as the participation, guidance and mentoring of one of the company's workers such as:
+- **Leon Daniel Jaramillo Ramirez** (product owner)
+
+**Skills:** NVIDIA Omniverse - Amazon Web Services (AWS)
+
+      Experience:
+      Company: sofserve
+      Role: SoftServe Academy Mentor
+
+      Company: Eafit
+      Role: Professor
+
+      Company: University of Antioquia.
+      Roles: Route 2 Coordinator - ICT Mission 2022 - Professor - Consulting Engineer - Research Engineer
+
+      Company: secretary of Marinilla
+      Role: Secretary of Information Systems and Processes
+
+      Company: Tecnológico de Antioquia.
+      Role: Teacher.
+
+      Company: Universidad pedagógica y tecnológica de colombia.
+      Role: Full professor.
+
+      Company: IEB
+      Role: Software Developer
+
+      Company: ASDI
+      Role: Software Engineer
+
+      Company: Universidad Nacional de Colombia
+      Role: Intern
+
 The work team is composed of the following students:
 - **Esteban Vergara Giraldo (Developer, Architect)**
 
@@ -77,38 +110,7 @@ Soft skills: Leadership, Assertive communication, Organizational approach, Teamw
       Verify the quality of digital products in the company
 
 
-This multidisciplinary team is made up of developers, testers, analysts and designers, who combine their technical and soft skills to achieve the objectives of the project, as well as the participation, guidance and mentoring of one of the company's workers such as:
-- **Leon Daniel Jaramillo Ramirez**
 
-**Skills:** NVIDIA Omniverse - Amazon Web Services (AWS)
-
-      Experience:
-      Company: sofserve
-      Role: SoftServe Academy Mentor
-
-      Company: Eafit
-      Role: Professor
-
-      Company: University of Antioquia.
-      Roles: Route 2 Coordinator - ICT Mission 2022 - Professor - Consulting Engineer - Research Engineer
-
-      Company: secretary of Marinilla
-      Role: Secretary of Information Systems and Processes
-
-      Company: Tecnológico de Antioquia.
-      Role: Teacher.
-
-      Company: Universidad pedagógica y tecnológica de colombia.
-      Role: Full professor.
-
-      Company: IEB
-      Role: Software Developer
-
-      Company: ASDI
-      Role: Software Engineer
-
-      Company: Universidad Nacional de Colombia
-      Role: Intern
 
 
 
@@ -244,7 +246,7 @@ This table provides an overview of the key milestones in SoftServe's evolution, 
 | Social Responsibility          | Innovation                    |
 
 
-### 2.4 Market Analysis
+# 3.0 Market Analysis
 
 #### **Market Research of the EdTech Project in Colombia**
 
@@ -253,7 +255,7 @@ This table provides an overview of the key milestones in SoftServe's evolution, 
 - **Reliable and up-to-date sources:** The data comes from recent market studies on the EdTech sector in Latin America and Colombia, highlighting investment in digital infrastructure and the interest of global companies such as Coursera, Udemy, and Platzi in this market.
 
 
-#### **Market Segmentation**
+#### **3.1 Market Segmentation**
 
 - **The market is primarily segmented into two types of users:** academic institutions and companies looking for training solutions for their employees. In addition, there is a remarkable growth in self-paced learning among individual consumers, which includes students, parents, and professionals looking to improve their skills.
 
@@ -276,9 +278,9 @@ This table provides an overview of the key milestones in SoftServe's evolution, 
 This research provides a detailed view of the target market, highlighting both the opportunities and challenges within the EdTech sector in Colombia and Latin America.
 
 
-# 3. Implementation
+# 4. Implementation
 
-#### 3.1 Schedule:
+#### 4.1 Schedule:
 
 **Realism and Detail of the Schedule**:
    - The project is divided into three main sprints, each with clearly defined completion dates. The sprints focus on key functionalities, which allows for a gradual and realistic delivery of the product.
@@ -298,7 +300,7 @@ The key milestones are clearly identified, with deliverables defined for each sp
 The deadlines are realistic, as each sprint focuses on a manageable set of tasks, ensuring the feasibility of the objectives.
 
 
-#### 3.2 Key milestones:
+#### 4.2 Key milestones:
 
 **Importance and Coherence of the Established Milestones**:
    - Each sprint contains key milestones that are fundamental to the platform’s functionality:
@@ -313,6 +315,45 @@ The deadlines are realistic, as each sprint focuses on a manageable set of tasks
 
 The schedule and key milestones of the project are designed to be realistic, measurable, and achievable, ensuring a smooth and organized development process. Each sprint is aligned with the gradual implementation needs of the platform, starting with basic functionalities and moving towards more complex features such as automatic learning path generation and interactive assessments.
 
+# **5. Marketing and sales strategy**
+
+####**5.1 Marketing plan**
+
+SoftServe Academy aims to improve its visibility and user engagement through a multi-channel marketing strategy tailored to the technology community. The following elements will be key:
+
+**Digital Marketing:** Using SEO, pay-per-click campaigns, and social media platforms like LinkedIn, X, and Instagram to reach technology professionals and students.
+
+**Content Marketing:** Offering informative webinars and blog posts that highlight the benefits of our personalized learning paths and the technology behind them.
+
+**Partnerships:** Collaborate with technology companies, universities and influencers to co-create content and offer specialized learning modules.
+
+#**6. Finance**
+
+####**6.1 Pre-Operation Budget**
+
+An initial budget will be outlined to cover the costs of developing and launching SoftServe Academy, considering elements such as:
+
+Personnel: Developers, content creators, marketing team, analyst, scrum master.
+Equipment: Servers, computers, and necessary software licenses.
+Marketing: Initial campaigns, SEO tools, and promotional materials.
+
+| Rubro           | Propio (equipo emprendedor) | Otras Fuentes |
+|-----------------|-----------------------------|---------------|
+| **Personal**    |                             |               |
+| Desarrolladores | $16,000,000                 | $8,000,000    |
+| Tester          | $6,000,000                  | $3,000,000    |
+| Scrum Master    | $8,000,000                  | $4,000,000    |
+| Analista        | $6,000,000                  | $3,000,000    |
+| Marketing       | $6,000,000                  | $3,000,000    |
+| **Equipos**     | $20,000                     | $10,000       |
+| **Software**    | $15,000                     | $5,000        |
+| **Marketing**   | $10,000                     | $5,000        |
+| **Total**       | **$52,051,000**             | **$26,023,000**|
+
+Salaries are based on the market average in Colombia for 2024. For developers, an average monthly salary of approximately $5,000,000 was considered, while for testers, scrum masters, analysts and marketing personnel, approximate figures were used based on the labor market variability and employment reports from Talent.com and other labor sources​
+[Talent.com](https://co.talent.com/)
+
+This table assumes that the costs of own equipment cover half of the annual salary, while other sources could include investments, loans or grants that would help cover the other half of the costs during the initial phase.
 
 # 4. contingencies
 
