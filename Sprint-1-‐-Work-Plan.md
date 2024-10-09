@@ -317,7 +317,7 @@ The schedule and key milestones of the project are designed to be realistic, mea
 
 # **5. Marketing and sales strategy**
 
-####**5.1 Marketing plan**
+#### **5.1 Marketing plan**
 
 SoftServe Academy aims to improve its visibility and user engagement through a multi-channel marketing strategy tailored to the technology community. The following elements will be key:
 
@@ -327,9 +327,9 @@ SoftServe Academy aims to improve its visibility and user engagement through a m
 
 **Partnerships:** Collaborate with technology companies, universities and influencers to co-create content and offer specialized learning modules.
 
-#**6. Finance**
+# **6. Finance**
 
-####**6.1 Pre-Operation Budget**
+#### **6.1 Pre-Operation Budget**
 
 An initial budget will be outlined to cover the costs of developing and launching SoftServe Academy, considering elements such as:
 
