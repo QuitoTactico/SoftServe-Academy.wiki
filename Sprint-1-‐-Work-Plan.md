@@ -355,6 +355,30 @@ Salaries are based on the market average in Colombia for 2024. For developers, a
 
 This table assumes that the costs of own equipment cover half of the annual salary, while other sources could include investments, loans or grants that would help cover the other half of the costs during the initial phase.
 
+#### **6.2 Operation Budget**
+
+**Fixed and Variable Operating Costs for SoftServe Academy**
+
+#### Fixed Costs
+| Item               | Description                                          | Monthly Cost (COP) |
+|--------------------|------------------------------------------------------|--------------------|
+| Salaries           | Fixed salaries for developers, tester, scrum master, analyst, marketing | $42,000,000       |
+| Services (Internet)| Essential Internet and other services                | $1,000,000         |
+| Software           | Software licenses and development tools              | $3,000,000         |
+| Marketing          | Fixed costs for digital marketing campaigns          | $5,000,000         |
+
+#### Variable Costs
+| Item               | Description                                           | Cost per Unit/Customer (COP) |
+|--------------------|-------------------------------------------------------|------------------------------|
+| Data Server        | Cost for cloud data usage per user                    | $1,500 per user              |
+| Customer Support   | Technical support and customer service                | $2,000 per ticket            |
+| Marketing          | Variable advertising and promotions                   | $500 per click               |
+
+
+Cost Description:
+- **Fixed Costs:** These are recurrent expenses necessary for the basic operations of the platform, including the salaries for the operational team, essential internet services, software licenses, and a fixed marketing budget.
+- **Variable Costs:** These costs are associated with the number of users and platform activity. Server costs increase with more active users, and support costs vary depending on the number of support tickets. Marketing expenses adjust based on active campaigns and user interaction.
+
 # 4. contingencies
 
 ### 4.1 Risk analysis
