@@ -337,23 +337,16 @@ Personnel: Developers, content creators, marketing team, analyst, scrum master.
 Equipment: Servers, computers, and necessary software licenses.
 Marketing: Initial campaigns, SEO tools, and promotional materials.
 
-| Rubro           | Propio (equipo emprendedor) | Otras Fuentes |
-|-----------------|-----------------------------|---------------|
-| **Personal**    |                             |               |
-| Desarrolladores | $16,000,000                 | $8,000,000    |
-| Tester          | $6,000,000                  | $3,000,000    |
-| Scrum Master    | $8,000,000                  | $4,000,000    |
-| Analista        | $6,000,000                  | $3,000,000    |
-| Marketing       | $6,000,000                  | $3,000,000    |
-| **Equipos**     | $20,000                     | $10,000       |
-| **Software**    | $15,000                     | $5,000        |
-| **Marketing**   | $10,000                     | $5,000        |
-| **Total**       | **$52,051,000**             | **$26,023,000**|
+| Role                    | Own Team Contribution | Other Sources |
+|-------------------------|-----------------------|---------------|
+| Developers (student)    | $1,000,000            | $500,000      |
+| Tester (student)        | $1,000,000            | $500,000      |
+| Scrum Master (student)  | $1,000,000            | $500,000      |
+| Analyst (student)       | $1,000,000            | $500,000      |
+| Marketing (student)     | $1,000,000            | $500,000      |
+| **Total**               | **$5,000,000**        | **$2,500,000**|
 
-Salaries are based on the market average in Colombia for 2024. For developers, an average monthly salary of approximately $5,000,000 was considered, while for testers, scrum masters, analysts and marketing personnel, approximate figures were used based on the labor market variability and employment reports from Talent.com and other labor sources​
-[Talent.com](https://co.talent.com/)
-
-This table assumes that the costs of own equipment cover half of the annual salary, while other sources could include investments, loans or grants that would help cover the other half of the costs during the initial phase.
+This table outlines the salary structure for the project team, where each student role is compensated at the minimum wage in Colombia, recognizing that the team members are students who have not yet obtained their university degrees. The "Own Team Contribution" column reflects the base salary provided by the entrepreneurial team, while "Other Sources" might include supplementary funds or external financial support.
 
 #### **6.2 Operation Budget**
 
@@ -362,7 +355,7 @@ This table assumes that the costs of own equipment cover half of the annual sala
 #### Fixed Costs
 | Item               | Description                                          | Monthly Cost (COP) |
 |--------------------|------------------------------------------------------|--------------------|
-| Salaries           | Fixed salaries for developers, tester, scrum master, analyst, marketing | $42,000,000       |
+| Salaries           | Fixed salaries for developers, tester, scrum master, analyst, marketing (student) | $5,000,000       |
 | Services (Internet)| Essential Internet and other services                | $1,000,000         |
 | Software           | Software licenses and development tools              | $3,000,000         |
 | Marketing          | Fixed costs for digital marketing campaigns          | $5,000,000         |
