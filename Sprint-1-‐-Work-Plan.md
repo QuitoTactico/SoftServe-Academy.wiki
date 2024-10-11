@@ -347,9 +347,26 @@ Cost Description:
 - **Fixed Costs:** These are recurrent expenses necessary for the basic operations of the platform, including the salaries for the operational team, essential internet services, software licenses, and a fixed marketing budget.
 - **Variable Costs:** These costs are associated with the number of users and platform activity. Server costs increase with more active users, and support costs vary depending on the number of support tickets. Marketing expenses adjust based on active campaigns and user interaction.
 
-# 7. Implementation
+#### **6.3 Type of product or service you expect to offer and sales value per unit or customer**
 
-#### 7.1 Schedule:
+| Product or Service             | Price per Unit or Customer (COP) |
+|--------------------------------|----------------------------------|
+| Basic Access (Freemium)        | Free                             |
+| Premium Access (Monthly)       | $75,000                          |
+| Premium Access (Annual)        | $750,000                         |
+| Enterprise Packages            | Customized according to client needs |
+
+
+Service Descriptions:
+
+- Basic Access (Freemium): Provides limited access to introductory courses and learning paths, allowing users to experience the platform at no cost.
+- Premium Access (Monthly/Annual): Offers full access to all functionalities and advanced courses on the platform, ideal for users seeking a deeper, ad-free learning experience.
+- Enterprise Packages: Tailored solutions for organizations looking to train their employees, including progress tracking and detailed analytics to maximize ROI.
+
+
+# **7. Implementation**
+
+#### **7.1 Schedule:**
 
 **Realism and Detail of the Schedule**:
    - The project is divided into three main sprints, each with clearly defined completion dates. The sprints focus on key functionalities, which allows for a gradual and realistic delivery of the product.
@@ -369,7 +386,7 @@ The key milestones are clearly identified, with deliverables defined for each sp
 The deadlines are realistic, as each sprint focuses on a manageable set of tasks, ensuring the feasibility of the objectives.
 
 
-#### 7.2 Key milestones:
+#### **7.2 Key milestones:**
 
 **Importance and Coherence of the Established Milestones**:
    - Each sprint contains key milestones that are fundamental to the platform’s functionality:
@@ -384,9 +401,9 @@ The deadlines are realistic, as each sprint focuses on a manageable set of tasks
 
 The schedule and key milestones of the project are designed to be realistic, measurable, and achievable, ensuring a smooth and organized development process. Each sprint is aligned with the gradual implementation needs of the platform, starting with basic functionalities and moving towards more complex features such as automatic learning path generation and interactive assessments.
 
-# 8. contingencies
+# **8. contingencies**
 
-### 8.1 Risk analysis
+#### **8.1 Risk analysis**
 
 **Comprehensive identification of potential risks:**
 
@@ -402,7 +419,7 @@ The schedule and key milestones of the project are designed to be realistic, mea
 - **Data security:** Low probability, high impact. A security breach would have severe consequences for user confidence.
 
 
-### 8.2 Contingency Strategies
+#### **8.2 Contingency Strategies**
 
 **Relevance and effectiveness of the proposed strategies:**
 
