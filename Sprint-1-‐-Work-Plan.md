@@ -363,6 +363,34 @@ Service Descriptions:
 - Premium Access (Monthly/Annual): Offers full access to all functionalities and advanced courses on the platform, ideal for users seeking a deeper, ad-free learning experience.
 - Enterprise Packages: Tailored solutions for organizations looking to train their employees, including progress tracking and detailed analytics to maximize ROI.
 
+#### **6.4 First Year Operation Projection**
+
+| Month     | Estimated Sales | Revenue (COP) | Expenses (COP) | Total (COP)   |
+|-----------|-----------------|---------------|----------------|---------------|
+| 1         | 100             | 1,500,000     | 5,500,000      | -4,000,000    |
+| 2         | 150             | 2,250,000     | 5,500,000      | -3,250,000    |
+| 3         | 250             | 3,750,000     | 5,500,000      | -1,750,000    |
+| 4         | 400             | 6,000,000     | 5,500,000      | 500,000       |
+| 5         | 600             | 9,000,000     | 5,500,000      | 3,500,000     |
+| 6         | 850             | 12,750,000    | 5,500,000      | 7,250,000     |
+| 7         | 1100            | 16,500,000    | 5,500,000      | 11,000,000    |
+| 8         | 1400            | 21,000,000    | 5,500,000      | 15,500,000    |
+| 9         | 1800            | 27,000,000    | 5,500,000      | 21,500,000    |
+| 10        | 2200            | 33,000,000    | 5,500,000      | 27,500,000    |
+| 11        | 2600            | 39,000,000    | 5,500,000      | 33,500,000    |
+| 12        | 3100            | 46,500,000    | 5,500,000      | 41,000,000    |
+
+
+#### **6.5 Balance and Breakeven Point:**
+In the initial months, an initial loss is anticipated as a user base is built up. The breakeven point, where revenues equal expenses, is expected to be reached by the fourth month. From there on, a continuous increase in revenue is projected due to growth in the number of premium subscribers and enterprise clients.
+
+#### **6.6 Financing Needs:**
+To cover initial expenses and fund growth, the following financing sources will be considered:
+
+Angel Investors: Capital contributions in exchange for a minority stake in the company.
+Startup Grants: Seeking specific grants for educational technology startups.
+Crowdfunding: Launching a campaign to attract small investors and committed users.
+These estimates are based on the previous operational costs and the defined pricing strategy, aiming to ensure the economic viability and scalability capacity of SoftServe Academy.
 
 # **7. Implementation**
 
