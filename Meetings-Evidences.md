@@ -14,6 +14,13 @@
 | 3              | 08/23/2024 | Interview          | [Images](#08232024)  | This was the second try of weekly meeting and also the misundesrstandings with the parameters of each database table | We showed him the full mock-up, and the "definitive" FR of the current sprint. He told us some retrospective about thinking more parameters for the user and content analysis | Pablo, Miguel, Esteban, León, Jonathan |
 | 4              | 08/27/2024 | Interview          | [Images](#08272024)  | Misunderstandings in some aspects of the database class diagram and the parameters of each table| We showed Leon the class diagram about the learning plattform, then, we discussed a little of some changes that we could´ve applied or addded to the class diagram. Finally, we showed him the most important views of the design of the page, using figma. | Pablo, Miguel, Esteban, León, Jonathan |
 | 5              | 09/03/2024 | Interview          | [Images](#09032024)  | We didn´t show the learning path diagram and also there were some conflicts between the class diagram parameters and the views | We showed the figma most important designs and others views according to the retrospectives discussed in previous sessions and also we talked about which parts are we going to develop to the sprint 1 and some little corrections | Pablo, Miguel, Esteban, León, Jonathan |
+
+## Sprint 2
+
+| Session Number | Date       | Selected Technique | Evidence      | Meeting Conflicts  | Topics Discussed                                                                 | Participants                                       |
+|----------------|------------|--------------------|---------------|-------------------|----------------------------------------------------------------------------------|----------------------------------------------------|
+| 6              | 09/24/2024 | Interview          | [Images](#09242024)  | None c: | The sprint expectatives and reach, and the intellectual property of the project (The signed document) | Pablo, Esteban, León, Jonathan, Moisés  |
+
 # Images 
 
 ## Sprint 0
@@ -45,3 +52,10 @@ We had a second call with Mr. León to get his approval on our progress and earl
 
 ### 09/03/2024
 ![Captura de pantalla (1053)](https://github.com/user-attachments/assets/c1a4aac8-5361-42e0-a4d7-51b80f179f13)
+
+## Sprint 2
+
+### 09/24/2024
+
+![Captura de pantalla (1140)](https://github.com/user-attachments/assets/15886f45-32c9-44b7-b62b-88ba2459873d)
+
