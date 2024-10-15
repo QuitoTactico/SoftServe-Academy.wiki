@@ -354,14 +354,14 @@ Cost Description:
 | Basic Access (Freemium)        | Free                             |
 | Premium Access (Monthly)       | $75,000                          |
 | Premium Access (Annual)        | $750,000                         |
-| Enterprise Packages            | Customized according to client needs |
+
 
 
 Service Descriptions:
 
-- Basic Access (Freemium): Provides limited access to introductory courses and learning paths, allowing users to experience the platform at no cost.
-- Premium Access (Monthly/Annual): Offers full access to all functionalities and advanced courses on the platform, ideal for users seeking a deeper, ad-free learning experience.
-- Enterprise Packages: Tailored solutions for organizations looking to train their employees, including progress tracking and detailed analytics to maximize ROI.
+- **Basic Access (Freemium):** Provides limited access to introductory courses and learning paths, allowing users to experience the platform at no cost. This tier includes advertisements, which generate revenue to support the free access.
+- **Premium Access (Monthly/Annual)**: Offers full access to all functionalities and advanced courses on the platform, ideal for users seeking a deeper, ad-free learning experience.
+
 
 #### **6.4 First Year Operation Projection**
 
