@@ -383,6 +383,7 @@ Service Descriptions:
 
 #### **6.5 Balance and Breakeven Point:**
 In the initial months, an initial loss is anticipated as a user base is built up. The breakeven point, where revenues equal expenses, is expected to be reached by the fourth month. From there on, a continuous increase in revenue is projected due to growth in the number of premium subscribers and enterprise clients.
+![image](https://github.com/user-attachments/assets/015d96e6-a808-4409-bcaa-04733a6922e4)
 
 #### **6.6 Financing Needs:**
 To cover initial expenses and fund growth, the following financing sources will be considered:
