@@ -256,3 +256,14 @@ Traceback (most recent call last):
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
 ```
+
+
+# User Tests
+
+![Microsoft Forms-1](https://github.com/user-attachments/assets/58c7925e-6623-404a-9b31-534d93e7c0e7)
+
+![Microsoft Forms-2](https://github.com/user-attachments/assets/3cb22c2a-ea17-4996-95e9-63b92a49673e)
+
+![Microsoft Forms-3](https://github.com/user-attachments/assets/ff57db74-f33a-4569-b819-dec1fa68ca89)
+
+![Microsoft Forms-4](https://github.com/user-attachments/assets/f3239a8c-0265-4944-bcff-b6faf811628d)
