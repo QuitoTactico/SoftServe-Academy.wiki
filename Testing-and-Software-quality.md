@@ -269,3 +269,8 @@ UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalidÂ
 ![Microsoft Forms-3](https://github.com/user-attachments/assets/ff57db74-f33a-4569-b819-dec1fa68ca89)
 
 ![Microsoft Forms-4](https://github.com/user-attachments/assets/f3239a8c-0265-4944-bcff-b6faf811628d)
+
+![Screenshot_4](https://github.com/user-attachments/assets/6409d56d-7313-432d-8ba6-f30ab13b8390)
+![Screenshot_5](https://github.com/user-attachments/assets/e1aef262-dae8-44d3-9853-0a2856b25ad3)
+![Screenshot_6](https://github.com/user-attachments/assets/ebe28324-3970-48d8-88d1-9acff21718d8)
+
