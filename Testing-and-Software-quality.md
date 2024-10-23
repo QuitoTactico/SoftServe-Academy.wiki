@@ -260,7 +260,54 @@ UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid�
 
 # User Tests
 
-[FORM](https://forms.office.com/Pages/ResponsePage.aspx?id=XrX3mb6ce0aBQ5GXgpGK-xGKJbYvVRZCknlc22-1igVUQTcwV0c1OUJIVUIyMVdIMFBETkg0VFRGRC4u)
+[=====FORM=====](https://forms.office.com/Pages/ResponsePage.aspx?id=XrX3mb6ce0aBQ5GXgpGK-xGKJbYvVRZCknlc22-1igVUQTcwV0c1OUJIVUIyMVdIMFBETkg0VFRGRC4u)
+
+## Protocolo de investigación de usuarios
+SoftServeAcademy
+
+## Objetivo principal
+Evaluar la usabilidad de la plataforma web para garantizar una experiencia eficaz, eficiente y satisfactoria en la creación y seguimiento de rutas de aprendizaje personalizadas en el sector tecnológico.
+
+### Logística de la prueba
+Se evaluará la interacción de los usuarios con las funcionalidades clave del sistema, como la creación de rutas de aprendizaje, el seguimiento del progreso y la personalización de contenido, mediante una serie de tareas predefinidas que medirán la eficiencia y satisfacción de los usuarios al realizar estas actividades.
+
+### Lugar: Donde la persona decida, ya que se le enviara un forms para solucionar la prueba.
+### Fecha: Por decidir.
+### Duración: 5:00 - 20:00 min
+### Personas:
+-	Compañeros de universidad.
+-       Familiares del grupo.
+### Equipos:
+-	Equipos personales debido a que la prueba ya esta desplegada.
+
+## Flujo de actividades de una sesión
+Una vez se encuentre el equipo evaluador se realizarán las siguientes actividades:
+1.	Adecuación del equipo para la prueba.
+2.	Contextualización del usuario de prueba.
+3.	Ejecución de la sesión (Realización de tareas y preguntas).
+4.	Agradecimiento al usuario por su participación en la investigación.
+
+## Hipótesis, tareas y preguntas
+Hipótesis: El proceso de registro es claro y fácil de completar.
+Tarea: Completar el proceso de registro.
+Pregunta: ¿Encontraste algún obstáculo o confusión durante el proceso de registro?
+
+Hipótesis: Los usuarios pueden iniciar sesión sin problemas.
+Tarea: Iniciar sesión en la plataforma.
+Pregunta: ¿Pudiste iniciar sesión sin error? Si no, ¿qué problema encontraste?
+
+Hipótesis: La configuración del perfil es intuitiva y fácil de usar.
+Tarea: Configurar el perfil de usuario.
+Pregunta: ¿Hubo alguna parte de la configuración de perfil que consideres confusa o complicada?
+
+Hipótesis: El proceso de creación de rutas es sencillo y no presenta dificultades.
+Tarea: Crear una nueva ruta de aprendizaje.
+Pregunta: ¿Pudiste crear una ruta sin problemas? ¿Qué cambiarías de este proceso?
+
+Hipótesis: Los usuarios pueden acceder a los cursos sin inconvenientes y la información del curso es clara.
+Tarea: Ingresar a un curso desde la ruta de aprendizaje.
+Pregunta: ¿Pudiste ingresar al curso sin inconvenientes? ¿Te pareció clara la información del curso?
+
 
 ![Microsoft Forms-1](https://github.com/user-attachments/assets/58c7925e-6623-404a-9b31-534d93e7c0e7)
 
