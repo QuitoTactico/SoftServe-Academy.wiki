@@ -380,6 +380,8 @@ Service Descriptions:
 | 11        | 2600            | 39,000,000    | 5,500,000      | 33,500,000    |
 | 12        | 3100            | 46,500,000    | 5,500,000      | 41,000,000    |
 
+https://datareportal.com/reports/digital-2022-colombia
+https://virtuemarketresearch.com/report/edtech-market
 
 #### **6.5 Balance and Breakeven Point:**
 In the initial months, an initial loss is anticipated as a user base is built up. The breakeven point, where revenues equal expenses, is expected to be reached by the fourth month. From there on, a continuous increase in revenue is projected due to growth in the number of premium subscribers and enterprise clients.
@@ -402,8 +404,8 @@ These estimates are based on the previous operational costs and the defined pric
    - **Key Dates**:
      - **Sprint 1**: Ends on September 11.
      - **Sprint 2**: Ends on October 9.
-     - **Sprint 3**: Ends on October 23.
-     - **Final Delivery**: October 30.
+     - **Sprint 3**: Ends on November 6.
+     - **Final Delivery**: November 13.
    - Each sprint has achievable goals, and the functionalities are logically grouped to ensure that the milestones are realistic and measurable within the assigned deadlines.
 
 The key milestones are clearly identified, with deliverables defined for each sprint:
