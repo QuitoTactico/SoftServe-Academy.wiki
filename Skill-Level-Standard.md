@@ -8,7 +8,7 @@ In educational or professional development contexts, skill levels help to:
 - Track individual growth and skill acquisition.
 - Align personal skills with recognized frameworks, making achievements comparable internationally.
   
-This structure is particularly useful for personalized learning platforms, where it enables learners to follow tailored paths, build skills progressively, and understand their advancement toward expertise in specific areas.
+This structure is particularly useful for personalized learning platforms (like ours!), where it enables learners to follow tailored paths, build skills progressively, and understand their advancement toward expertise in specific areas.
 
 The skill level examples are based on two widely used European standards for measuring competencies:
 
@@ -19,8 +19,6 @@ The skill level examples are based on two widely used European standards for mea
 
 2. **EQF (European Qualifications Framework)**: This European framework facilitates the comparison of qualifications across different educational systems. The EQF defines competence levels from Level 1 (beginner) to Level 8 (advanced expert), covering knowledge, skills, and task autonomy. Its purpose is to provide a common reference for education and training in Europe. The EQF documentation is available at:
    - [EQF Documentation](https://europa.eu/europass/en/european-qualifications-framework-eqf)
-
-These standards offer a solid, internationally recognized foundation for structuring skill levels on a learning platform.
 
 # Each Level of Proficiency, According to Standards
 
