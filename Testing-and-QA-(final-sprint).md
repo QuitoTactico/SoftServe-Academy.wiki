@@ -286,4 +286,13 @@ The test executed without errors; the admin user successfully created the skill,
 <img src="https://github.com/user-attachments/assets/772342cf-212e-431d-b5bc-547827e9c746" alt="test" width="400">
 <img src="https://github.com/user-attachments/assets/25098a93-03b7-411c-85a5-e96755db774b" alt="test" width="400">
 
+# Accesibility Tests Using Google Lighthouse
+
+https://pagespeed.web.dev/analysis/http-34-72-154-173/wvl1e06wbe?form_factor=desktop&category=performance&category=accessibility&category=best-practices&category=seo&hl=en-GB&utm_source=lh-chrome-ext
+
+![Image](https://github.com/user-attachments/assets/ca9beae6-3ef3-483e-a291-eb1471feaada)
+![image](https://github.com/user-attachments/assets/7f2bbf11-1801-401c-a413-66076fd9ef31)
+![image](https://github.com/user-attachments/assets/a611a366-a49a-49b7-900c-0f110cb53603)
+![image](https://github.com/user-attachments/assets/4c6450bd-c697-4d34-8a29-e383b1167151)
+
 # Usability testing
