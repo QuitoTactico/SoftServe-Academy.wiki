@@ -1,6 +1,6 @@
 # Manual testing
 
-**Title:** User Registration and Login Test on Softserve Academy
+### **Title:** User Registration and Login Test on Softserve Academy
 
 **Description:** Verify that users can register and log in to the Softserve Academy platform without any issues. The test includes creating a new user account and testing the login functionality with the newly created credentials.
 
@@ -31,7 +31,7 @@ The test was executed without errors; the registration and login process worked 
 <img src="https://github.com/user-attachments/assets/be0f6688-b00d-4b26-b7cc-72346533b6ae" alt="test" width="400">
 <img src="https://github.com/user-attachments/assets/e4cde7d9-7f09-4517-a56a-5448696dd7f8" alt="test" width="400">
 
-**Title:** User Profile Update Test on Softserve Academy
+### **Title:** User Profile Update Test on Softserve Academy
 
 **Description:** Verify that a logged-in user can update their profile by changing their name and uploading a profile picture on the Softserve Academy platform.
 
@@ -56,7 +56,7 @@ The test was executed without errors; the profile update, including the name cha
 <img src="https://github.com/user-attachments/assets/37f04c0f-f037-4346-8ebd-e1ab5691677d" alt="test" width="400">
 <img src="https://github.com/user-attachments/assets/d1101581-074a-4f3a-b260-a78bbb0d5aa0" alt="test" width="400">
 
-**Title:** User Learning Preferences Update Test on Softserve Academy
+### **Title:** User Learning Preferences Update Test on Softserve Academy
 
 **Description:** Verify that a logged-in user can update their learning preferences on the Softserve Academy platform and that multiple updates work as expected without any issues.
 
@@ -93,7 +93,7 @@ The test was executed without errors; the learning preferences were successfully
 <img src="https://github.com/user-attachments/assets/d620b903-50ec-4d5e-bc0f-a27d1422b335" alt="test" width="400">
 <img src="https://github.com/user-attachments/assets/d2fa34d3-d9c0-4741-adf1-e11079f20633" alt="test" width="400">
 
-**Title:** Update Current and Target Skills Test on Softserve Academy
+### **Title:** Update Current and Target Skills Test on Softserve Academy
 
 **Description:** Verify that a logged-in user can successfully update both their current skills and target skills on the Softserve Academy platform.
 
@@ -129,11 +129,65 @@ The test was executed without errors; both current and target skills were update
 <img src="https://github.com/user-attachments/assets/7563a399-de6e-4376-b908-1d3f1b519188" alt="test" width="400">
 <img src="https://github.com/user-attachments/assets/31e57eee-6702-4000-ab85-d8213b7509d5" alt="test" width="400">
 
+### **Title:** Generate Personalized Learning Route Test on Softserve Academy
 
-<img src="" alt="test" width="400">
-<img src="" alt="test" width="400">
-<img src="" alt="test" width="400">
-<img src="" alt="test" width="400">
+**Description:** Verify that a logged-in user can generate a personalized learning route after updating their skills on the Softserve Academy platform.
+
+**Test Steps:**
+
+- Log in to the Softserve Academy platform using the user account.
+- Ensure that current and target skills have been updated (e.g., Python - Level 5, MySQL - Level 5, C++ - Level 5).
+- Navigate to the "Generate Learning Routes" section.
+- Click the "Go to Learning Route" button to access the learning route generation page.
+- Click the "Generate Learning Routes" button to create a personalized route based on the updated skills.
+
+**Expected Result:**
+
+The system successfully generates a personalized learning route that aligns with the updated current and target skills.
+The generated route displays relevant skills and resources tailored to the user’s preferences and skill levels.
+
+**Actual Result:**
+
+The test was executed without errors; the personalized learning route was created successfully as expected.
+
+<img src="https://github.com/user-attachments/assets/19c79085-c7d5-4e75-8c66-0b1b33b22555" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/16921e6a-e2fd-4be1-87fc-6e040753103f" alt="test" width="400">
+
+### **Title:** Python Learning Route Progress and Content Interaction Test on Softserve Academy
+
+**Description:** Verify that a user can access, interact with, and complete contents in a learning route on the Softserve Academy platform. The test includes commenting on content, checking progress updates, and ensuring the progress bar reflects completion accurately.
+
+**Test Steps:**
+
+- Log in to the Softserve Academy platform and navigate to the Python learning route (Level 5).
+- Open the first content item, "Python Introduction."
+- Leave a comment on the content with a message, e.g., "What a great tutorial."
+- Return to the main Python learning route page.
+- Verify that the progress bar updates to reflect partial completion.
+- Open additional content items sequentially: "The Python Tutorial - Python 3.13.0", "Automate the Boring Stuff with Python", "Python Syntax", "Python Variables"
+- After each content item is opened, return to the main route page and check the progress bar for updates.
+- Continue until all content items in the route are marked as completed.
+- Verify that the progress bar reaches 100% upon completion of all items.
+
+**Expected Result:**
+
+Each time content is opened, the system tracks the user’s progress and updates the progress bar accurately.
+Comments are saved successfully and displayed on the content.
+Upon opening all content items, the progress bar displays 100% completion.
+
+**Actual Result:**
+
+The test executed without errors; the progress bar updated as expected with each content interaction, and reached 100% upon completion of all items. Comments were also saved and displayed correctly.
+
+<img src="https://github.com/user-attachments/assets/96d58ec7-fca7-4e93-98b8-baf24eb4fc04" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/05ea1cca-ee0c-4d6c-a4a6-c02b4a916819" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/ef77ac21-ccad-4def-b333-a401ef9a5e06" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/7370bd36-3733-4fc5-972b-358a51eeb921" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/7cc7c0e9-ed0a-4939-89ae-b14c29b7fb93" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/963db275-68ae-4285-b33e-bab9d5a8be19" alt="test" width="400">
+
+
+
 <img src="" alt="test" width="400">
 <img src="" alt="test" width="400">
 
