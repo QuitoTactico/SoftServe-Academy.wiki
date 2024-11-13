@@ -262,52 +262,51 @@ UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid�
 
 [=====FORM=====](https://forms.office.com/Pages/ResponsePage.aspx?id=XrX3mb6ce0aBQ5GXgpGK-xGKJbYvVRZCknlc22-1igVUQTcwV0c1OUJIVUIyMVdIMFBETkg0VFRGRC4u)
 
-## Protocolo de investigación de usuarios
+## User Research Protocol
 SoftServeAcademy
 
-## Objetivo principal
-Evaluar la usabilidad de la plataforma web para garantizar una experiencia eficaz, eficiente y satisfactoria en la creación y seguimiento de rutas de aprendizaje personalizadas en el sector tecnológico.
+## Main Objective
+To evaluate the usability of the web platform to ensure an effective, efficient, and satisfying experience in creating and tracking personalized learning paths in the tech sector.
 
-### Logística de la prueba
-Se evaluará la interacción de los usuarios con las funcionalidades clave del sistema, como la creación de rutas de aprendizaje, el seguimiento del progreso y la personalización de contenido, mediante una serie de tareas predefinidas que medirán la eficiencia y satisfacción de los usuarios al realizar estas actividades.
+### Test Logistics
+The interaction of users with key system functionalities, such as creating learning paths, tracking progress, and customizing content, will be evaluated through a series of predefined tasks that will measure user efficiency and satisfaction in performing these activities.
 
-### Lugar: Donde la persona decida, ya que se le enviara un forms para solucionar la prueba.
-### Fecha: Por decidir.
-### Duración: 5:00 - 20:00 min
-### Personas:
--	Compañeros de universidad.
--       Familiares del grupo.
-### Equipos:
--	Equipos personales debido a que la prueba ya esta desplegada.
+### Location: Where the participant chooses, as a form will be sent to complete the test.
+### Date: To be determined.
+### Duration: 5:00 - 20:00 minutes
+### Participants:
+- University peers
+- Family members of the group
+### Equipment:
+- Personal devices, as the test is already deployed.
 
-## Flujo de actividades de una sesión
-Una vez se encuentre el equipo evaluador se realizarán las siguientes actividades:
-1.	Adecuación del equipo para la prueba.
-2.	Contextualización del usuario de prueba.
-3.	Ejecución de la sesión (Realización de tareas y preguntas).
-4.	Agradecimiento al usuario por su participación en la investigación.
+## Activity Flow for a Session
+Once the evaluation team is assembled, the following activities will be carried out:
+1. Preparing the equipment for testing.
+2. Providing context to the test user.
+3. Conducting the session (performing tasks and answering questions).
+4. Thanking the user for their participation in the research.
 
-## Hipótesis, tareas y preguntas
-Hipótesis: El proceso de registro es claro y fácil de completar.
-Tarea: Completar el proceso de registro.
-Pregunta: ¿Encontraste algún obstáculo o confusión durante el proceso de registro?
+## Hypotheses, Tasks, and Questions
+**Hypothesis:** The registration process is clear and easy to complete.  
+**Task:** Complete the registration process.  
+**Question:** Did you encounter any obstacles or confusion during the registration process?
 
-Hipótesis: Los usuarios pueden iniciar sesión sin problemas.
-Tarea: Iniciar sesión en la plataforma.
-Pregunta: ¿Pudiste iniciar sesión sin error? Si no, ¿qué problema encontraste?
+**Hypothesis:** Users can log in without issues.  
+**Task:** Log into the platform.  
+**Question:** Were you able to log in without error? If not, what problem did you encounter?
 
-Hipótesis: La configuración del perfil es intuitiva y fácil de usar.
-Tarea: Configurar el perfil de usuario.
-Pregunta: ¿Hubo alguna parte de la configuración de perfil que consideres confusa o complicada?
+**Hypothesis:** The profile setup is intuitive and easy to use.  
+**Task:** Set up the user profile.  
+**Question:** Was there any part of the profile setup that you found confusing or complicated?
 
-Hipótesis: El proceso de creación de rutas es sencillo y no presenta dificultades.
-Tarea: Crear una nueva ruta de aprendizaje.
-Pregunta: ¿Pudiste crear una ruta sin problemas? ¿Qué cambiarías de este proceso?
+**Hypothesis:** The learning path creation process is straightforward and does not present difficulties.  
+**Task:** Create a new learning path.  
+**Question:** Were you able to create a path without issues? What would you change about this process?
 
-Hipótesis: Los usuarios pueden acceder a los cursos sin inconvenientes y la información del curso es clara.
-Tarea: Ingresar a un curso desde la ruta de aprendizaje.
-Pregunta: ¿Pudiste ingresar al curso sin inconvenientes? ¿Te pareció clara la información del curso?
-
+**Hypothesis:** Users can access courses without issues, and the course information is clear.  
+**Task:** Enter a course from the learning path.  
+**Question:** Were you able to access the course without issues? Did you find the course information clear?
 
 ![Microsoft Forms-1](https://github.com/user-attachments/assets/58c7925e-6623-404a-9b31-534d93e7c0e7)
 
