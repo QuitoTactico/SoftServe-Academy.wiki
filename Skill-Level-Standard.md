@@ -14,6 +14,16 @@ The skill level examples are based on two widely used European standards for mea
 
 # Standards Used
 
+The skill level examples are based on two widely used European standards for measuring competencies:
+
+1. **DigComp (Digital Competence Framework for Citizens)**: Developed by the European Commission, this framework defines levels of digital competence covering skills in using tools and digital resources, understanding information, communication, content creation, safety, and problem-solving in digital environments. You can view the full documentation at the following link:
+   - [DigComp Documentation](https://joint-research-centre.ec.europa.eu/digcomp_en)
+
+2. **EQF (European Qualifications Framework)**: This European framework facilitates the comparison of qualifications across different educational systems. The EQF defines competence levels from Level 1 (beginner) to Level 8 (advanced expert), covering knowledge, skills, and task autonomy. Its purpose is to provide a common reference for education and training in Europe. The EQF documentation is available at:
+   - [EQF Documentation](https://europa.eu/europass/en/european-qualifications-framework-eqf)
+
+# Skill Levels Equivalences
+
 ## 1. Beginner (Level 1)
    - **Description**: Basic understanding of concepts. Capable of performing simple tasks under supervision.
    - **DigComp Example**: "Basic Foundations" — can use digital tools in straightforward contexts.
