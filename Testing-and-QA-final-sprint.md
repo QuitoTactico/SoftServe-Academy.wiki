@@ -27,9 +27,9 @@ After logging in, the user gains access to the platform without any issues.
 
 The test was executed without errors; the registration and login process worked correctly as expected.
 
-<img src="https://github.com/user-attachments/assets/ae6137aa-f95f-4726-8be2-2105786a0a53" alt="test" width="300">
-<img src="https://github.com/user-attachments/assets/be0f6688-b00d-4b26-b7cc-72346533b6ae" alt="test" width="300">
-<img src="https://github.com/user-attachments/assets/e4cde7d9-7f09-4517-a56a-5448696dd7f8" alt="test" width="300">
+<img src="https://github.com/user-attachments/assets/ae6137aa-f95f-4726-8be2-2105786a0a53" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/be0f6688-b00d-4b26-b7cc-72346533b6ae" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/e4cde7d9-7f09-4517-a56a-5448696dd7f8" alt="test" width="400">
 
 **Title:** User Profile Update Test on Softserve Academy
 
@@ -53,8 +53,8 @@ The updated name "cockcano" and profile picture should be visible in the account
 
 The test was executed without errors; the profile update, including the name change and photo upload, worked as expected.
 
-<img src="https://github.com/user-attachments/assets/37f04c0f-f037-4346-8ebd-e1ab5691677d" alt="test" width="300">
-<img src="https://github.com/user-attachments/assets/d1101581-074a-4f3a-b260-a78bbb0d5aa0" alt="test" width="300">
+<img src="https://github.com/user-attachments/assets/37f04c0f-f037-4346-8ebd-e1ab5691677d" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/d1101581-074a-4f3a-b260-a78bbb0d5aa0" alt="test" width="400">
 
 **Title:** User Learning Preferences Update Test on Softserve Academy
 
@@ -90,16 +90,51 @@ No errors occur when updating preferences multiple times.
 
 The test was executed without errors; the learning preferences were successfully updated each time as expected.
 
+<img src="https://github.com/user-attachments/assets/d620b903-50ec-4d5e-bc0f-a27d1422b335" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/d2fa34d3-d9c0-4741-adf1-e11079f20633" alt="test" width="400">
+
+**Title:** Update Current and Target Skills Test on Softserve Academy
+
+**Description:** Verify that a logged-in user can successfully update both their current skills and target skills on the Softserve Academy platform.
+
+**Test Steps:**
+
+- Log in to the Softserve Academy platform using the user account.
+- Navigate to the "Update Current Skills" section.
+- Set the following current skills:
+- Python - Level 1
+- MySQL - Level 1
+- Click the "Update Current Skills" button to save the changes.
+- Verify that the updated current skills are displayed correctly on the profile.
+- Navigate to the "Update Target Skills" section.
+- Set the following target skills:
+- Python - Level 5
+- MySQL - Level 5
+- C++ - Level 5
+- Java - Level 5
+- Click the "Update Target Skills" button to save the changes.
+- Verify that the updated target skills are displayed correctly on the profile.
+
+**Expected Result:**
+
+The system successfully saves and displays the updated current and target skills on the profile.
+Each skill level is displayed as selected, with no errors during the update process.
+
+**Actual Result:**
+
+The test was executed without errors; both current and target skills were updated and displayed as expected.
+
+<img src="https://github.com/user-attachments/assets/873a8d22-a7f6-496a-b0ca-030889e5e2bd" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/98ca4a68-28d6-4d3e-8647-7160e161afdb" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/7563a399-de6e-4376-b908-1d3f1b519188" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/31e57eee-6702-4000-ab85-d8213b7509d5" alt="test" width="400">
 
 
-<img src="https://github.com/user-attachments/assets/d620b903-50ec-4d5e-bc0f-a27d1422b335" alt="test" width="300">
-<img src="https://github.com/user-attachments/assets/d2fa34d3-d9c0-4741-adf1-e11079f20633" alt="test" width="300">
-
-<img src="" alt="test" width="300">
-<img src="" alt="test" width="300">
-<img src="" alt="test" width="300">
-<img src="" alt="test" width="300">
-<img src="" alt="test" width="300">
-<img src="" alt="test" width="300">
+<img src="" alt="test" width="400">
+<img src="" alt="test" width="400">
+<img src="" alt="test" width="400">
+<img src="" alt="test" width="400">
+<img src="" alt="test" width="400">
+<img src="" alt="test" width="400">
 
 # Usability testing
