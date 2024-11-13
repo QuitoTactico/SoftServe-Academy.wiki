@@ -92,8 +92,8 @@ No errors occur when updating preferences multiple times.
 
 The test was executed without errors; the learning preferences were successfully updated each time as expected.
 
-<img src="https://github.com/user-attachments/assets/d620b903-50ec-4d5e-bc0f-a27d1422b335" alt="test" width="400">
-<img src="https://github.com/user-attachments/assets/d2fa34d3-d9c0-4741-adf1-e11079f20633" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/dd1473f6-88aa-49aa-b1c8-201b0b24d1d1" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/809f71ea-ebd9-494b-960f-081e4886798a" alt="test" width="400">
 
 ### **Title:** Update Current and Target Skills Test on Softserve Academy
 
