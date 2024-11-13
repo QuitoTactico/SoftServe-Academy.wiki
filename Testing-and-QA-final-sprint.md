@@ -53,10 +53,50 @@ The updated name "cockcano" and profile picture should be visible in the account
 
 The test was executed without errors; the profile update, including the name change and photo upload, worked as expected.
 
-
 <img src="https://github.com/user-attachments/assets/37f04c0f-f037-4346-8ebd-e1ab5691677d" alt="test" width="300">
 <img src="https://github.com/user-attachments/assets/d1101581-074a-4f3a-b260-a78bbb0d5aa0" alt="test" width="300">
 
+**Title:** User Learning Preferences Update Test on Softserve Academy
+
+**Description:** Verify that a logged-in user can update their learning preferences on the Softserve Academy platform and that multiple updates work as expected without any issues.
+
+**Test Steps:**
+
+Log in to the Softserve Academy platform using the user account.
+Navigate to the "Edit Preference" section.
+Set the following preferences:
+Media type: Text
+Content type: Summary
+Learning type: Challenges
+Time per Week (Minutes): 6000
+Time per Session (Minutes): 600
+Click the "Update Preferences" button to save the changes.
+Verify that the updated preferences are saved correctly.
+Change the preferences again with the following values:
+Media type: Video
+Content type: Guides
+Learning type: Autodidact
+Time per Week (Minutes): 6000
+Time per Session (Minutes): 600
+Click the "Update Preferences" button again.
+Verify that the new preferences are saved without any errors.
+
+**Expected Result:**
+
+The system successfully saves and displays the updated learning preferences each time.
+No errors occur when updating preferences multiple times.
+
+**Actual Result:**
+
+The test was executed without errors; the learning preferences were successfully updated each time as expected.
+
+
+
+<img src="https://github.com/user-attachments/assets/d620b903-50ec-4d5e-bc0f-a27d1422b335" alt="test" width="300">
+<img src="https://github.com/user-attachments/assets/d2fa34d3-d9c0-4741-adf1-e11079f20633" alt="test" width="300">
+
+<img src="" alt="test" width="300">
+<img src="" alt="test" width="300">
 <img src="" alt="test" width="300">
 <img src="" alt="test" width="300">
 <img src="" alt="test" width="300">
