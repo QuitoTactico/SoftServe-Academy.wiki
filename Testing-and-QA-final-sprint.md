@@ -1,5 +1,7 @@
 # Manual testing
 
+## USER TESTS
+
 ### **Title:** User Registration and Login Test on Softserve Academy
 
 **Description:** Verify that users can register and log in to the Softserve Academy platform without any issues. The test includes creating a new user account and testing the login functionality with the newly created credentials.
@@ -186,9 +188,102 @@ The test executed without errors; the progress bar updated as expected with each
 <img src="https://github.com/user-attachments/assets/7cc7c0e9-ed0a-4939-89ae-b14c29b7fb93" alt="test" width="400">
 <img src="https://github.com/user-attachments/assets/963db275-68ae-4285-b33e-bab9d5a8be19" alt="test" width="400">
 
+## ADMIN TESTS
 
+### **Title:** Admin User Login Test on Softserve Academy
 
-<img src="" alt="test" width="400">
-<img src="" alt="test" width="400">
+**Description:** Verify that an admin user can successfully log in to the Softserve Academy platform and access admin-specific features, indicated by the presence of the Admin panel in the top navigation bar.
+
+**Test Steps:**
+
+- Navigate to the Softserve Academy login page.
+- Enter the admin user credentials:
+- Email: mouredev@gmail.com
+- Password: "****" (hidden for security)
+- Click the "Login" button to access the platform.
+- Once logged in, verify that the Admin panel is visible in the top navigation bar, confirming admin privileges.
+
+**Expected Result:**
+
+The admin user logs in successfully and is redirected to their profile page.
+The Admin panel is present in the top navigation bar, indicating that the user has admin access.
+
+**Actual Result:**
+
+The test was executed without errors; the admin user logged in successfully, and the Admin panel was displayed as expected.
+
+<img src="https://github.com/user-attachments/assets/240a67bd-b750-42a9-9406-8bacbd9026f1" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/0a923c83-22c4-42aa-b492-a0a3f6319b15" alt="test" width="400">
+
+### **Title:** Admin Learning Resource Creation and Verification Test on Softserve Academy
+
+**Description:** Verify that an admin user can access the learning resource creation view, create a new resource, and see it listed in the learning resources.
+
+**Test Steps:**
+
+- Log in to the Softserve Academy platform as an admin user.
+- Hover over the "Admin" button in the navigation bar to access the dropdown menu.
+- Select "Learning Resources" to view the list of existing resources.
+- Hover over the "Admin" button again and select "Create Learning Resource" from the dropdown.
+- In the "Learning Resource Creation" form, fill in the following details:
+- Name: C++ Structs
+- Link: www.cpp.com/structs
+- Content Type: Summary
+- Media Type: Text
+- Details: "An in-depth explanation of structs in C++, including memory alignment and other topics"
+- General Resource Level: 3
+- Duration: 30 (minutes)
+- Language: English
+- Original Platform: cppfoundation
+- Original Author: Linus Torvalds
+- Required Skills: C++ - Level 2
+- Learning Skills: C++ - Level 3
+- Click the "Create Resource" button to save the new resource.
+- Navigate back to the "Learning Resources" list and scroll to the bottom to locate the newly created resource.
+
+**Expected Result:**
+
+The admin user can access the learning resource creation form, fill in the details, and save the resource successfully.
+The newly created resource, C++ Structs, appears at the end of the learning resources list with the correct details.
+
+**Actual Result:**
+
+The test executed without errors; the admin user successfully created the learning resource, and it appeared in the list as expected.
+
+<img src="https://github.com/user-attachments/assets/17978c04-4b9f-4758-a53c-0bf4f9ee4422" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/c4276c8a-888f-4ff1-81fd-9f1bbbd76469" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/6c65c380-b519-460e-b319-81f583326286" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/0597511b-b507-4a37-bfa4-8b7b0a5a0f15" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/8e43411d-20c2-41f8-b6e3-17058e0bc599" alt="test" width="400">
+
+### **Title:** Admin Skill Creation and Verification Test on Softserve Academy
+
+**Description:** Verify that an admin user can access the skill creation view, create a new skill, and see it listed in the skills list.
+
+**Test Steps:**
+
+- Log in to the Softserve Academy platform as an admin user.
+- Hover over the "Admin" button in the navigation bar to access the dropdown menu.
+- Select "Skills" to view the list of existing skills.
+- Hover over the "Admin" button again and select "Create Skill" from the dropdown.
+- In the "Create Skill" form, fill in the following details:
+- Name: Scala
+- Skill Type: Programming Language
+- Image: Upload the scala_lang_logo_icon_170760.webp file
+- Click the "Create Skill" button to save the new skill.
+- Navigate back to the "Skills" list and scroll to verify that the newly created skill, Scala, appears in the list.
+
+**Expected Result:**
+
+The admin user can access the skill creation form, fill in the details, and save the skill successfully.
+The newly created skill, Scala, appears in the skills list with the correct details.
+
+**Actual Result:**
+
+The test executed without errors; the admin user successfully created the skill, and it appeared in the list as expected.
+
+<img src="https://github.com/user-attachments/assets/1abf31bd-43a7-45b6-a248-6ac08f8cec2b" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/772342cf-212e-431d-b5bc-547827e9c746" alt="test" width="400">
+<img src="https://github.com/user-attachments/assets/25098a93-03b7-411c-85a5-e96755db774b" alt="test" width="400">
 
 # Usability testing
