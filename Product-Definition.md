@@ -155,6 +155,9 @@ This includes **Teachers, Mentors, and Content Curators.**
 17. **Third-Party APIs:**
     APIs provided by external services that can be integrated into an application to extend its functionality, such as integrating a payment system or connecting to social networks.
 
+18. **Skill Level:**
+    The skill level is a measure of an individual's proficiency in a particular skill or competency, typically organized into levels that represent increasing expertise. Each level describes specific abilities, autonomy, and the complexity of tasks that the individual can handle. These levels provide a clear, structured way to gauge progress from basic understanding to full mastery. You can check a full explanation of each level in [Skill-Level-Standard](https://github.com/QuitoTactico/SoftServe-Academy/wiki/Skill-Level-Standard)
+
 ### Section 2. Needs Assessment
 
 #### 2.1 Needs Assessment
