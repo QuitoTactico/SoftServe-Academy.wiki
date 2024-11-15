@@ -1,3 +1,6 @@
+# Aclaration
+This document EXTENDS the past one at [Testing-and-QA-(OLD)](https://github.com/QuitoTactico/SoftServe-Academy/wiki/Testing-and-QA-(OLD)) in the sections: [Functional testing (Automatic E2E tests)](https://github.com/QuitoTactico/SoftServe-Academy/wiki/Testing-and-QA-(OLD)#software-quality) and [Software quality](https://github.com/QuitoTactico/SoftServe-Academy/wiki/Testing-and-QA-(OLD)#software-quality)
+
 # Manual testing
 
 ## USER TESTS
