@@ -21,6 +21,12 @@
 |----------------|------------|--------------------|---------------|-------------------|----------------------------------------------------------------------------------|----------------------------------------------------|
 | 6              | 09/24/2024 | Interview          | [Images](#09242024)  | None c: | The sprint expectatives and reach, and the intellectual property of the project (The signed document) | Pablo, Esteban, León, Jonathan, Moisés  |
 
+## Sprint 3
+
+| Session Number | Date       | Selected Technique | Evidence      | Meeting Conflicts  | Topics Discussed                                                                 | Participants                                       |
+|----------------|------------|--------------------|---------------|-------------------|----------------------------------------------------------------------------------|----------------------------------------------------|
+| 7              | 11/07/2024 | Interview and demo          | [Images](#11072024)  | None, again | The sprint's requirements completion, demo of the actual product, algorithm explanation and front-end suggestions | Pablo, Esteban, León, Jonathan, Miguel |
+
 # Images 
 
 ## Sprint 0
@@ -58,4 +64,11 @@ We had a second call with Mr. León to get his approval on our progress and earl
 ### 09/24/2024
 
 ![Captura de pantalla (1140)](https://github.com/user-attachments/assets/15886f45-32c9-44b7-b62b-88ba2459873d)
+
+## Sprint 3
+
+### 11/07/2024
+
+![Captura de pantalla (1429)](https://github.com/user-attachments/assets/020b1c31-0446-4e4a-8dbe-24754146063d)
+
 
