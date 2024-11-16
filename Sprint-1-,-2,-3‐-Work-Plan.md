@@ -324,6 +324,8 @@ Marketing: Initial campaigns, SEO tools, and promotional materials.
 
 This table outlines the salary structure for the project team, where each student role is compensated at the minimum wage in Colombia, recognizing that the team members are students who have not yet obtained their university degrees. The "Own Team Contribution" column reflects the base salary provided by the entrepreneurial team, while "Other Sources" might include supplementary funds or external financial support.
 
+https://www.mintrabajo.gov.co/comunicados/2023/enero/en-el-2024-el-salario-minimo-es-de-un-millon-300-mil-pesos-y-auxilio-de-transporte-de-162-mil-pesos
+
 #### **6.2 Operation Budget**
 
 **Fixed and Variable Operating Costs for SoftServe Academy**
@@ -334,6 +336,9 @@ This table outlines the salary structure for the project team, where each studen
 | Salaries           | Fixed salaries for developers, tester, scrum master, analyst, marketing (student) | $5,000,000       |
 | Services (Internet)| Essential Internet and other services                | $1,000,000         |
 | Marketing          | Fixed costs for digital marketing campaigns          | $5,000,000         |
+
+https://www.epm.com.co/clientesyusuarios/servicio-al-cliente/informacion-sobre-tarifas.html
+https://www.marketingdigitalltv.com/precios-y-paquetes/
 
 #### Variable Costs
 | Item               | Description                                           | Cost per Unit/Customer (COP) |
@@ -355,7 +360,9 @@ Cost Description:
 | Premium Access (Monthly)       | $75,000                          |
 | Premium Access (Annual)        | $750,000                         |
 
-
+https://www.coursera.org/
+https://www.edx.org/es
+https://platzi.com/
 
 Service Descriptions:
 
