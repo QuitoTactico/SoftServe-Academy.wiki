@@ -191,11 +191,11 @@ Project goals can be categorized into short-term and long-term goals, taking int
 
 
 **Long-Term Goals (Sprint 3 and Full Project):**
-#### Sprint 3 completion (October 23):
+#### Sprint 3 completion (November 6):
 - **Progress and Assessment Tracking:** Integration of interactive assessments and detailed tracking of user progress, ensuring that students receive personalized feedback.
 - **Feedback and Recommendations:** Collecting feedback and generating additional recommendations based on user performance.
 
-#### Final Project Delivery (October 30):
+#### Final Project Delivery (November 13):
 - **Complete Platform:** The long-term goal is to have a fully functional platform that allows users to record their progress, receive continuous feedback and personalized recommendations, and follow automated learning paths that dynamically adjust to their needs and performance.
 - **Long-Term Consistency:** The platform must evolve to not only be useful on an individual level, but also scale towards wider use in the technology market, providing a comprehensive learning experience.
 
